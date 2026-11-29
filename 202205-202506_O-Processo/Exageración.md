@@ -33,6 +33,9 @@ El dinero, los ingresos y el ascenso social son temas de los que se habla tanto 
 
 - [Exaggeration](Exaggeration.md)
 
+-  [Campo Gerês](20220507-10_Campo-Geres.md)
+
+
 ---
 
 #### Análisis psicosocial

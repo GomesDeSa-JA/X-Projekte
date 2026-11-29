@@ -8,7 +8,7 @@
 ### 🇪🇸 Factura sin asesoramiento jurídico
 
 
-![](20230203_DUC_702780085043338.webp)
+![](media02/20230203_DUC_702780085043338.webp)
 
 **..., ... .** 
 
@@ -16,13 +16,13 @@
 
 **..., ... .** 
 
-![](20230224-163021_Anwaltsprovision1.webp)
+![](media02/20230224-163021_Anwaltsprovision1.webp)
 
-![](20230224-163021_Anwaltsprovision2.webp)
+![](media02/20230224-163021_Anwaltsprovision2.webp)
 
-![](20230224-163021_Anwaltsprovision3.webp)
+![](media02/20230224-163021_Anwaltsprovision3.webp)
 
-![](20230601-Anwaltsprovision.webp)
+![](media02/20230601-Anwaltsprovision.webp)
 
 ---
 

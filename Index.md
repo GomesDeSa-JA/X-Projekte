@@ -151,6 +151,12 @@
 
 -  [Jakobsweg 🥾](#Os_Caminhos)
 - 
+- [The journey was the best part ](Between1996–2011_2012–2021/2012-2021-Der-Weg-ist-das-Beste.md)
+	- Lo mejor era el camino
+	- O melhor era o caminho
+	-  Der Weg war das Beste
+
+- 
 -  [Juizes  🇩🇪 vs 🇵🇹](Outros-Temas/Richter_DE_vs_PT.md)
 - 
 
