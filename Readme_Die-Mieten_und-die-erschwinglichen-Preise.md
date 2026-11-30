@@ -75,6 +75,9 @@ Listen Sie diese im Details in die 4 Sprachen auf und analysieren Sie jeden einz
 
 ----
 
+<details>
+<summary>Die fünf demokratischen Grundsätze </summary>
+
 ### **Die fünf demokratischen Grundsätze von Marcelo Rebelo de Sousa**
 
 #### 1. Solidarität zwischen den staatlichen Institutionen und der Bevölkerung
@@ -239,8 +242,9 @@ Gerade in einer Krise zeigt sich, wie gefestigt eine Demokratie tatsächlich ist
 
 Eine Demokratie beweist ihre Stärke nicht dadurch, dass sie möglichst viele Verbote durchsetzen kann, sondern dadurch, dass sie auch unter außergewöhnlichen Bedingungen ihre eigenen Grenzen respektiert.
 
----
+</details>
 
+---
 #### **Eine Geschichte aus dem Lockdown: Wenn Aufklärung auf Ahnungslosigkeit trifft**
 
 Während des Lockdowns las ich im Internet eine Geschichte, die mir besonders im Gedächtnis geblieben ist. 
@@ -307,8 +311,6 @@ Und schließlich erinnert sie uns daran, dass eine demokratische Gesellschaft ni
 Denn nicht jede gut gemeinte Maßnahme ist automatisch eine gute Maßnahme.
 
 **Eine Demokratie braucht Menschen, die Verantwortung übernehmen, aber ebenso Institutionen, die dafür sorgen, dass Verantwortungsgefühl nicht in Übergriffigkeit umschlägt.**
-
-
 
 
 **Die beiden Ergänzungen passen sehr gut zu deinem bisherigen Text. Sie geben ihm sogar eine zusätzliche politische und gesellschaftliche Dimension.**
@@ -458,7 +460,6 @@ Ich würde diese Gedanken in deinem ursprünglichen Text unbedingt beibehalten. 
 
 </details>
 
-
 ---
 
 <details>
@@ -517,6 +518,12 @@ Zudem haben sich bestimmte Regeln und Bedingungen sowohl bei Booking.com als auc
 
 ---
 ### ➢
+
+↪ 🇵🇹 [Readme_As-rendas_e-os-preços-acessíveis](Readme_As-rendas_e-os-preços-acessíveis.md)
+
+↪ 🇪🇸 [Readme_Los-alquileres_y-los-precios-asequibles](Readme_Los-alquileres_y-los-precios-asequibles.md)
+
+↪ 🇬🇧 [Readme_Rents_and-affordable-prices](Readme_Rents_and-affordable-prices.md)
 
 ↪ [Index](../Index.md)
 

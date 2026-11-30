@@ -70,6 +70,10 @@ Em alguns casos, esses supostos erros do sistema resultavam efetivamente de alte
 
 ---
 
+<details>
+<summary>Os cinco princípios democráticos</summary>
+
+
 ### **Os cinco princípios democráticos de Marcelo Rebelo de Sousa**
 
 #### 1. Solidariedade entre as instituições do Estado e a população
@@ -234,6 +238,9 @@ A solidariedade não deve transformar-se em obediência cega. A prevenção não
 
 Uma democracia não demonstra a sua força por conseguir impor o maior número possível de proibições, mas por respeitar os seus próprios limites, mesmo em circunstâncias excecionais.
 
+</details>
+
+---
 #### **Uma história do confinamento: quando a informação encontra a falta de consciência**
 
 Durante o confinamento, li na Internet uma história que me ficou particularmente na memória. Hoje já não consigo avaliar se os acontecimentos se passaram realmente daquela forma ou se a narrativa foi apresentada com uma intenção satírica. Contudo, descreve de maneira bastante ilustrativa um problema que também se verificou durante a pandemia.
@@ -294,6 +301,12 @@ Estas informações adicionais estão disponíveis apenas em alemão e espanhol
 
 ---
 ### ➢
+
+↪ 🇩🇪 [Readme_Die-Mieten_und-die-erschwinglichen-Preise](Readme_Die-Mieten_und-die-erschwinglichen-Preise.md)
+
+↪ 🇪🇸 [Readme_Los-alquileres_y-los-precios-asequibles](Readme_Los-alquileres_y-los-precios-asequibles.md)
+
+↪ 🇬🇧 [Readme_Rents_and-affordable-prices](Readme_Rents_and-affordable-prices.md)
 
 ↪ [Index](../Index.md)
 

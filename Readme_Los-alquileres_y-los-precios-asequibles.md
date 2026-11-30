@@ -383,6 +383,12 @@ Yo mantendría sin duda estas reflexiones en tu texto original. Convierten un re
 ---
 ### ➢
 
+↪ 🇵🇹 [Readme_As-rendas_e-os-preços-acessíveis](Readme_As-rendas_e-os-preços-acessíveis.md)
+
+↪ 🇩🇪 [Readme_Die-Mieten_und-die-erschwinglichen-Preise](Readme_Die-Mieten_und-die-erschwinglichen-Preise.md)
+
+↪ 🇬🇧  [Readme_Rents_and-affordable-prices](Readme_Rents_and-affordable-prices.md)
+
 ↪ [Index](../Index.md)
 
  ...→

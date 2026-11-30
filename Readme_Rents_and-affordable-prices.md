@@ -296,6 +296,12 @@ This additional information is only available in German and Spanish
 ---
 ### ➢
 
+↪  🇪🇸 [Readme_Los-alquileres_y-los-precios-asequibles](Readme_Los-alquileres_y-los-precios-asequibles.md)
+
+↪  🇵🇹 [Readme_As-rendas_e-os-preços-acessíveis](Readme_As-rendas_e-os-preços-acessíveis.md)
+
+↪  🇩🇪 [Readme_Die-Mieten_und-die-erschwinglichen-Preise](Readme_Die-Mieten_und-die-erschwinglichen-Preise.md)
+
 ↪ [Index](../Index.md)
 
  ...→
