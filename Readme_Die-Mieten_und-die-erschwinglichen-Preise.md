@@ -1,4 +1,4 @@
- - [Index](../Index.md)
+ - [Index](Index.md)
  
 ### Die Mieten – und die erschwinglichen Preise
 
@@ -525,6 +525,6 @@ Zudem haben sich bestimmte Regeln und Bedingungen sowohl bei Booking.com als auc
 
 ↪ 🇬🇧 [Readme_Rents_and-affordable-prices](Readme_Rents_and-affordable-prices.md)
 
-↪ [Index](../Index.md)
+↪ [Index](Index.md)
 
  ...→

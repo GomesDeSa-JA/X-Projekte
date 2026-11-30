@@ -1,4 +1,4 @@
- - [Index](../Index.md)
+ - [Index](Index.md)
 ### Los-alquileres – y los precios asequibles
 
 #### Encerrados en casa: ¡qué vida tan buena!
@@ -389,6 +389,6 @@ Yo mantendría sin duda estas reflexiones en tu texto original. Convierten un re
 
 ↪ 🇬🇧  [Readme_Rents_and-affordable-prices](Readme_Rents_and-affordable-prices.md)
 
-↪ [Index](../Index.md)
+↪ [Index](Index.md)
 
  ...→

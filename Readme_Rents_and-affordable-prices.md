@@ -1,4 +1,4 @@
- - [Index](../Index.md)
+ - [Index](Index.md)
 ### Rents –and affordable prices
 
 #### Locked up at home – what a wonderful life!
@@ -302,6 +302,6 @@ This additional information is only available in German and Spanish
 
 ↪  🇩🇪 [Readme_Die-Mieten_und-die-erschwinglichen-Preise](Readme_Die-Mieten_und-die-erschwinglichen-Preise.md)
 
-↪ [Index](../Index.md)
+↪ [Index](Index.md)
 
  ...→

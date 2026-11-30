@@ -1,4 +1,4 @@
- - [Index](../Index.md)
+ - [Index](Index.md)
 ### As-rendas – e os preços acessíveis
 
 #### Presos em casa – que vida tão boa!
@@ -308,6 +308,6 @@ Estas informações adicionais estão disponíveis apenas em alemão e espanhol
 
 ↪ 🇬🇧 [Readme_Rents_and-affordable-prices](Readme_Rents_and-affordable-prices.md)
 
-↪ [Index](../Index.md)
+↪ [Index](Index.md)
 
  ...→
