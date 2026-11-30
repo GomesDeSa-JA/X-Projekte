@@ -395,7 +395,7 @@ Das ist eine wichtige Klarstellung. Damit verändert sich die Einordnung der Ges
 
 Deine Erklärung enthält dabei einen wichtigen Gedanken: **Lokale Politiker müssen Verantwortung übernehmen, verfügen aber nicht zwangsläufig über die personellen, organisatorischen und rechtlichen Mittel, um eine außergewöhnliche Situation vollständig zu kontrollieren.**
 
-erade in einer Pandemie konnte daraus ein Spannungsverhältnis entstehen:
+Gerade in einer Pandemie konnte daraus ein Spannungsverhältnis entstehen:
 
 - Die Verantwortung lag vor Ort, die Möglichkeiten zur Kontrolle waren aber begrenzt.
     

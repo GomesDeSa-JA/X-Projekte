@@ -9,9 +9,9 @@
 #### September 1989 – Mai 1990
 
 - **🇩🇪 Wohnort → Arbeitsort:**  Zu Fuß (5 Minuten)
-- **🇬🇧 Residence → Work:**  On foot (5 minutes)
-- **🇵🇹 Residência → Trabalho:**   A pé (5 minutos)
-- **🇪🇸 Residencia → Trabajo:**   A pie (5 minutos)
+	- **🇬🇧 Residence → Work:**  On foot (5 minutes)
+		- **🇵🇹 Residência → Trabalho:**   A pé (5 minutos)
+			- **🇪🇸 Residencia → Trabajo:**   A pie (5 minutos)
 
 ---
 #### März 1990 – Mai 1992 
