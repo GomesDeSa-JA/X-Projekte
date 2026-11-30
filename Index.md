@@ -47,7 +47,7 @@
 - 
 - [Coimbra  – Santa Clara – ](Before_1990/19880303_Coimbra_Santa-Clara.md)
 -  
-- -
+- 
 
 ---
 #### Os_Caminhos
@@ -130,7 +130,6 @@
 
 - [Handy Chronik](Outros-Temas/Handy_Telemovel-Chronik.md)
 - 
-
 
 -   [Horacio Coimbra Rodrigues](202205-202506_O-Processo/Infos_Horacio-Coimbra-Rodrigues.md)
 >Um  de muitos casos estranhos no processo
@@ -250,9 +249,19 @@
 - 
 -  [Richter 🇩🇪 vs 🇵🇹](Outros-Temas/Richter_DE_vs_PT.md)
 - 
-- [O Regresso –Readme– ](Readme_O-Regresso.md)
+-  [O Regresso –Readme– ](202205-202506_O-Processo/Readme_O-Regresso.md)
 - 
--  [202205_O-Retorno-Index](202205-202506_O-Processo/202205_O-Retorno-Index.md)
+-   [202205_O-Retorno-Index](202205-202506_O-Processo/202205_O-Retorno-Index.md)
+-  
+-   [Readme_As-rendas_e-os-preços-acessíveis](Readme_As-rendas_e-os-preços-acessíveis.md)
+- 
+-   [Readme_Die-Mieten_und-die-erschwinglichen-Preise](Readme_Die-Mieten_und-die-erschwinglichen-Preise.md)
+-  
+-   [Readme_Los-alquileres_y-los-precios-asequibles](Readme_Los-alquileres_y-los-precios-asequibles.md)
+- 
+-   [Readme_Rents_and-affordable-prices](Readme_Rents_and-affordable-prices.md)
+- 
+- -
 
 
 
@@ -263,7 +272,8 @@
 
 -  [Der Sinn des Lebens / O sentido da Vida](Readme.md)
 - 
--  
+-  [Sul Expresso ](Before_2000/1990-2000_Sud-Express_D-Zug_TGV_Thalys.md)
+- 
 
 ---
 #### T

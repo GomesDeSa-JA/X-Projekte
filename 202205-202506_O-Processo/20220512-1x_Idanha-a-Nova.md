@@ -1,8 +1,8 @@
  - [Index](../Index.md)
 ### Idanha-a-Nova
 
+![](media-0/20220512-13h15_Guarda-Castelo-Branco-Bilhete.webp)
 
-![](media-0/20220510-15h00-Braga–Guarda-Bilhete.webp)
 
 
 

@@ -1,4 +1,4 @@
-
+ - [Index](../Index.md)
 
 ### Os Moinhos 
 
@@ -75,22 +75,8 @@ Behälter: Nach dem Mahlen wird das Mehl dort abgelegt, wo es gelagert wird  
 5. Physische Struktur      Mühlenhaus: Bau aus Stein (meist Granit) zur Unterbringung der Maschinen (Mühler: Er nahm eine 10%ige Kompensation “a Maquia” für das Mahlen des Getreides.
 
 ---
+### ➢
 
-<details>
-<summary></summary>
-
-</details>
-
----
 ↪ [Index](../Index.md)
-
-#### Obsidian-Links
->⚠️ *Internal links that don't work on GitHub*
-
-↪ [Readme](Jakobswege/Readme.md) 
-
-↪ [Os Caminhos](Os_Caminhos.md)
-
-↪ [Index](Index.md)
 
  ...→

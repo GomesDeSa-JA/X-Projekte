@@ -1,7 +1,6 @@
 
 De momento, estou a utilizar estes filmes para reconstruir os dados e os factos. Reparei que as minhas memórias apresentam discrepâncias de um a dois anos, e os filmes ajudaram-me a corrigir esses erros.
 
-
 Nos anos 70 do século passado.
 
 Acho que «Sandokan» foi o primeiro excerto de filme que vi. Morava na Rua 25 de Abril e, naquela altura, ainda não tínhamos televisão. Na aldeia, nós, as crianças, éramos frequentemente mandados à taberna para ir buscar algo para o almoço ou para o jantar. Foi precisamente numa tarde tardia, ou melhor, já antes do anoitecer, na taberna da «tia» Luisa, que vi uma parte do filme «Sandokan». Os filmes, ou melhor, as telenovelas que vi depois foram «Gabriela», «Escrava Isaura», «Casarão» e os desenhos animados «Marco» e «A Abelha Maia»   

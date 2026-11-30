@@ -1,6 +1,6 @@
  - [Index](../Index.md)
 
-### Mein Großonkel Armando
+### 🇩🇪 Mein Großonkel Armando
 
 #### Wer war er?
 
@@ -99,7 +99,7 @@ Entsprechend den damaligen kulturellen Wertvorstellungen wurde eine solche Veran
 
 ---
 
-### O meu tio-avô Armando
+### 🇵🇹 O meu tio-avô Armando
 
 #### Quem era ele?
 
@@ -195,7 +195,7 @@ De acordo com os valores culturais da época, esperava-se, de certa maneira, que
 
 ---
 
-### Mi tío abuelo Armando
+### 🇪🇸 Mi tío abuelo Armando
 
 #### ¿Quién era?
 
@@ -293,7 +293,7 @@ Sin embargo, por acontecimientos posteriores sé que ese sentido de responsabili
 De acuerdo con los valores culturales de aquella época, se esperaba, en cierto modo, que los miembros de la familia asumieran responsabilidades unos por otros de una manera mucho más marcada que en la actualidad.
 
 
-### My Great-Uncle Armando
+### 🇬🇧 My Great-Uncle Armando
 
 #### Who was he?
 

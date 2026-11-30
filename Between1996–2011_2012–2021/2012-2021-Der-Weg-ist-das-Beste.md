@@ -1,43 +1,45 @@
  - [Index](../Index.md)
 ### 🇩🇪 Arbeitsweg-Zeit
-- 🇪🇸 **Tiempo de trayecto al trabajo**
-- 🇬🇧 **Commuting time**
--  🇵🇹 **Tempo de trajeto para o trabalho**
 
+- 🇬🇧 **Commuting time** 
+	- 🇪🇸 **Tiempo de trayecto al trabajo** 
+		- 🇵🇹 **Tempo de trajeto para o trabalho**
+
+---
 #### September 1989 – Mai 1990
 
--  🇩🇪  **Wohnort → Arbeitsort:**  Zu Fuß (5 Minuten)
-- **Residence → Work:**  On foot (5 minutes)
-- **Residência → Trabalho:**   A pé (5 minutos)
-- **Residencia → Trabajo:**   A pie (5 minutos)
+- **🇩🇪 Wohnort → Arbeitsort:**  Zu Fuß (5 Minuten)
+- **🇬🇧 Residence → Work:**  On foot (5 minutes)
+- **🇵🇹 Residência → Trabalho:**   A pé (5 minutos)
+- **🇪🇸 Residencia → Trabajo:**   A pie (5 minutos)
 
 ---
 #### März 1990 – Mai 1992 
 
--  🇩🇪  **Wohnort → Arbeitsort:**   Zu Fuß (18 Minuten) → S8 (18 Minuten) → Zu Fuß (18 – 22 Minutes ) 
-- **Residence → Work:**  On foot (18 minutes) → S8 (18 minutes) → On foot (18–22 minutes)
-- **Residência → Trabalho:**   A pé (18 minutos) → S8 (18 minutos) → A pé (18 – 22 minutos)
-- **Residencia → Trabajo:**   A pie (18 minutos) → S8 (18 minutos) → A pie (entre 18 y 22 minutos)
+-  🇩🇪 **Wohnort → Arbeitsort:**   Zu Fuß (18 Minuten) → S8 (18 Minuten) → Zu Fuß (18 – 22 Minutes ) 
+- **🇬🇧 Residence → Work:**  On foot (18 minutes) → S8 (18 minutes) → On foot (18–22 minutes)
+- **🇵🇹 Residência → Trabalho:**   A pé (18 minutos) → S8 (18 minutos) → A pé (18 – 22 minutos)
+- **🇪🇸 Residencia → Trabajo:**   A pie (18 minutos) → S8 (18 minutos) → A pie (entre 18 y 22 minutos)
 
 ---
 #### März 1992 – Mai 1997 
 
--  🇩🇪  **Wohnort → Arbeitsort:**   Etwa 40 Minuten mit dem Auto, wenn man vor 6:20 Uhr losfährt; so ist es möglich, durch strategisches Beschleunigen die Grünphase an etwa 24 Ampeln zu erwischen
-	-  Etwas mehr als eine Stunde Fahrt, wenn man ab 6:20 Uhr losgefahren ist; danach versperrten immer mehr notorische "50-km-Fahrer, die konsequent links fuhren, die Fahrbahn, und selbst eine Strategie half nichts. Die einzige Lösung bestand darin, sich zu zurück zu lehen und  entspannen und während des "Stop-and-Go" 1 Live, SWR3 oder WDR2 zu hören.  
+- **🇩🇪 Wohnort → Arbeitsort:**   Etwa 40 Minuten mit dem Auto, wenn man vor 6:20 Uhr losfährt; so ist es möglich, durch strategisches Beschleunigen die Grünphase an etwa 24 Ampeln zu erwischen
+	-  Etwas mehr als eine Stunde Fahrt, wenn man ab 6:20 Uhr losgefahren ist; danach versperrten immer mehr notorische "50-km-Fahrer, die konsequent links fuhren, die Fahrbahn, und selbst eine Strategie half nichts. Die einzige Lösung bestand darin, sich zurück zu lehen und  entspannen und während des "Stop-and-Go" 1 Live, SWR3 oder WDR2 zu hören.  
 
-- **Residence → Work:**   About a 40-minute drive if you set off before 6.20 am; this way, by accelerating at the right moments, you can catch the green light at around 24 traffic lights
+- **🇬🇧 Residence → Work:**   About a 40-minute drive if you set off before 6.20 am; this way, by accelerating at the right moments, you can catch the green light at around 24 traffic lights
 	- Just over an hour’s drive if you set off after 6.20 am; after that, more and more notorious ‘50-km drivers’, who consistently drove on the left, blocked the road, and even a strategy didn’t help. The only solution was to sit back, relax and listen to 1 Live, SWR3 or WDR2 during the stop-and-go traffic.
 
-- **Residência → Trabalho:**  Cerca de 40 minutos de carro, se se partir antes das 6h20; assim, é possível, através de uma aceleração estratégica, apanhar o fase verde em cerca de 24 semáforos.
+- **🇵🇹 Residência → Trabalho:**  Cerca de 40 minutos de carro, se se partir antes das 6h20; assim, é possível, através de uma aceleração estratégica, apanhar o fase verde em cerca de 24 semáforos.
 	- Pouco mais de uma hora de viagem, se se partisse a partir das 6h20; depois disso, cada vez mais os famosos «condutores dos 50 km», que circulavam sistematicamente pela faixa da esquerda, bloqueavam a estrada, e nenhuma estratégia adiantava. A única solução era recostar-me e  relaxar, ouvindo a 1 Live, a SWR3 ou a WDR2 durante o «stop-and-go».  
 
-- **Residencia → Trabajo:**    (unos 40 minutos en coche, si se sale antes de las 6:20; así, es posible, acelerando estratégicamente, aprovechar la fase verde en unos 24 semáforos
+- **🇪🇸 Residencia → Trabajo:**    (unos 40 minutos en coche, si se sale antes de las 6:20; así, es posible, acelerando estratégicamente, aprovechar la fase verde en unos 24 semáforos
 	- Un poco más de una hora de viaje si se salía a partir de las 6:20; a partir de ahí, cada vez más conductores notorios que circulaban a 50 km/h y se mantenían sistemáticamente por la izquierda obstruían la carretera, y ni siquiera una estrategia servía de nada. La única solución era recostarse y  relajarse, y escuchar 1 Live, SWR3 o WDR2 durante esos atascos intermitentes.  
 
 ---
 #### 1997 – 2011 
 
--  🇩🇪  **Wohnort → Arbeitsort:**  Zu Fuß (10 Minuten) → S8 (20 Minuten) → Zu Fuß (18–22 Minuten)
+-  🇩🇪 **Wohnort → Arbeitsort:**  Zu Fuß (10 Minuten) → S8 (20 Minuten) → Zu Fuß (18–22 Minuten)
 - **Residence → Work:** On foot (10 minutes) → S8 (20 minutes) → On foot (18–22 minutes)
 - **Residência → Trabalho:** A pé (10 minutos) → S8 (20 minutos) → A pé (18–22 minutos)
 - **Residencia → Trabajo:**  A pie (10 minutos) → S8 (20 minutos) → A pie (18-22 minutos)
@@ -55,13 +57,13 @@
 
 ![](1996-2011-07h30-07h52-6.webp)
 
-![](1996-2011-07h30-07h52-7a.webp)
+![](1996-2011-07h30-07h52-7.webp)
 
 ![](1996-2011-07h52-entre-as-15h30e17h30_2012-05h50-ou-15h00e17h30ate-2021.webp)
 
-### 🇩🇪Oktober 2012 – April 2020
+### 🇩🇪 Oktober 2012 – April 2020
 
-#### Der Weg war das Beste
+### Der Weg war das Beste
 
 Das Beste an meinem Arbeitsplatz und meiner Wohnung war der Weg dazwischen. Eine Aussage, die die meisten Menschen nicht verstanden.
 
@@ -83,7 +85,10 @@ Aus diesem Grund zog ich von der errechneten jährlichen Gehstrecke vorsichtshal
 
 Ich stand gegen 4:30 Uhr auf, trank ein oder zwei Tassen Kaffee und aß zwei amerikanische Kekse. Gegen 5:10 Uhr verließ ich das Haus und erreichte normalerweise bereits um etwa 5:50 Uhr mein tägliches Ziel.
 
-> **Änderungen während der Corona-Pandemie**
+<details>
+<summary>Änderungen während der Corona-Pandemie</summary>
+
+> #### **Änderungen während der Corona-Pandemie**
 > 
 > Ab April 2020 wurden die Arbeitszeiten im Rahmen einer pandemiebedingten Umstrukturierung und Aufteilung der Teams geändert. Es wurde ein Schichtbetrieb eingeführt, um zu verhindern, dass im Falle einer Covid-19-Infektion eines Mitarbeiters auch das übrige Personal angesteckt würde. Andernfalls hätte dies bedeutet, dass sich alle Mitarbeiter in Quarantäne begeben müssten.
 > 
@@ -97,12 +102,15 @@ Wer aufgrund fehlender öffentlicher Verkehrsmittel nicht um 4:45 Uhr anfangen k
 
 *Die Regel, dass man nicht allein arbeiten darf, wird allerdings bis zu einem gewissen Grad mit zweierlei Maß angewendet. Um diese Doppelmoral zu beschreiben, bräuchte ich ein ganzes Kapitel. Vielleicht komme ich irgendwann einmal dazu.*
 
+</details>
+
+
 ---
 ### 🇵🇹 Outubro de 2012 – abril de 2020
 
-#### O melhor era o caminho
+### O melhor era o caminho
 
-O melhor do meu local de trabalho e da minha apartamento era o caminho que os separava. Uma afirmação que a maioria das pessoas não compreendia.
+O melhor do meu local de trabalho e do meu apartamento era o caminho que os separava. Uma afirmação que a maioria das pessoas não compreendia.
 
 - **Local de residência → local de trabalho:** a pé (35–45 minutos)
     
@@ -121,7 +129,11 @@ Por esse motivo, descontei, por precaução, cerca de 10 % à distância anual c
 ---
 Levantava-me por volta das 4h30, bebia uma ou duas chávenas de café e comia duas bolachas americanas. Por volta das 5h10, saía de casa e, normalmente, chegava ao meu destino diário cerca das 5h50.
 
-> **Alterações durante a pandemia de coronavírus**
+<details>
+<summary>Alterações durante a pandemia de coronavírus</summary>
+
+
+> #### **Alterações durante a pandemia de coronavírus**
 > 
 > A partir de abril de 2020, os horários de trabalho foram alterados no âmbito de uma reorganização motivada pela pandemia, que implicou também a divisão das equipas. Foi introduzido um sistema de turnos para evitar que, em caso de infeção por Covid-19 de um trabalhador, os restantes funcionários também fossem contagiados. Caso contrário, todos teriam de cumprir quarentena.
 > 
@@ -129,18 +141,20 @@ Levantava-me por volta das 4h30, bebia uma ou duas chávenas de café e comia du
 > 
 > Entre as 13h30 e as 14h00, as instalações tinham de ficar completamente vazias. Durante esse intervalo, o pessoal da limpeza deveria, entre outras tarefas, desinfetar os puxadores das portas. Pretendia-se também evitar qualquer contacto entre os trabalhadores do turno da manhã e os do turno da tarde.
 > 
-> Assim, nos últimos meses até à cessação do meu contrato de trabalho, levantar-me por volta das 3h30, saía de casa cerca das 4h00 e chegava ao trabalho por volta das 4h45. Quando trabalhava no turno da tarde, chegava ao local de trabalho às 14h00 e terminava o meu dia de trabalho às 22h00.
+> Assim, nos últimos meses até à cessação do meu contrato de trabalho, levantava-me por volta das 3h30, saía de casa cerca das 4h00 e chegava ao trabalho por volta das 4h45. Quando trabalhava no turno da tarde, chegava ao local de trabalho às 14h00 e terminava o meu dia de trabalho às 22h00.
 > 
 > Quem, devido à falta de transportes públicos, não podia começar a trabalhar às 4h45 ou precisava de terminar antes das 22h00 tinha a possibilidade de, voluntariamente, compensar as horas em falta num sábado à sua escolha. No entanto, isso só era permitido na companhia de outro trabalhador, uma vez que não era autorizado trabalhar sozinho.
 
 *A regra de que ninguém pode trabalhar sozinho é, no entanto, aplicada, até certo ponto, com dois pesos e duas medidas. Precisaria de um capítulo inteiro para descrever essa duplicidade de critérios. Talvez um dia ainda venha a fazê-lo.*
 
+</details>
+
 ---
 ### 🇪🇸 Octubre de 2012 – abril de 2020
 
-## Lo mejor era el camino
+### Lo mejor era el camino
 
-Lo mejor de mi lugar de trabajo y de mi apartamiento era el camino que los separaba. Una afirmación que la mayoría de la gente no entendía.
+Lo mejor de mi lugar de trabajo y de mi piso era el camino que los separaba. Una afirmación que la mayoría de la gente no entendía.
 
 - **Lugar de residencia → lugar de trabajo:** a pie (35–45 minutos)
     
@@ -153,7 +167,10 @@ En verano, el recorrido a pie duraba una media de unos 40 minutos, con una varia
 
 Me levantaba sobre las 4:30, tomaba una o dos tazas de café y comía dos galletas americanas. Sobre las 5:10 salía de casa y normalmente llegaba a mi destino diario alrededor de las 5:50.
 
-> **Cambios durante la pandemia de coronavirus**
+<details>
+<summary>Cambios durante la pandemia de coronavirus</summary>
+
+> #### **Cambios durante la pandemia de coronavirus**
 > 
 > A partir de abril de 2020, los horarios de trabajo se modificaron como parte de una reorganización motivada por la pandemia, que también implicó la división de los equipos. Se implantó un sistema de turnos para evitar que, en caso de que un trabajador se contagiara de Covid-19, el resto del personal también pudiera infectarse. De lo contrario, todos habrían tenido que guardar cuarentena.
 > 
@@ -167,10 +184,12 @@ Me levantaba sobre las 4:30, tomaba una o dos tazas de café y comía dos gallet
 
 La norma de que nadie puede trabajar solo se aplica, sin embargo, hasta cierto punto, con distinto rasero. Necesitaría un capítulo entero para describir esa doble moral. Quizá algún día llegue a escribirlo.
 
+</details>
+
 ---
 ### 🇬🇧 October 2012 – April 2020
 
-## The journey was the best part
+### The journey was the best part
 
 The best thing about my workplace and my home was the journey between them. A statement that most people simply didn't understand.
 
@@ -193,7 +212,12 @@ For this reason, I deducted approximately 10% from the calculated annual walking
 
 I got up at around 4:30 a.m., drank one or two cups of coffee and ate two American-style biscuits. At around 5:10 a.m., I left the house and usually reached my daily destination by approximately 5:50 a.m.
 
-> **Changes during the coronavirus pandemic**
+<details>
+<summary>Changes during the coronavirus pandemic</summary>
+
+
+
+> #### **Changes during the coronavirus pandemic**
 > 
 > From April 2020 onwards, working hours were changed as part of a pandemic-related reorganisation that also involved splitting the teams. A shift system was introduced to prevent an employee contracting Covid-19 from infecting the rest of the workforce. Otherwise, everyone would have had to go into quarantine.
 > 
@@ -208,6 +232,7 @@ I got up at around 4:30 a.m., drank one or two cups of coffee and ate two Americ
 
 The rule that nobody is allowed to work alone is, however, applied somewhat inconsistently. I would need an entire chapter to describe this double standard. Perhaps I'll get around to writing it one day.
 
+</details>
 ---
 
 ![](2012-2021-163447.webp)

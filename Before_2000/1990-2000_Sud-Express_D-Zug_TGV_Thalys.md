@@ -1,4 +1,4 @@
-
+ - [Index](../Index.md)
 ### A Viagem 
 
 #### Wuppertal-Langerfeld → Mangualde 
@@ -35,7 +35,7 @@ An Weihnachten klappt das selten, da der Zug überfüllt war und einige Passagie
 Ein oder zwei Tage vor dem Weihnachtswochenende war es relativ normal, den Luxus zu genießen, sich ein Abteil mit ein oder zwei weiteren Fahrgästen zu teilen und die 4 von 8 Sitze nutzen zu können, um uns hinzulegen und erholsam zu schlafen. Manchmal mussten wir in der Gegenrichtung den Frühschichtarbeitern Platz machen, die ab Burgos eingestiegen waren.
 #### Nach dem TGV: 
 
-> Thalys: Köln - Paris 06h30 , die spätere Verbindung waren meistens ausgebucht. 
+> Abfahrt um 06h30 mit dem Thalys von  Köln  nach → Paris  , die spätere Verbindung waren meistens ausgebucht. 
 > Wartezeiten von mehr als 4 Stunden 
  
 Abfahrt von Paris-Montaparnasse :  aprox. 14h00
@@ -92,3 +92,9 @@ Am 14. Dezember 1997 fuhr der erste Thalys-Zug auf der Strecke zwischen Paris ü
 
 Der beliebteste Zug auf der Strecke ist der THA 9471, der täglich von Paris um 17:55 abfährt und in Dortmund um 22:43 ankommt. Deutsche Reisende legen Wert auf Komfort und schätzen das Verpflegungsangebot im Zug.
 
+---
+### ➢
+
+↪ [Index](../Index.md)
+
+ ...→

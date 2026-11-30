@@ -12,9 +12,9 @@ Em Portugal? O país que deixei por falta de perspetivas.
 
 Em Viseu? A cidade e o distrito a que pertenci – ou pertenço?
 
-Será em Sátão, o concelho e a vila onde concluí o ciclo preparatório, ou melhor, o 6.º ano de escolaridade?
+Será em Sátão, o concelho e a Vila onde concluí o ciclo preparatório, ou melhor, o 6.º ano de escolaridade?
 
-Ou será em Ferreira de Aves, a junta de freguesia e paróquia onde nasci e na qual estou inscrito no registo de batismo?
+Ou será em Ferreira de Aves, a Junta de Freguesia e Paróquia onde nasci e na qual estou inscrito no registo de batismo?
 
 **Emigrei nos anos 80 e  sonhava com um regresso diferente.**
 
@@ -25,7 +25,7 @@ Foram sempre as daqui; as de lá nunca foram questionadas nem mencionadas, e qua
 
 #### Emigrar e voltar
 
-Dos que emigraram para o Brasil nas décadas de 40, 50 ou 60, poucos voltaram. Aqueles que conseguiram juntar uns trocados para visitar Portugal, conhecendo bem as exigências e expectativas dos de cá, pagavam uns copos, punham a filarmónica a tocar, o povo a trembelicar e contavam histórias maravilhosas dos «Brasiles». Dos que emigraram para as colónias, muitos já não conseguiram regressar e outros procuraram mais tarde a sua sorte noutros países. Já aqueles que foram obrigados a voltar, porque estavam a tirar a liberdade a outros, tentaram passar despercebidos na sociedade portuguesa, pois já não havia patacas a chocalhar nos bolsos para pagar os copos aos clientes da «Taberna do Zé-Povinho».
+Dos que emigraram para o Brasil nas décadas de 40, 50 ou 60, poucos voltaram. Aqueles que conseguiram juntar uns trocados para visitar Portugal, conhecendo bem as exigências e expectativas dos de cá, pagavam uns copos, punham a filarmónica a tocar, o povo a trembelicar e contavam histórias maravilhosas dos «Brasiles». Dos que emigraram para as colónias, muitos já não conseguiram regressar e outros procuraram mais tarde a sua sorte noutros países. Já aqueles que foram obrigados a voltar, porque estavam a tirar a liberdade a outros, tentaram passar despercebidos na sociedade portuguesa, pois já não havia Patacas de ouro a chocalhar nos bolsos para pagar os copos aos clientes da «Taberna do Zé-Povinho».
 
 Depois, surgiu a França como a terra prometida. Muitos daqueles que não conseguiram obter documentos legais partiram e atravessaram os Pirenéus clandestinamente, «a salto» — e não estavam tão bem equipados como eu quando percorri o _Camino Francés_ e atravessei os Pirenéus na direção oposta. Quem fez essa travessia nos anos 60 ou 70 contava histórias que pareciam de outro mundo.
 

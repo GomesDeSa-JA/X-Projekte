@@ -49,7 +49,7 @@ Quando o meu pai voltou definitivamente para Portugal, estava firmemente decidid
 
 Nach der Arbeit ein kühles Bierchen und zum Mittag- oder Abendessen ein guter französischer Wein vom Weingut – aber wie sollte man das den Italienern erklären? 
 
-Und so trank er die ganze Saison über nur Bier
+Und so trank er die ganze Saison über nur Bier.
 
 ---
 **-  Einer der letzten Kuhwagen im Dorf.** "Ochsenkarren"
