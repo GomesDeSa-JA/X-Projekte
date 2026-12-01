@@ -1,7 +1,7 @@
  - [Index](../Index.md)
 
 ---
-> ### 1986/87 Emmerich – Hoppsches Konvikt
+> ### 🇩🇪1986/87 Emmerich – Hoppsches Konvikt
 > 
 > So viele Erinnerungen, so viele Träume – wo sind sie geblieben?  
 > Ich könnte eine ganze Enzyklopädie mit meinen Erinnerungen füllen; ich weiß nicht, ob mir die Worte dafür ausreichen würden, aber mit der Zeit lässt sich vielleicht eine kleine Sammlung zusammenstellen.
@@ -50,7 +50,7 @@ Heute existiert das Gebäude nicht mehr. Es wurde abgerissen und machte Platz f�
 
 ---
 
-> ### 1986/87 Emmerich – Internato Hopp (Hoppsches Konvikt)
+> ### 🇵🇹 1986/87 Emmerich – Internato Hopp (Hoppsches Konvikt)
 > 
 > Tantas lembranças, tantos sonhos – onde foram parar?  
 > Eu poderia encher uma enciclopédia inteira com as minhas memórias; não sei se as palavras me bastariam para isso, mas, com o tempo, talvez dê para reunir uma pequena coletânea.
@@ -99,7 +99,7 @@ Hoje, o edifício já não existe. Foi demolido para dar lugar a novas construç
 
 ---
 
-> ### 1986/87 Emmerich – Internado Hopp (Hoppsches Konvikt)
+> ### 🇪🇸 1986/87 Emmerich – Internado Hopp (Hoppsches Konvikt)
 > 
 > Tantos recuerdos, tantos sueños, ¿dónde han quedado?  
 > Podría llenar toda una enciclopedia con mis recuerdos; no sé si me alcanzarían las palabras para ello, pero con el tiempo quizá se pueda reunir una pequeña colección.
@@ -149,7 +149,7 @@ Hoy el edificio ya no existe. Fue demolido para dejar espacio a nuevas construcc
 
 ---
 
-> ### 1986/87 Emmerich – Hopp Boarding School (Hoppsches Konvikt)
+> ### 🇬🇧 1986/87 Emmerich – Hopp Boarding School (Hoppsches Konvikt)
 > 
 > So many memories, so many dreams – where have they gone?  
 > I could fill an entire encyclopedia with my memories; I don't know if I would have enough words for it, but over time, perhaps a small collection can be put together.
