@@ -2,16 +2,10 @@
 
 #### 2023 Febreiro
 
-#### Haan → Düsseldorf
+#### Haan → Düsseldorf →  Braga "ou  Coimbra"  
+> –greve na CP, segui – → Porto → Viana do Castelo       
 
-
-
-![](20230211-0817-Düsseldorf-Braga-ou-Coimbra.webp)
-
-
-Düsseldorf →  Braga "ou  Coimbra"  –greve na CP, segui – → Porto → Viana do Castelo       
-
-![](media02/20230212-1800-Redeexpresso_Porto_Viana-do-Castelo.webp)
+![](media-2/20230211-0817-Düsseldorf-Braga-ou-Coimbra.webp) ![](media02/20230212-1800-Redeexpresso_Porto_Viana-do-Castelo.webp)
 
 ---
 ### ➢

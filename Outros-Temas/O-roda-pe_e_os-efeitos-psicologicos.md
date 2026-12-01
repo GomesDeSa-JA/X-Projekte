@@ -193,8 +193,13 @@ Entraram também na taberna local como **Refugiados‑da‑Sede** e tiveram cont
 <details>
 <summary></summary>
 
-Dicionário Público GdSJA / IwiekDadD_****_Cabraz_**_: (Cabrão + capaz) — Pessoa ou ser com capacidades de cabrazear.  
-_**_Cabrazear_**_: ser capaz de tudo ou tomar sempre uma posição geral._
+Dicionário Público GdSJA[IwiekDadD]
+
+**Cabraz:**  (Cabrão + capaz) — Pessoa ou ser com capacidades de cabrazear.  
+
+**Cabrazear** : *ser capaz de tudo ou tomar sempre uma posição geral.*
+
+---
 
 </details>
 
@@ -377,8 +382,6 @@ Os revoltados chamam‑lhes _“_**_Os Anestesistas_**_”_, afirmando que só q
 — Como teve conhecimento deste plano nacional, se ele ainda não foi aprovado nem publicado no Diário da República?
 
 — Eu, como Doutora e perita em Bem‑Estar, tenho o dever de estar sempre acordada e bem informada sobre todas as decisões do Governo que interfiram na minha comodidade. Por isso, uso os meus bons relacionamentos: tenho uma rede de informantes infiltrados e anónimos no Grupo‑de‑Indisciplinados e estou sempre em contacto com os meus bons amigos da Comissão _“_**_Chove ou não Chove, Talvez Faça Sol_**_”_. Assim posso vir aqui à televisão mostrar ao povo a minha inteligência preocupada em saber se amanhã faz sol ou vai trovejar.
-
-— Compreendo. Pode insinuar, de forma subtil e sem trair os seus relacionamentos, que regras serão impostas ao cidadão e, caso não sejam respeitadas, que consequências haverá?
 
 — Compreendo. Pode insinuar, de forma subtil e sem trair os seus relacionamentos, que regras serão impostas ao cidadão e, caso não sejam respeitadas, que consequências haverá?
 

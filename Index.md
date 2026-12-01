@@ -6,6 +6,8 @@
 #### A
 [🔠](#Index) 
 
+- [Akademie Klausenhof Emmerich – Hoppsches Konvikt](Before_1990/19860901_Akademie-Klausenhof_Hoppschen_Konvikt.md)
+- 
 -  [A gestão tradicional da paisagem](Before_1960/A-gestao-tradicional-da-paisagem.md)
 - 
 
@@ -16,7 +18,7 @@
 - 
 -  [Rechnung ohne Rechtsberatung](202205-202506_O-Processo/20230203_Rechnung-ohne-Rechtsberatung.md)
 - 
--  [Haan → Viana do Castelo → Nelas](20230211_Haan_Viana-do-Castelo_Nelas.md)
+-  [Haan → Viana do Castelo → Nelas](202205-202506_O-Processo/20230211_Haan_Viana-do-Castelo_Nelas.md)
 - 
 ---
 
