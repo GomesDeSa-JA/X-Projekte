@@ -69,6 +69,7 @@ In einigen Fällen waren tatsächlich gesetzliche Änderungen die Ursache für d
 
 > **Während des Lockdowns in meiner Wohnung in April 2020 habe ich auch etwas über die Demokratie in Portugal gelernt, und wenn Portugal und die Portugiesen in allen Situationen immer so reagieren würden, hätten wir vielleicht ein anderes Portugal.**
 
+---
 #### **Die fünf Punkte des portugiesischen Präsidenten:** 
 
 Listen Sie diese im Details in die 4 Sprachen auf und analysieren Sie jeden einzelnen im Hinblick auf die Demokratie und einen moderaten und besonnenen Umgang mit den Regeln, die eine ganze Nation in Gefangenschaft halten können.“
@@ -245,7 +246,7 @@ Eine Demokratie beweist ihre Stärke nicht dadurch, dass sie möglichst viele Ve
 </details>
 
 ---
-#### **Eine Geschichte aus dem Lockdown: Wenn Aufklärung auf Ahnungslosigkeit trifft**
+### **Eine Geschichte aus dem Lockdown: Wenn Aufklärung auf Ahnungslosigkeit trifft**
 
 Während des Lockdowns las ich im Internet eine Geschichte, die mir besonders im Gedächtnis geblieben ist. 
 
@@ -278,22 +279,6 @@ Schließlich, so seine Überlegung, nutzt dieses subversive Virus gerade die auf
 Die Menschen waren zwar informiert, aber ahnungslos. Wenn sie im Fernsehen die Nachrichten sahen, sagten sie nämlich: „Das betrifft doch nur Lissabon oder das Ausland. Mit uns hier auf dem Land hat das nichts zu tun.“
 
 Glücklicherweise reagierte die Provedora de Justiça besonnen. Sie prüfte die Angelegenheit, klärte die Situation auf und erklärte die Forderung nach einem solchen militärischen Eingreifen für unverhältnismäßig. Damit wurde dem Antrag des Presidente da Junta de Freguesia nicht stattgegeben.
-
-<details>
-<summary>Die nicht indoktrinieten von "Trás dos Montes"</summary>
-
-Außerdem möchte ich eine Geschichte damit  verbinden bzw.  erzählen, die ich während des Lockdowns im Internet gelesen habe . 
-
-**Die Geschichte lautet wie folgt:** Während sich in Portugal alle vorbildlich verhielten – angefangen bei den Gesetzgebern über den Zivilschutz, das Gesundheitssystem und die entsprechenden Einrichtungen, die Polizei, die Guarda Civil (GNR) bis hin zu den einzelnen Bezirken und schließlich den „Juntas de Freguesia“ mit ihren Vorsitzenden und den Förstern, die ebenfalls Aufklärungsarbeit leisteten, wurden aus diesem Grund  die Regeln sehr schnell festgelegt und durchgesetzt.
-Anderes in  Spanien und Frankreich, da dauert die Umsetzung der Regeln, aufgrund früherer innerpolitischer Auseinandersetzungen etwas länger. So kamen viele nicht indoktrinierte Portugiesen aus Frankreich, um ihre Verwandten in Portugal zu besuchen, und **was geschah, als sie im Dorf ankamen?** Sie umarmten Bekannte und Verwandte und küssten sie sehr innig; die Menschen aus Frankreich und Belgien sind dabei besonders überschwänglich. Während in Portugal zwei Küsse ausreichen – einer auf die rechte und einer auf die linke Wange –, sind es in Frankreich vier Küsse: einer auf die linke, einer auf die rechte, noch einer auf die linke und noch einer auf die rechte; und genau dieses Verhalten erhöht das Ansteckungsrisiko exponentiell.
-
-Was würde ein „Presidente-da-Junta-de-Freguesia“ tun, wenn er Zeuge eines solchen Verhaltens würde, das die Nation in Gefahr bringt, und dabei nur einen Zivilgardisten und einen Förster an seiner Seite hätte? Er schreibt nach Lissabon und fordert das sofortige Eingreifen der Streitkräfte, um die Menschen, die in den Bergen leben, aufzuklären, denn dieser subversive Virus nutzt aufgeklärte, aber ahnungslose Menschen aus, um die Nation in Gefahr zu bringen.
-
-> **Die Menschen waren zwar informiert, aber ahnungslos, denn wenn sie die Nachrichten im Fernsehen sahen, sagten sie, das betreffe nur Lissabon oder das Ausland und habe nichts mit uns zu tun.**
-
-Glücklicherweise reagierte die „Provedora de Justiça“ besonnen, klärte die Situation auf und erklärte den Antrag für unverhältnismäßig, sodass der Forderung des „Presidente-da-Junta-de-Freguesia“ nicht stattgegeben wurde.
-
-</details>
 
 ---
 #### Was steckt hinter dieser Geschichte?
@@ -387,9 +372,9 @@ Das passt sowohl zu den fünf Grundsätzen des Präsidenten als auch zu deiner G
 
 #### Nach einer wahren Vorlage
 
-> ***Diese Geschichte, die ich oben etwas satirisch verfasst habe, hat sich tatsächlich zugetragen, denn wenn lokale Politiker in einer derart extremen Situation mit begrenzten Ressourcen und Personal versuchen, die Lage unter Kontrolle zu bringen, und da sie nicht alles umfassend kontrollieren können, stellen sie letztendlich Forderungen wie diese. 
-> 
-> Es gabt auch Berichte über Gruppen von Jugendlichen, die die Polizei herausgefordert haben, woraufhin diese gelassen reagierte und öffentlich versuchte, die Gefahr dieses rebellischen Verhaltens zu verdeutlichen, ohne die Jugendlichen zum Staatsfeind Nummer eins zu machen.***
+> **Diese Geschichte, die ich oben etwas satirisch verfasst habe, hat sich tatsächlich zugetragen, denn wenn lokale Politiker in einer derart extremen Situation mit begrenzten Ressourcen und Personal versuchen, die Lage unter Kontrolle zu bringen, und da sie nicht alles umfassend kontrollieren können, stellen sie letztendlich Forderungen wie diese**. 
+
+> ***Es gabt auch Berichte über Gruppen von Jugendlichen, die die Polizei herausgefordert haben, woraufhin diese gelassen reagierte und öffentlich versuchte, die Gefahr dieses rebellischen Verhaltens zu verdeutlichen, ohne die Jugendlichen zum Staatsfeind Nummer eins zu machen***.
 
 Das ist eine wichtige Klarstellung. Damit verändert sich die Einordnung der Geschichte wesentlich. Ich würde sie nicht mehr als möglicherweise satirische Erzählung behandeln, sondern als einen tatsächlichen Vorgang, der eine interessante Schwäche im Umgang mit außergewöhnlichen Situationen sichtbar macht.
 
@@ -413,7 +398,7 @@ Das ist nicht unbedingt Ausdruck von Machtmissbrauch oder böser Absicht. Es kan
 
 Ich würde deshalb die betreffende Passage in deinem Text anders interpretieren und auch etwas differenzierter formulieren:
 
-**Der Vorsitzende der Junta de Freguesia war nicht einfach ein Politiker, der übertrieben reagierte. Er war ein lokaler Verantwortlicher, der mit begrenzten Mitteln eine außergewöhnliche Situation bewältigen sollte.** Seine Forderung nach militärischer Unterstützung kann man als Ausdruck dieser Überforderung verstehen. Das bedeutet nicht automatisch, dass die Forderung verhältnismäßig war. Genau dafür braucht es übergeordnete Institutionen, die solche Entscheidungen beurteilen.
+**Der Vorsitzende der Junta de Freguesia war nicht einfach ein Politiker, der übertrieben reagierte. Er war ein lokaler Verantwortlicher, der mit begrenzten Mitteln eine außergewöhnliche Situation bewältigen sollte.** Seine Forderung nach militärischer Unterstützung kann man als Ausdruck dieser Überforderung verstehen. Das bedeutet nicht automatisch, dass die Forderung verhältnismäßig war. Genau dafür braucht es übergeordnete Institutionen, die solche Entscheidungen beurteilen.**
 
 #### **Das Verhalten der Polizei ist ein besonders interessantes Gegenbeispiel**
 
@@ -465,7 +450,6 @@ Ich würde diese Gedanken in deinem ursprünglichen Text unbedingt beibehalten. 
 <details>
 <summary>KI-Bemerkung</summary>
 
-
 Ich habe den Text sprachlich überarbeitet, die Chronologie etwas klarer herausgearbeitet und einige Übergänge geglättet. Dabei habe ich versucht, deinen persönlichen Erzählstil, insbesondere die ironischen und gelegentlich provokanten Bemerkungen, zu erhalten.
 
 Einige Formulierungen habe ich präzisiert, ohne die ursprüngliche Aussage zu verändern. Besonders wichtig war mir, dass der Kontrast zwischen Deutschland und Portugal, die Beobachtungen während der Pandemie und schließlich die persönliche Entscheidung, nach Portugal zurückzukehren, als zusammenhängende Geschichte erkennbar bleiben.
@@ -504,6 +488,26 @@ Im Jahr Dezember 2021 war ich in Portalegre, um mir einen Eindruck von der Stadt
 Zudem haben sich bestimmte Regeln und Bedingungen sowohl bei Booking.com als auch bei Bahn- und Busunternehmen geändert, doch diese Änderungen wurden nicht eindeutig als solche gekennzeichnet, sondern als Systemfehler abgetan. In einigen Fällen waren gesetzliche Änderungen die Ursache für diese sogenannten Systemfehler, doch auch die Ausnutzung der Situation – insbesondere im Fall von Booking.com – wurde dem Internet zugeschrieben, obwohl die Nutzer dieses Systems tatsächlich die Möglichkeit haben, die ihnen zur Verfügung stehende Option auszuwählen.
 
 </details>
+
+---
+
+<details>
+<summary>Die nicht indoktrinieten von "Trás dos Montes"</summary>
+
+Außerdem möchte ich eine Geschichte damit  verbinden bzw.  erzählen, die ich während des Lockdowns im Internet gelesen habe . 
+
+**Die Geschichte lautet wie folgt:** Während sich in Portugal alle vorbildlich verhielten – angefangen bei den Gesetzgebern über den Zivilschutz, das Gesundheitssystem und die entsprechenden Einrichtungen, die Polizei, die Guarda Civil (GNR) bis hin zu den einzelnen Bezirken und schließlich den „Juntas de Freguesia“ mit ihren Vorsitzenden und den Förstern, die ebenfalls Aufklärungsarbeit leisteten, wurden aus diesem Grund  die Regeln sehr schnell festgelegt und durchgesetzt.
+Anderes in  Spanien und Frankreich, da dauert die Umsetzung der Regeln, aufgrund früherer innerpolitischer Auseinandersetzungen etwas länger. So kamen viele nicht indoktrinierte Portugiesen aus Frankreich, um ihre Verwandten in Portugal zu besuchen, und **was geschah, als sie im Dorf ankamen?** Sie umarmten Bekannte und Verwandte und küssten sie sehr innig; die Menschen aus Frankreich und Belgien sind dabei besonders überschwänglich. Während in Portugal zwei Küsse ausreichen – einer auf die rechte und einer auf die linke Wange –, sind es in Frankreich vier Küsse: einer auf die linke, einer auf die rechte, noch einer auf die linke und noch einer auf die rechte; und genau dieses Verhalten erhöht das Ansteckungsrisiko exponentiell.
+
+Was würde ein „Presidente-da-Junta-de-Freguesia“ tun, wenn er Zeuge eines solchen Verhaltens würde, das die Nation in Gefahr bringt, und dabei nur einen Zivilgardisten und einen Förster an seiner Seite hätte? Er schreibt nach Lissabon und fordert das sofortige Eingreifen der Streitkräfte, um die Menschen, die in den Bergen leben, aufzuklären, denn dieser subversive Virus nutzt aufgeklärte, aber ahnungslose Menschen aus, um die Nation in Gefahr zu bringen.
+
+> **Die Menschen waren zwar informiert, aber ahnungslos, denn wenn sie die Nachrichten im Fernsehen sahen, sagten sie, das betreffe nur Lissabon oder das Ausland und habe nichts mit uns zu tun.**
+
+Glücklicherweise reagierte die „Provedora de Justiça“ besonnen, klärte die Situation auf und erklärte den Antrag für unverhältnismäßig, sodass der Forderung des „Presidente-da-Junta-de-Freguesia“ nicht stattgegeben wurde.
+
+</details>
+
+---
 
 </details>
 

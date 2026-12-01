@@ -16,7 +16,7 @@
 - 
 -  [Rechnung ohne Rechtsberatung](202205-202506_O-Processo/20230203_Rechnung-ohne-Rechtsberatung.md)
 - 
--  [Haan → Viana do Castelo → Nelas](202205-202506_O-Processo/20230216_Haan_Viana-do-Castelo_Nelas.md)
+-  [Haan → Viana do Castelo → Nelas](20230211_Haan_Viana-do-Castelo_Nelas.md)
 - 
 ---
 
@@ -129,6 +129,7 @@
  [🔠](#Index) 
 
 - [Handy Chronik](Outros-Temas/Handy_Telemovel-Chronik.md)
+- 
 - 
 
 -   [Horacio Coimbra Rodrigues](202205-202506_O-Processo/Infos_Horacio-Coimbra-Rodrigues.md)
@@ -261,6 +262,7 @@
 - 
 -   [Readme_Rents_and-affordable-prices](Readme_Rents_and-affordable-prices.md)
 - 
+-   [O roda pé e os efeitos psicológicos](Outros-Temas/O-roda-pe_e_os-efeitos-psicologicos.md)
 - -
 
 
@@ -281,7 +283,7 @@
 
 -  [Os Tanganhos ](Before_1990/Os-Tanganhos_A-Lenha.md)
 - 
-- [Telemóvel Chronik](Outros-Temas/Handy_Telemovel-Chronik.md)
+-  [Telemóvel Chronik](Outros-Temas/Handy_Telemovel-Chronik.md)
 - 
 
 ---
@@ -289,7 +291,7 @@
  [🔠](#Index) 
 
 - 
-- [Uebertreibung](202205-202506_O-Processo/Uebertreibung.md)
+-  [Uebertreibung](202205-202506_O-Processo/Uebertreibung.md)
 - 
 
 ---
@@ -299,6 +301,10 @@
 -  [Vinte anos: Muito mais que duas Semanas na Vida](Before_2000/20anos_Muito-mais-que-duas_Semanas_na_vida.md)
 - 
 -   [Villa Cathala – Maison des Arts  ](Before_2010/20090628-20090717_Villa-Cathala-Maison-des-arts.md)
+- 
+-   [Valença do Minho –Biblioteca Municipal– ](202205-202506_O-Processo/20220829-0900-1600_Biblioteca_Municipal-de-Valença.md)
+- 
+- 
 
 
 ---

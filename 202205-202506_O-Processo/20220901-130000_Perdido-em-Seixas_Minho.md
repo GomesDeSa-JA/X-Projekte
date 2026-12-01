@@ -34,6 +34,10 @@ Er hatte nur einen Pilgerführer dabei.
 
 Ich wünsche ihm eine gute Reise nach Redondela und einen guten Weg nach Santiago de Compostela – und im Leben.
 
+ - **Eine Randbemerkung:** In den 80er Jahren hätte ein französischer Pilger in ähnlichen Situationen Hilfe von einem Bahnhofsmitarbeiter in Deutschland erhalten; seit den 90er Jahren hat Deutschland jedoch die Informationsdienste an kleinen Bahnhöfen an die portugiesischen Verhältnisse angepasst. 
+ 
+ Dieses Wissen hilft zwar niemandem, trägt aber vielleicht dazu bei, besser mit solchen Situationen umzugehen und sie zu akzeptieren.
+
 </details>
 
 ---
@@ -68,7 +72,11 @@ Só tinha um guia de peregrinação consigo.
 
 Desejo-lhe uma boa viagem até Redondela e um bom caminho até Santiago de Compostela – e na vida.
 
-Traduzido com a versão gratuita do tradutor - DeepL.com
+
+- **Uma nota à margem:** nos anos 80, um peregrino francês teria recebido ajuda de um funcionário de uma estação ferroviária na Alemanha em situações semelhantes; no entanto, a partir dos anos 90, a Alemanha adaptou os serviços de informação nas pequenas estações ferroviárias às condições portuguesas. 
+
+Embora este conhecimento não ajude ninguém, talvez contribua para lidar melhor com essas situações e para as aceitar.
+
 
 ---
 
@@ -112,6 +120,9 @@ Solo llevaba consigo una guía de peregrinos.
 
 Le deseo un buen viaje a Redondela y un buen camino a Santiago de Compostela —y en la vida—
 
+- **Una nota al margen:** en los años 80, un peregrino francés habría recibido ayuda de un empleado de una estación de tren en Alemania en situaciones similares; sin embargo, a partir de los años 90, Alemania adaptó los servicios de información de las pequeñas estaciones de tren a las condiciones portuguesas. Aunque este dato no sirva de ayuda a nadie, quizá contribuya a afrontar mejor estas situaciones y a aceptarlas.
+
+
 </details>
 
 ---
@@ -147,6 +158,11 @@ He complained that there was nowhere to get information.
 He only had a pilgrim’s guide with him.
 
 I wish him a safe journey to Redondela and a safe journey to Santiago de Compostela – and in life.
+
+**A side note:** in the 1980s, a French pilgrim would have received help from a railway station staff member in Germany in similar situations; however, from the 1990s onwards, Germany adapted the information services at small railway stations to match those in Portugal. 
+
+Although this information is of no practical use to anyone, it may help us to cope better with such situations and to accept them.
+
 
 </details>
 

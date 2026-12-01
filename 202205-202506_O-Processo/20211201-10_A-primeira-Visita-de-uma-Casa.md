@@ -5,7 +5,7 @@
 01-10 de Dezembro de 2022
 
 
-![](20211201-10-130616-A-primeira-visita-de-uma-casa.webp)
+![](media-0/20211201-10-130616-A-primeira-visita-de-uma-casa.webp)
 
 
 ---
