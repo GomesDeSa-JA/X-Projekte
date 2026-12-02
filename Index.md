@@ -315,7 +315,7 @@
 - 
 -   [Valença do Minho –Biblioteca Municipal– ](202205-202506_O-Processo/20220829-0900-1600_Biblioteca_Municipal-de-Valença.md)
 - 
--  [Vila-Seca_e_a-Crise-do-Bem-Estar](Vila-Seca_e_a-Crise-do-Bem-Estar.md)
+-  [Vila Seca e a Crise do Bem-Estar](Outros-Temas/Vila-Seca_e_a-Crise-do-Bem-Estar.md)
 - 
 
 

@@ -406,8 +406,10 @@ Agora vamos interromper o nosso programa para a publicidade.
 
 ![](Media01/GdsJA.webp)
 
----
+
 </details>
+
+---
 ### ➢
 
 ↪ [Index](../Index.md)
