@@ -235,6 +235,7 @@ The rule that nobody is allowed to work alone is, however, applied somewhat inco
 </details>
 ---
 
+
 ![](2012-2021-163447.webp)
 **↑ Im Sommer | Verão ↑**
 ![](2012-2021-163627.webp)

@@ -27,6 +27,11 @@ E quando ouvia esses números e os comparava com as notícias na  «roda-pé», 
 > **Para chamar a atenção para estas situações, que eu próprio não consigo enquadrar do ponto de vista da psicologia social, escrevi uma história satírica — ou será que é mais irónica? — .** 
 
 ---
+[Vila-Seca e a Crise do Bem-Estar](Vila-Seca_e_a-Crise-do-Bem-Estar.md)
+
+<details>
+<summary>Vila-Seca e a Crise do Bem-Estar</summary>
+
 ## Vila Seca
 
 > Como a falta de uma molécula de água deu origem a uma reportagem televisiva sensacionalista e exagerada. 
@@ -402,7 +407,7 @@ Agora vamos interromper o nosso programa para a publicidade.
 ![](Media01/GdsJA.webp)
 
 ---
-
+</details>
 ### ➢
 
 ↪ [Index](../Index.md)

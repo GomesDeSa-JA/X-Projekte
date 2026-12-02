@@ -6,7 +6,7 @@
 #### A
 [🔠](#Index) 
 
-- [Akademie Klausenhof Emmerich – Hoppsches Konvikt](Before_1990/19860901_Akademie-Klausenhof_Hoppschen_Konvikt.md)
+-  [Akademie Klausenhof Emmerich – Hoppsches Konvikt](Before_1990/19860901_Akademie-Klausenhof_Hoppschen_Konvikt.md)
 - 
 -  [A gestão tradicional da paisagem](Before_1960/A-gestao-tradicional-da-paisagem.md)
 - 
@@ -61,7 +61,11 @@
 
 >*⚠️  Internal links that don't work on GitHub*
 
+<details>
+<summary>⚠️ Os Caminhos</summary>
+
 ##### [Os Caminhos](Camino-del-Salvador/Os_Caminhos.md)
+
 - ↪ [A-Promessa-Herdada](A-Promessa-Herdada.md)
 - ↪ [Caminho de Fatima ](Camino-del-Salvador/Caminhos-de-Fatima/2_Santiago_Fatima_2019/Caminho-de-Fatima_Etapas.md)
 - ↪ [Rota Carmelita](Fatima_Rota-Carmelita_Etapas.md)
@@ -73,9 +77,10 @@
 - ↪ [Camino del Salvador ](Camino-del-Salvador_Etappen.md)
 - ↪ [Camino del Norte ](Jakobswege/07_Camino-del-Norte_2024/Camino-del-Norte_Etapas.md)
 - ↪ [Camino Inglés ](../08_Camino-Inglés_2025/Camino-Ingles_Etapas.md)
-- 
----
 
+</details>
+
+---
 -  
 -  
 - 
@@ -227,6 +232,7 @@
 - 
 -  
 ---
+
 - 
 -  
 
@@ -266,7 +272,7 @@
 -   [Readme_Rents_and-affordable-prices](Readme_Rents_and-affordable-prices.md)
 - 
 -   [O roda pé e os efeitos psicológicos](Outros-Temas/O-roda-pe_e_os-efeitos-psicologicos.md)
-- -
+- 
 
 
 
@@ -285,6 +291,8 @@
  [🔠](#Index) 
 
 -  [Os Tanganhos ](Before_1990/Os-Tanganhos_A-Lenha.md)
+- 
+-  [A-Taberna-do-Senhor-Valdemar](Before_1970/A-Taberna-do-Senhor-Valdemar.md)
 - 
 -  [Telemóvel Chronik](Outros-Temas/Handy_Telemovel-Chronik.md)
 - 
@@ -307,6 +315,7 @@
 - 
 -   [Valença do Minho –Biblioteca Municipal– ](202205-202506_O-Processo/20220829-0900-1600_Biblioteca_Municipal-de-Valença.md)
 - 
+-  [Vila-Seca_e_a-Crise-do-Bem-Estar](Vila-Seca_e_a-Crise-do-Bem-Estar.md)
 - 
 
 

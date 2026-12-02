@@ -8,15 +8,7 @@
 
 #### **O Compreender**
 
-Diplomado em literatura no ciclo preparatório, com profundos lapsos na ortografia e capacidades ilimitadas no meu bom português rudimentar, só me falta encontrar as palavras certas e numa composição literária escrever este processo de uma forma para todos compreensível.
-
-#### Os Gregos Antigos
-
-A causa de todos os meus problemas foi o meu desconhecimento sobre os gregos antigos. Agora já é demasiado tarde, e o esforço para corrigir este erro na minha vida seria imensurável.
-
-#### A Compreensão
-
-Com um diploma de literatura da classe preparatória, com graves erros ortográficos e capacidades ilimitadas no meu português rudimentar, só me falta encontrar as palavras certas e descrever este processo num ensaio literário de forma a que seja compreensível para todos.
+Com um diploma de literatura da ciclo  preparatório, com graves erros ortográficos e capacidades ilimitadas no meu português rudimentar, só me falta encontrar as palavras certas e descrever este processo num ensaio literário de forma a que seja compreensível para todos.
 
 #### A Leitura, a Escrita
 
@@ -86,12 +78,6 @@ Wenn ich Altgriechisch studiert hätte, würde ich die alten Philosophen lesen, 
 „Ja! Ich glaube schon.“
 
 In die Dunkelheit des Wissens sehe ich einen Lichtstrahl und glaube, erleuchtet zu sein, und dann bricht der Boden unter meinen Füßen zusammen. Ich lande in einem Wissensloch, und nur die Hoffnung auf den sonnigen Morgen hält meine Augen offen.
-
-
-
-
-
-
 
 ---
 
