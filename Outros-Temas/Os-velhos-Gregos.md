@@ -8,7 +8,7 @@
 
 #### **O Compreender**
 
-Com um diploma de literatura da ciclo  preparatório, com graves erros ortográficos e capacidades ilimitadas no meu português rudimentar, só me falta encontrar as palavras certas e descrever este processo num ensaio literário de forma a que seja compreensível para todos.
+Com um diploma de literatura do ciclo  preparatório, com graves erros ortográficos e capacidades ilimitadas no meu português rudimentar, só me falta encontrar as palavras certas e descrever este processo num ensaio literário de forma a que seja compreensível para todos.
 
 #### A Leitura, a Escrita
 

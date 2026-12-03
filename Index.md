@@ -198,6 +198,12 @@
 -  [Lima – Madrid](Outros-Temas/Lima-Madrid.md) 
 - 
 -  [O Milho,  Der Mais, El Maîz, The Maize ](Before_1990/Experiencias-na-Vida_O-Milho.md)
+- 
+- [A Malha e umas Cervejas frescas](Before_2000/A-Malha-e-Umas-Cervejas-frescas.md)
+	-  Das Dreschen und ein paar kühle Bier
+		-   La trilla e unas cervezas fresquitas
+			-  The Threshing and a few cold beers
+
 
 
 ---

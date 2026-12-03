@@ -17,7 +17,7 @@ Neste contexto, existia uma prática profundamente enraizada na economia domést
 
 Dizia-se «levar uns tanganhos» quando alguém regressava dos campos trazendo algumas pernadas secas de pinheiro. Já «ir aos tanganhos» significava dedicar-se especificamente a essa atividade: cortar apenas as pernadas secas dos pinheiros, utilizando uma pedoua presa a um cabo comprido, conhecido como vara delegada. Este instrumento tradicional permitia alcançar os ramos mais altos sem danificar a árvore.
 
-Muitas pessoas/mulheres não possuíam pinhais nem terras próprias. Viviam do trabalho à jorna, de pequenas culturas agrícolas e daquilo que a natureza lhes oferecia. Por vezes, pediam autorização aos proprietários; noutras ocasiões, aproveitavam aqui e ali algumas pernadas secas, sempre com o cuidado de respeitar os costumes e as regras da comunidade.
+Muitas pessoas/mulheres não possuíam pinhais nem terras próprias. Viviam do trabalho à jornada ou como se dizia na aldeia "andavam ao dia", de pequenas culturas agrícolas e daquilo que a natureza lhes oferecia. Por vezes, pediam autorização aos proprietários; noutras ocasiões, aproveitavam aqui e ali algumas pernadas secas, sempre com o cuidado de respeitar os costumes e as regras da comunidade.
 
 Com essas pernadas faziam um molho de tanganhos, que atavam com um vencilho de giestas, preparado a partir das vergas flexíveis dessa planta. Para transportar o molho, utilizavam a redulha, equilibrando-o sobre a cabeça com a destreza característica das mulheres do campo.
 
@@ -75,7 +75,7 @@ Era uma forma de gestão tradicional da paisagem, realizada através das necessi
 
 #### Uma questão de linguagem: pegar o lume ou pegar fogo?
 
-Não me lembro de se utilizar a expressão «acender o fogo» para falar do lume doméstico ou das fogueiras. Na minha memória, dizia-se habitualmente «acender o lume» ou «fazer uma fogueira».
+Não me lembro de se utilizar a expressão «acender o fogo» para falar do lume doméstico ou das fogueiras. Na minha memória, dizia-se habitualmente «pegar ou acender o lume» ou «fazer uma fogueira».
 
 **«Pegar o fogo» ou «pôr o fogo»**, pelo contrário, sempre foram expressões associadas à provocação de incêndios florestais, ou seja, a um ato criminoso.
 

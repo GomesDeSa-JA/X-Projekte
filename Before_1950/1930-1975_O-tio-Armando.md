@@ -12,6 +12,8 @@ Ich vermute, dass er zwischen 1931 und 1933 geboren wurde.
 
 Als ich einen kleinen Gedenkstein als Erinnerung an ihn auf seinem Grab – oder besser gesagt, auf dem Grab meiner Großmutter – aufstellen lassen wollte, gelang es mir nicht mehr, verlässliche Informationen über sein Geburts- oder Sterbedatum zu erhalten. Er war an derselben Stelle wie meine Großmutter, seine Schwester Graça de Jesus Cardoso, beigesetzt worden.
 
+[A promessa Herdada](https://github.com/GomesDeSa-JA/Camino-del-Salvador_2023-2025/blob/main/Caminhos-de-Fatima/1_Ferreira-de-Aves_Fatima_2006/A-Promessa-Herdada.md)
+
 Bei meinen Nachforschungen stieß ich auf eine trostlose familiäre Situation, die sowohl durch Rivalitäten als auch durch Ungleichbehandlungen geprägt war. Diese hatten bereits zu Lebzeiten meiner Großeltern bestanden und sich nach deren Tod, insbesondere im Zusammenhang mit der Erbschaft, noch weiter verschärft.
 
 Die Ungleichbehandlung war zu einem großen Teil auf gesundheitliche Probleme zurückzuführen, die in den 1970er-Jahren auftraten oder sich erheblich verschlimmerten und Anfang der 1990er-Jahre eine weitere Verschärfung erfuhren. Die damit verbundenen Abhängigkeiten veranlassten meinen Großvater schließlich zu einer Entscheidung zugunsten meiner Tante und zum Nachteil meiner Mutter.
@@ -110,6 +112,8 @@ Armando era o mais novo de cinco irmãos e, ao mesmo tempo, o único tio-avô qu
 Presumo que tenha nascido entre 1931 e 1933.
 
 Quando quis mandar colocar uma pequena lápide em sua memória na sua sepultura — ou, mais precisamente, na sepultura da minha avó — já não consegui obter informações fiáveis sobre as datas do seu nascimento e falecimento. Tinha sido sepultado no mesmo lugar que a sua irmã, a minha avó Graça de Jesus Cardoso.
+
+[A promessa Herdada](https://github.com/GomesDeSa-JA/Camino-del-Salvador_2023-2025/blob/main/Caminhos-de-Fatima/1_Ferreira-de-Aves_Fatima_2006/A-Promessa-Herdada.md)
 
 Durante as minhas pesquisas, deparei-me com uma situação familiar bastante triste, marcada tanto por rivalidades como por tratamentos desiguais. Estas situações já existiam em vida dos meus avós e agravaram-se ainda mais depois da sua morte, sobretudo por causa da herança.
 

@@ -7,14 +7,14 @@ Wuppertal-Langerfeld (S8) **→** Wuppertal-Oberbarmem (RB48)**→** Köln (D-ZU
 
 #### Köln → Paris
 
-![](1994-1997_Köln-Paris.webp)
+![](media01/1994-1997_Köln-Paris.webp)
 
 | [Köln Hbf](https://www.fernbahn.de/datenbank/suche/?fv_suche_fahrplan=1&fahrplan_ansicht=1&bahnhof_name=Köln%20Hbf&fahrplan_jahr=1986#time2300 "Abfahrtsplan Köln Hbf aufrufen") | 23:27 |     |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----- | --- |
 
 #### 1997 Köln → Paris-Nord
 
-![](1997-1998_Köln_Paris-Nord.webp)
+![](media01/1997-1998_Köln_Paris-Nord.webp)
 
 ---
 #### Paris → Lisboa
@@ -42,7 +42,7 @@ Abfahrt von Paris-Montaparnasse :  aprox. 14h00
 Fahrzeit:  5-6 std 
 Ankunft in Hendaye aprox 20h00
 
-![](1994_Paris_Lisboa.webp)
+![](media01/1994_Paris_Lisboa.webp)
 
 ---
 ### Lisboa-Paris
@@ -50,7 +50,7 @@ Ankunft in Hendaye aprox 20h00
 > Sul Expresso (TH 310)
 
 
-![](1994_Lisboa_Paris.webp)
+![](media01/1994_Lisboa_Paris.webp)
 
 **Sul-Expresso:**  Mangualde: 21:38  → Hendaye: 9:04
 **TGV:** Hendaye : 09:36 → Montpaenasse: 15:00
@@ -60,17 +60,17 @@ Ankunft in Hendaye aprox 20h00
 
 > **01.06.1986 — 30.05.1987**
 
-![](1986-87_Paris_Köln.webp)
+![](media01/1986-87_Paris_Köln.webp)
 
 Im Januar 1990 fuhr ich zum ersten Mal mit dem D-Zug von Paris-Nord nach Köln, und der D-Zug fuhr nur bis Köln. Danach fuhr ich mit dem RB48 nach Wuppertal-Oberbarmen, und von Wuppertal-Oberbarmen aus ging ich manchmal *(wenn es eine Verspätung gab*)* zu Fuß nach Wuppertal-Langerfeld, da die nächste S8 zu dieser Tageszeit nicht bis nach Hagen fuhr – Wuppertal-Oberbarmen war dann der Endbahnhof.
 
 > **25 de Septiembre de 1994
 
-![](1994_Paris-Köln.webp)
+![](media01/1994_Paris-Köln.webp)
 
 ### 1997-98
 
-![](19970601-19980523_Paris-Nord_Köln.webp)
+![](media01/19970601-19980523_Paris-Nord_Köln.webp)
 
 **Sul-Expresso:**  Mangualde: 21h38  **→** Hendaye: 9h04
 **TGV:** Hendaye : 09h36  **→**  Paris-Montpaenasse: 15h00

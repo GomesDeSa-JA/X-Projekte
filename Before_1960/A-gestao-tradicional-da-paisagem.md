@@ -33,9 +33,9 @@ Para a cama dos animais significava, portanto, recolher:
     
 - fentão (fetos)
 
-Estes materiais eram transportados em nos carros de vacas ou reboques de tratores, e serviam para forrar os currais, cortes e lojas. A cama vegetal absorvia a humidade, mantinha os animais mais limpos e, ao mesmo tempo, preparava o fertilizante que iria alimentar as terras.
+Estes materiais eram transportados  nos carros de vacas ou reboques de tratores, e serviam para forrar os currais, cortes e lojas. A cama vegetal absorvia a humidade, mantinha os animais mais limpos e, ao mesmo tempo, preparava o fertilizante que iria alimentar as terras.
 
-- **O mato mais graúdo tinha a mesmo uso  que os tanganhos**
+- **O mato mais graúdo tinha a mesmo uso  que "Os Tanganhos" ou "A Lenha"**
 
 Ao retirar regularmente o mato "giestas, tojos, fentãos, caruma etc. " das encostas, matas  e dos caminhos, as populações reduziam drasticamente o risco de incêndios. Esta limpeza era feita à mão, com gadanhas, foices e ancinhos, machadas  e repetida várias vezes ao longo do ano. Hoje, mesmo com máquinas modernas, não se consegue replicar a mesma intensidade nem a mesma regularidade.
 

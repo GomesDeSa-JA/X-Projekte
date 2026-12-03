@@ -1,5 +1,7 @@
  - [Index](../Index.md)
- 
+
+- ↪  [O roda pé e os efeitos psicologicos](Outros-Temas/O-roda-pe_e_os-efeitos-psicologicos.md)
+
 ### Vila-Seca e a Televisão
 
 > **O Meio Propagandista da Pandemia e do Fim do Mundo**
