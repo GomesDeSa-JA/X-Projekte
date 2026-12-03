@@ -1,4 +1,4 @@
- - [Index](Index.md)
+ - [Index](../Index.md)
 
 ### 🇩🇪 Das Dreschen
 
@@ -240,6 +240,6 @@ These are memories of a time when farm work was hard, but the strong sense of co
 -   Etwa 50 Prozent dieser Texte stammen von der KI
 ### ➢
 
-↪ [Index](Index.md)
+↪ [Index](../Index.md)
 
  ...→
