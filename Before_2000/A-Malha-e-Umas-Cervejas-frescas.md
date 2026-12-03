@@ -4,6 +4,9 @@
 
 _Geschichten von Maiskolben, Mais und Maiskolbenresten "carolo" – und andere, weniger angenehme Erinnerungen._
 
+<details>
+<summary>🌾</summary>
+
 Erinnerst du dich noch daran, welches Werkzeug oder welche Methode man in der Region Viseu verwendete, um die Körner vom Maiskolben zu trennen? Geschah das von Hand, mit einem Entkörnungsgerät oder mit dem Dreschflegel auf der Tenne oder einer Steinplatte "laje" ?
 
 ![](media01/Malha-do-centeio-com-mangual2.webp)
@@ -48,12 +51,17 @@ Selbst in den 1980er-Jahren hatte noch längst nicht jeder einen Kühlschrank, u
 
 *Und was die Straßen betrifft: Auch in den 1980er-Jahren gab es noch genügend Schlaglöcher. Das war nur eine kleine humorvolle Anspielung am Rande – schließlich mussten die Bierflaschen ja auch irgendwie ihren Weg ins Dorf finden, möglichst ohne Schaden den holprigen Transport  überstehen.*
 
+</details>
+
 Das sind Erinnerungen an eine Zeit, in der die Feldarbeit hart war, das Gemeinschaftsgefühl im Dorf jedoch vieles leichter machte und diese Erlebnisse bis heute unvergesslich bleiben lässt.
 
 ---
 ### A malha
 
 _Histórias das espigas, do milho e do carolo — e outras menos agradáveis._
+
+<details>
+<summary>🌾</summary>
 
 Ainda te lembras da ferramenta ou do método utilizado na região de Viseu para separar os grãos do carolo? Era feito à mão, com um debulhador ou com o mangual, na eira ou sobre uma laje?
 
@@ -103,12 +111,17 @@ Mesmo durante os anos oitenta, ainda nem toda a gente tinha frigorífico para ma
 
 *E, quanto às estradas, ainda havia bastantes buracos durante os anos oitenta. Era apenas uma pequena observação humorística, quase de passagem — afinal, as garrafas de cerveja também tinham de conseguir chegar à aldeia, de preferência sem sofrer demasiado com o transporte por aquelas estradas esburacadas!*
 
+</details>
+
 São memórias de uma época em que o trabalho no campo era duro, mas em que o espírito de comunidade da aldeia tornava tudo mais leve e fazia com que esses momentos permanecessem inesquecíveis.
 
 ---
 ### 🇪🇸 La trilla
 
 _Historias de las mazorcas, del maíz y del zuro, y otras menos agradables._
+
+<details>
+<summary>🌾</summary>
 
 ¿Todavía recuerdas qué herramienta o método se utilizaba en la región de Viseu para separar los granos del zuro? ¿Se hacía a mano, con una desgranadora o con el mayal, en la era o sobre una losa de piedra?
 
@@ -155,12 +168,17 @@ Incluso durante los años ochenta, todavía no todo el mundo tenía frigorífico
 
 *Y, en cuanto a las carreteras, durante los años ochenta todavía había bastantes baches. Era simplemente una pequeña observación humorística al final —al fin y al cabo, las botellas de cerveza también tenían que llegar al pueblo, preferiblemente sin sufrir demasiado durante el traqueteo por aquellos caminos llenos de baches.*
 
+</details>
+
 Son recuerdos de una época en la que el trabajo en el campo era duro, pero en la que el espíritu de comunidad del pueblo hacía que todo resultara más llevadero y que aquellos momentos permanecieran para siempre en la memoria.
 
 ---
 ### 🇬🇧 The Threshing
 
 _Stories of ears of corn, maize and cobs – and some less pleasant memories._
+
+<details>
+<summary> 🌾 </summary>
 
 Do you still remember which tool or method was used in the Viseu region to separate the kernels from the corn cobs? Was it done by hand, with a corn sheller, or with a flail on the threshing floor or a stone slab?
 ![](Malha-do-centeio-com-mangual2.webp)
@@ -206,6 +224,8 @@ However, these only became part of such gatherings from the 1980s onwards. Until
 Even during the 1980s, not everyone had a refrigerator to keep drinks cold. However, those lucky enough to have a deep well knew a simple way around the problem: they would put a few bottles of beer in a sack, tie it to a rope and lower it right down to the bottom of the well. That way, the drinks stayed nicely chilled.
 
 As for the roads, there were still plenty of potholes during the 1980s. That was just a little humorous aside towards the end – after all, the beer bottles also had to make their way to the village, preferably without suffering too much from the bumpy journey!
+
+</details>
 
 These are memories of a time when farm work was hard, but the strong sense of community in the village made everything a little easier and turned those moments into unforgettable memories.
 
