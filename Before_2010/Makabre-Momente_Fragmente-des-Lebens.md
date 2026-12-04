@@ -22,6 +22,7 @@ Etwa einen Monat später verschlechterte sich ihr Zustand so sehr, dass ihre jü
 Doch es war bereits zu spät. Der Darmkrebs war nicht mehr heilbar. Kurze Zeit später verstarb meine Tante, ohne Portugal jemals wieder gesehen zu haben.
 
 </details>
+
 #### In jenem Moment des Besuchs
 
 Doch dieser Besuch hatte noch eine andere, weniger traurige und zugleich ziemlich makabre Begleitgeschichte.
@@ -81,6 +82,7 @@ Cerca de um mês mais tarde, o estado de saúde dela agravou-se tanto que a irm�
 Mas já era tarde demais. O cancro do intestino já não tinha cura. Pouco tempo depois, a minha tia faleceu, sem nunca mais ter voltado a ver Portugal.
 
 </details>
+
 #### Naquele momento da visita
 
 Mas aquela visita teve ainda uma outra história como pano de fundo, menos triste e, ao mesmo tempo, bastante macabra.
@@ -141,6 +143,7 @@ Aproximadamente un mes después, su estado empeoró tanto que su hermana menor m
 Pero ya era demasiado tarde. El cáncer intestinal ya no tenía cura. Poco tiempo después, mi tía falleció sin volver a ver Portugal.
 
 </details>
+
 #### En aquel momento de la visita
 
 Pero aquella visita tuvo también otra historia como telón de fondo, menos triste y, al mismo tiempo, bastante macabra.
