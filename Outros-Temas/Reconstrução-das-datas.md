@@ -20,7 +20,7 @@ Detalhes da transmissão em Portugal
 - **Reposições nos anos 80:** Devido ao enorme sucesso junto do público português, a RTP voltou a exibir _Sandokan_ na década de 1980, já **a cores**. Além da minissérie, a estação pública também transmitiu posteriormente a longa-metragem derivada _[O Tigre de Mompracem](https://www.google.com/search?kgmid=%2Fg%2F120phfny&q=O+Tigre+de+Mompracem)_ (1977), como consta no arquivo de programação da RTP
 
 
-Gostaria de saber mais detalhes sobre a **banda sonora** original (dos irmãos De Angelis) que fez tanto sucesso em Portugal, ou prefere informações sobre o **elenco** e os **filmes derivados** desta versão?
+
 
 Que memória tão bonita e retratadora de uma época marcante em Portugal. Nos anos 70, quando ainda havia poucas televisões nas aldeias, as tabernas e cafés eram o verdadeiro ponto de encontro comunitário onde todos se reuniam ao final da tarde ou à noite.
 

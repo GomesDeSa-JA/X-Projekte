@@ -4,8 +4,8 @@
 
 *Ein Spaziergang entlang der Bahngleise oder über eine Eisenbahnbrücke sparte Zeit und bedeutete, dass man schnell sein Ziel erreichte.*
 
-– Gehen Sie zum Bahnhof in Boo de Piélagos und nehmen Sie den Zug
-[Siehe: Legal Alternatives](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/04_Camino-del-Norte_2018-X/Etappe-14_Requejada_Cueva-de-Altamira.md)
+– **Gehen Sie zum Bahnhof in Boo de Piélagos und nehmen Sie den Zug**
+[Siehe: Legal Alternatives oder Foto-Link](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/04_Camino-del-Norte_2018-X/Etappe-13_Santander_Requejada.md)
 
 ⚠️  **Dass dies auf einer Brücke ein fataler Irrtum ist, liegt an einer Kombination lebensgefährlicher Faktoren:**
 

@@ -1,6 +1,6 @@
  - [Index](../Index.md)
 
-- ↪  [O roda pé e os efeitos psicologicos](Outros-Temas/O-roda-pe_e_os-efeitos-psicologicos.md)
+- ↪  [O roda pé e os efeitos psicologicos](O-roda-pe_e_os-efeitos-psicologicos.md)
 
 ### Vila-Seca e a Televisão
 

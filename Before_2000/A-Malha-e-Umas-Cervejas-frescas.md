@@ -230,7 +230,7 @@ As for the roads, there were still plenty of potholes during the 1980s. That was
 These are memories of a time when farm work was hard, but the strong sense of community in the village made everything a little easier and turned those moments into unforgettable memories.
 
 ---
-![](Mangual.webp)
+![](media01/Mangual.webp)
 > mangual
 
 **info:** 

@@ -1,17 +1,17 @@
  - [Index](../Index.md)
 ### 🇩🇪 Arbeitsweg-Zeit
 
-- 🇬🇧 **Commuting time** 
+- - 🇬🇧 **Commuting time** 
 	- 🇪🇸 **Tiempo de trayecto al trabajo** 
-		- 🇵🇹 **Tempo de trajeto para o trabalho**
+	-  🇵🇹 **Tempo de trajeto para o trabalho**
 
 ---
 #### September 1989 – Mai 1990
 
 - **🇩🇪 Wohnort → Arbeitsort:**  Zu Fuß (5 Minuten)
-	- **🇬🇧 Residence → Work:**  On foot (5 minutes)
-		- **🇵🇹 Residência → Trabalho:**   A pé (5 minutos)
-			- **🇪🇸 Residencia → Trabajo:**   A pie (5 minutos)
+- **🇬🇧 Residence → Work:**  On foot (5 minutes)
+- **🇵🇹 Residência → Trabalho:**   A pé (5 minutos)
+ - **🇪🇸 Residencia → Trabajo:**   A pie (5 minutos)
 
 ---
 #### März 1990 – Mai 1992 
@@ -214,8 +214,6 @@ I got up at around 4:30 a.m., drank one or two cups of coffee and ate two Americ
 
 <details>
 <summary>Changes during the coronavirus pandemic</summary>
-
-
 
 > #### **Changes during the coronavirus pandemic**
 > 

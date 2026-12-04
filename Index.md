@@ -128,7 +128,7 @@
  [🔠](#Index) 
 
 -  [Os velhos Gregos](Outros-Temas/Os-velhos-Gregos.md)
-	-  Die alten Griechen
+-  Die alten Griechen
 
 - 
 
@@ -161,8 +161,8 @@
 - 
 - [The journey was the best part ](Between1996–2011_2012–2021/2012-2021-Der-Weg-ist-das-Beste.md)
 	- Lo mejor era el camino
-		-  O melhor era o caminho
-			-  Der Weg war das Beste
+	-  O melhor era o caminho
+	-  Der Weg war das Beste
 
 - 
 -  [Juizes  🇩🇪 vs 🇵🇹](Outros-Temas/Richter_DE_vs_PT.md)
@@ -193,18 +193,20 @@
 #### M
  [🔠](#Index) 
 
-- [Muedigkeit im Gesundheitssystem](Outros-Temas/Muedigkeit-im-Gesundheitssystem.md)
+
+-  
+-  
+-  [Makabre Momente ](Before_2010/Makabre-Momente_Fragmente-des-Lebens.md)
 - 
--  [Lima – Madrid](Outros-Temas/Lima-Madrid.md) 
-- 
+-  [A Malha e umas Cervejas frescas](Before_2000/A-Malha-e-Umas-Cervejas-frescas.md)
+	-  Das Dreschen und ein paar kühle Bier
+	-  La trilla e unas cervezas fresquitas
+	-  The Threshing and a few cold beers
+
 -  [O Milho,  Der Mais, El Maîz, The Maize ](Before_1990/Experiencias-na-Vida_O-Milho.md)
 - 
-- [A Malha e umas Cervejas frescas](Before_2000/A-Malha-e-Umas-Cervejas-frescas.md)
-	-  Das Dreschen und ein paar kühle Bier
-		-   La trilla e unas cervezas fresquitas
-			-  The Threshing and a few cold beers
-
-
+-  [Muedigkeit im Gesundheitssystem](Outros-Temas/Muedigkeit-im-Gesundheitssystem.md)
+- 
 
 ---
 #### N
@@ -322,7 +324,7 @@
 -   [Valença do Minho –Biblioteca Municipal– ](202205-202506_O-Processo/20220829-0900-1600_Biblioteca_Municipal-de-Valença.md)
 - 
 -  [Vila Seca e a Crise do Bem-Estar](Outros-Temas/Vila-Seca_e_a-Crise-do-Bem-Estar.md)
-- 
+	-  [O roda pé e os efeitos psicológicos](O-roda-pe_e_os-efeitos-psicologicos.md)
 
 
 ---
