@@ -6,6 +6,9 @@
 
 Armando war der Jüngste von fünf Geschwistern und zugleich der einzige Großonkel, den ich persönlich kennengelernt habe. Großonkel Mario war der Älteste, danach kam meine Großmutter Graça. Anschließend folgten Großonkel Manuel und Großonkel Davide – bei deren Reihenfolge bin ich mir allerdings nicht sicher. Den Abschluss bildete Großonkel Armando.
 
+<details>
+<summary>🌿</summary>
+
 #### Wann wurde er geboren?
 
 Ich vermute, dass er zwischen 1931 und 1933 geboren wurde.
@@ -22,6 +25,7 @@ Eine umgekehrte Entscheidung wäre aufgrund der Spannungen zwischen meinem Vater
 
 Früher beschäftigten mich die Probleme meiner Familie mehr als meine eigenen. Da ich diese Situation jedoch nicht verändern konnte und mich zugleich um meine persönlichen Angelegenheiten kümmern musste, begann ich mich ab etwa 2012 zunehmend von den familiären Konflikten zu distanzieren. Ich wollte vermeiden, selbst in diese destruktive, disharmonische und von Ohnmacht geprägte Situation hineingezogen zu werden.
 
+---
 <details>
 <summary>Perspektiven</summary>
 
@@ -99,6 +103,8 @@ Aus späteren Ereignissen weiß ich jedoch, dass sich dieses Verantwortungsgefü
 
 Entsprechend den damaligen kulturellen Wertvorstellungen wurde eine solche Verantwortung innerhalb der Familie in gewisser Weise auch stärker erwartet als heute.
 
+</details>
+
 ---
 
 ### 🇵🇹 O meu tio-avô Armando
@@ -106,6 +112,9 @@ Entsprechend den damaligen kulturellen Wertvorstellungen wurde eine solche Veran
 #### Quem era ele?
 
 Armando era o mais novo de cinco irmãos e, ao mesmo tempo, o único tio-avô que conheci pessoalmente. O tio-avô Mario era o mais velho, seguindo-se a minha avó Graça. Depois vinham os tios-avôs Manuel e Davide, embora não tenha a certeza da ordem entre os dois. Por último, vinha o tio-avô Armando.
+
+<details>
+<summary>🌿</summary>
 
 #### Quando nasceu?
 
@@ -197,6 +206,8 @@ Sei, no entanto, através de acontecimentos posteriores, que este sentido de res
 
 De acordo com os valores culturais da época, esperava-se, de certa maneira, que os membros da família assumissem responsabilidades uns pelos outros de forma ainda mais acentuada do que acontece atualmente.
 
+</details>
+
 ---
 
 ### 🇪🇸 Mi tío abuelo Armando
@@ -204,6 +215,9 @@ De acordo com os valores culturais da época, esperava-se, de certa maneira, que
 #### ¿Quién era?
 
 Armando era el menor de cinco hermanos y, al mismo tiempo, el único tío abuelo al que llegué a conocer personalmente. El tío abuelo Mario era el mayor, seguido de mi abuela Graça. Después venían mis tíos abuelos Manuel y Davide, aunque no estoy seguro del orden entre ambos. Por último, estaba el tío abuelo Armando.
+
+<details>
+<summary>🌿</summary>
 
 #### ¿Cuándo nació?
 
@@ -296,12 +310,18 @@ Sin embargo, por acontecimientos posteriores sé que ese sentido de responsabili
 
 De acuerdo con los valores culturales de aquella época, se esperaba, en cierto modo, que los miembros de la familia asumieran responsabilidades unos por otros de una manera mucho más marcada que en la actualidad.
 
+</details>
+
+---
 
 ### 🇬🇧 My Great-Uncle Armando
 
 #### Who was he?
 
 Armando was the youngest of five siblings and, at the same time, the only great-uncle I ever knew personally. My great-uncle Mario was the eldest, followed by my grandmother Graça. Then came my great-uncles Manuel and Davide, although I am not certain about the order between the two. Great-uncle Armando was the youngest.
+
+<details>
+<summary>🌿</summary>
 
 #### When was he born?
 
@@ -388,6 +408,8 @@ By contrast, I never heard any concrete information about the relationship of th
 However, from later events, I know that my grandmother's sense of responsibility towards her brothers continued after her marriage and eventually extended to my grandfather José Gomes as well. In a way, he also took on a responsibility that had originally arisen from the family circumstances created by my great-grandmother's premature death.
 
 In keeping with the cultural values of that period, family members were, to some extent, expected to assume responsibility for one another much more strongly than they generally are today.
+
+</details>
 
 ---
 ### ➢

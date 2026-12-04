@@ -116,7 +116,7 @@ Não foram apenas as duas matas de Chão-Penêdro, em Vila Boa, que sofreram com
 
 Perguntas-me o que se passa? Pediste-me emprestada a máquina com que se abrem os rolos de lenha/madeira e, depois, roubas-me os pinheiros?
 
-Entre os amigos, a situação acabou por ficar resolvida. Mas entretanto os pinheiros já se transformaram em cinzas, e ninguém sabe onde essas cinzas foram parar.
+**Entre os amigos, a situação acabou por ficar resolvida. Mas entretanto os pinheiros já se transformaram em cinzas, e ninguém sabe onde essas cinzas foram parar.**
 
 </details>
 

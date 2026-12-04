@@ -8,9 +8,9 @@ Ich habe beschlossen, mich mit einem der tiefsten Ursprünge meiner Existenz aus
 **Ihr Name wurde vom Wind der Vergessenheit davongetragen.**
 
 <details>
-<summary> Wie hieß sie?</summary>
+<summary>🌿 Wie hieß sie?</summary>
 
- #### Wie hieß sie?
+ #### Ich weiß es nicht?
 
 Ich erinnere mich nicht an den Namen meiner Urgroßmutter. Wenn er einmal erwähnt wurde, schien ihn der Wind der Vergessenheit davonzutragen, sobald er ausgesprochen war. Meine Erinnerung konnte ihn nicht festhalten.
 
@@ -25,6 +25,7 @@ Oder: „Als deine Urgroßmutter starb, musste deine Großmutter den Haushalt f�
 In den wenigen Fällen, in denen von ihr gesprochen wurde, erfuhr ich nichts darüber, ob meine Urgroßmutter eine strenge und ernste oder eine fröhliche und herzliche Frau gewesen war.
 
 Die Leere, die ihr Tod hinterließ, ließ ihren Namen aus dem Familiengedächtnis verschwinden. Die Auswirkungen ihres Todes waren jedoch noch Jahrzehnte später in der Familiengeschichte spürbar.
+
 
 #### Wann wurde sie geboren?
 
@@ -48,6 +49,8 @@ Ich vermute deshalb, dass meine Urgroßmutter zwischen 1939 und 1942 gestorben i
 
 Meine Mutter hat ihre Großmutter, also meine Urgroßmutter, nie kennengelernt. Offenbar hat sie auch durch Erzählungen nichts Näheres über sie erfahren.
 
+</details>
+
 ---
 
 #### Mein Urgroßvater mütterlicherseits
@@ -55,6 +58,9 @@ Meine Mutter hat ihre Großmutter, also meine Urgroßmutter, nie kennengelernt. 
 Der Name meines Urgroßvaters war Antonio Cardoso.
 
 Wann er geboren wurde und wie alt er geworden ist, kann ich nicht sagen. Auch aus Erzählungen oder anderen Quellen lässt sich das nicht ableiten.
+
+<details>
+<summary>🌿</summary>
 
 Bei Eheschließungen waren die Männer damals in den meisten Fällen älter als ihre Ehefrauen. Wenn ich das geschätzte Geburtsjahr meiner Urgroßmutter als Bezugspunkt nehme, wurde mein Urgroßvater wahrscheinlich vor 1907 geboren. Er starb  Mitte der 1970er-Jahre.
 
@@ -185,9 +191,9 @@ Mit dem Erlös wollten sie einen Teil der Reisekosten und der übrigen Ausgaben 
 
 Ich weiß, dass es in Carril ein Grundstück gab, das nicht verkauft wurde. Ein Teil dieses geerbten Grundstücks wurde in den 1980er-Jahren von meinem Großvater erworben. Den anderen Teil kauften "Tio Agostinho", der Ehemann von "Tia Elena", von meinen Großonkeln, die damals in Brasilien lebten.
 
-Eine weitere Besonderheit betrifft die Mühle an der Brücke. Auch sie wurde nicht aufgeteilt, sondern blieb gemeinsames Erbe meines Urgroßvaters Antonio Cardoso und meines Großonkels Manuel Cardoso. Erst in den 1980er-Jahren wurde auch dieses Erbe endgültig geregelt.
+Eine weitere Besonderheit betrifft die Mühle an der Brücke. Auch sie wurde nicht aufgeteilt, sondern blieb gemeinsames Erbe meines Urgroßvaters Antonio Cardoso und meines Urgroßonkels Manuel Cardoso. Erst in den 1980er-Jahren wurde auch dieses Erbe endgültig geregelt.
 
-Für meine Ururgroßeltern oder Urgroßeltern muss diese Mühle damals einen unschätzbaren Wert gehabt haben. Niemand wollte sich von ihr trennen. Ich erinnere mich noch daran, wie mein Großonkel Manuel Cardoso die Mühle bis Ende der 1970er-Jahre betrieb.
+Für meine Ururgroßeltern oder Urgroßeltern muss diese Mühle damals einen unschätzbaren Wert gehabt haben. Niemand wollte sich von ihr trennen. Ich erinnere mich noch daran, wie mein Urgroßonkel Manuel Cardoso die Mühle bis Ende der 1970er-Jahre betrieb.
 
 > An einen besonderen Moment aus dieser Zeit erinnere ich mich bis heute sehr lebendig: Eines Tages nahm er mich auf seinem Pferd mit. Ich war damals etwa vier oder fünf Jahre alt. Als wir bei seinem Haus ankamen und er mich vom Pferd hob, stand ich plötzlich neben diesem riesigen Tier. Dieser überwältigende Eindruck hat sich tief in mein Gedächtnis eingeprägt und ist mir bis heute geblieben.
 
@@ -223,11 +229,10 @@ Aufteilung des Nachlasses
 - Insgesamt fünf Kinder: 5/12 = 41,67 %
 - Jedes Kind erhält: 1/12 = 8,33 %
 
-
 </details>
 
 ---
-
+---
 ### 🇵🇹 Os meus bisavós
 
 #### A minha bisavó materna, 
@@ -241,9 +246,8 @@ Decidi dedicar-me a um dos aspetos mais profundos das minhas origens: a família
 A Herança que deixou:
 - não deixou  joias , deixou o  cuidado da casa, o fogão e a responsabilidade por quatro homens (os irmãos) e o pai.
 
-
 <details>
-<summary> Como é que ela se chamava?</summary>
+<summary>🌿 Como é que ela se chamava?</summary>
 
  #### Não sei ?
 
@@ -283,13 +287,17 @@ Por isso, suponho que a minha bisavó tenha falecido entre 1939 e 1942.
 
 A minha mãe nunca chegou a conhecer a avó dela, ou seja, a minha bisavó. Pelo que parece, também nunca ficou a saber nada de concreto sobre ela através de relatos de outras pessoas.
 
----
+</details>
 
+---
 #### O meu bisavô materno
 
 O nome do meu bisavô era Antonio Cardoso.
 
 Não sei quando nasceu nem que idade tinha quando morreu. Também não consigo deduzir essas informações a partir de relatos ou de outras fontes.
+
+<details>
+<summary>🌿</summary>
 
 Naquela época, na maioria dos casamentos, os homens eram mais velhos do que as mulheres. Tomando como referência o ano de nascimento estimado da minha bisavó, o meu bisavô terá nascido antes de 1907. Ele faleceu em meados da década de 1970.
 
@@ -417,9 +425,9 @@ Uma das minhas hipóteses é que, após a morte da minha bisavó, tenha ocorrido
 
 Sei que existia no Carril um terreno que não foi vendido. Uma parte desse terreno herdado foi adquirida pelo meu avô na década de 1980. A outra parte foi comprada aos meus tios-avós, que na altura viviam no Brasil, pelo "Tio Agostinho", marido da  "Tia Elena".
 
-Outra particularidade diz respeito ao moinho junto à ponte. Também ele não foi dividido, tendo permanecido como herança comum do meu bisavô Antonio Cardoso e do meu tio-avô Manuel Cardoso. Só na década de 1980 é que esta herança foi definitivamente regularizada.
+Outra particularidade diz respeito ao moinho junto à ponte. Também ele não foi dividido, tendo permanecido como herança comum do meu bisavô Antonio Cardoso e do meu tio-bisavô Manuel Cardoso. Só na década de 1980 é que esta herança foi definitivamente regularizada.
 
-Naquela época, este moinho devia ter um valor incalculável para os meus trisavós ou bisavós. Ninguém queria separar-se dele. Ainda me lembro de como o meu tio-avô Manuel Cardoso continuou com  o moinho até ao final da década de 1970.
+Naquela época, este moinho devia ter um valor incalculável para os meus trisavós ou bisavós. Ninguém queria separar-se dele. Ainda me lembro de como o meu tio- bisavô Manuel Cardoso continuou com  o moinho até ao final da década de 1970.
 
 > Guardo até hoje uma recordação muito viva de um momento especial dessa época: um dia, levou-me consigo no seu cavalo. Eu tinha então cerca de quatro ou cinco anos. Quando chegámos a casa dele e me ajudou a descer do cavalo, fiquei de repente ao lado daquele animal enorme. A impressão que aquele momento me causou foi tão forte que ainda hoje permanece bem viva na minha memória.
 
@@ -462,7 +470,7 @@ Repartição da herança
 </details>
 
 ---
-
+---
 ### 🇪🇸 Mis bisabuelos
 
 #### Mi bisabuela materna
@@ -472,7 +480,7 @@ He decidido dedicarme a uno de los aspectos más profundos de mis orígenes: la 
 **Su nombre se lo llevó el viento del olvido.**
 
 <details>
-<summary> ¿Cómo se llamaba? </summary>
+<summary> 🌿 ¿Cómo se llamaba? </summary>
 
  ¿Cómo se llamaba?
 
@@ -512,13 +520,17 @@ Por eso, supongo que mi bisabuela falleció entre 1939 y 1942.
 
 Mi madre nunca llegó a conocer a su abuela, es decir, a mi bisabuela. Por lo que parece, tampoco llegó a saber nada concreto sobre ella a través de los relatos de otras personas.
 
----
+</details>
 
+---
 #### Mi bisabuelo materno
 
 Mi bisabuelo se llamaba Antonio Cardoso.
 
 No sé cuándo nació ni qué edad tenía cuando murió. Tampoco puedo deducirlo a partir de relatos o de otras fuentes.
+
+<details>
+<summary>🌿</summary>
 
 En aquella época, en la mayoría de los matrimonios, los hombres eran mayores que sus esposas. Si tomo como referencia el año de nacimiento estimado de mi bisabuela, mi bisabuelo debió de nacer antes de 1907. Elle falleció a mediados de la década de 1970.
 
@@ -648,9 +660,9 @@ Una de mis hipótesis es que, tras la muerte de mi bisabuela, se procedió al re
 
 Sé que en Carril había una parcela que no se vendió. Una parte de ese terreno heredado fue adquirida por mi abuelo en la década de 1980. La otra parte fue comprada a mis tíos abuelos, que por aquel entonces vivían en Brasil, por mi tío Agostinho, marido de mi tía Elena.
 
-Otra particularidad tiene que ver con el molino situado junto al puente. Tampoco se dividió, sino que permaneció como herencia común de mi bisabuelo Antonio Cardoso y de mi tío abuelo Manuel Cardoso. No fue hasta la década de 1980 cuando se regularizó definitivamente también esta herencia.
+Otra particularidad tiene que ver con el molino situado junto al puente. Tampoco se dividió, sino que permaneció como herencia común de mi bisabuelo Antonio Cardoso y de mi tío-bisabuelo Manuel Cardoso. No fue hasta la década de 1980 cuando se regularizó definitivamente también esta herencia.
 
-En aquella época, este molino debía de tener un valor incalculable para mis tatarabuelos o bisabuelos. Nadie quería desprenderse de él. Todavía recuerdo cómo mi tío abuelo Manuel Cardoso siguió trabajando en el molino hasta finales de la década de 1970.
+En aquella época, este molino debía de tener un valor incalculable para mis tatarabuelos o bisabuelos. Nadie quería desprenderse de él. Todavía recuerdo cómo mi tío bisabuelo Manuel Cardoso siguió trabajando en el molino hasta finales de la década de 1970.
 
 > Conservo hasta hoy un recuerdo muy vivo de un momento especial de aquella época: un día me llevó consigo a lomos de su caballo. Yo tendría entonces unos cuatro o cinco años. Cuando llegamos a su casa y me ayudó a bajar del caballo, me encontré de repente junto a aquel enorme animal. La impresión que me causó aquel momento fue tan intensa que todavía hoy permanece muy viva en mi memoria.
 
@@ -692,7 +704,7 @@ Reparto de la herencia
 </details>
 
 ---
-
+---
 ### 🇬🇧 My Great-Grandparents
 
 #### My Maternal Great-Grandmother
@@ -702,7 +714,7 @@ I have decided to explore one of the deepest roots of my existence: my mother's 
 **Her name was carried away by the wind of oblivion.**
 
 <details>
-<summary>What was her name? </summary>
+<summary>🌿 What was her name? </summary>
 
 #### What was her name?
 
@@ -742,13 +754,17 @@ For these reasons, I suspect that my great-grandmother died sometime between 193
 
 My mother never got to know her grandmother, my great-grandmother. Apparently, she never learned anything substantial about her through other people's stories either.
 
----
+</details>
 
+---
 #### My Maternal Great-Grandfather
 
 My great-grandfather's name was Antonio Cardoso.
 
 I do not know when he was born or how old he was when he died. Nor can I establish these details from family stories or other sources.
+
+<details>
+<summary>🌿</summary>
 
 At that time, men were generally older than their wives when they married. Taking my great-grandmother's estimated year of birth as a reference, my great-grandfather was probably born before 1907. I assume that he died in the mid-1970s.
 
@@ -877,9 +893,9 @@ One of my assumptions is that the inheritance was divided after my great-grandmo
 
 I know that there was a plot of land in Carril that was never sold. One part of this inherited property was purchased by my grandfather in the 1980s. The other part was bought from my great-uncles, who were living in Brazil at the time, by "Tio Agostinho", the husband of Tia Elena.
 
-Another special case concerns the mill by the bridge. It, too, was never divided and remained jointly inherited by my great-grandfather Antonio Cardoso and my great-uncle Manuel Cardoso. It was not until the 1980s that this inheritance was finally settled as well.
+Another special case concerns the mill by the bridge. It, too, was never divided and remained jointly inherited by my great-grandfather Antonio Cardoso and my great-great-uncle Manuel Cardoso. It was not until the 1980s that this inheritance was finally settled as well.
 
-At the time, this mill must have been of immeasurable value to my great-great-grandparents or great-grandparents. Nobody wanted to part with it. I still remember my great-uncle Manuel Cardoso operating the mill until the end of the 1970s.
+At the time, this mill must have been of immeasurable value to my great-great-grandparents or great-grandparents. Nobody wanted to part with it. I still remember my great-great-uncle Manuel Cardoso operating the mill until the end of the 1970s.
 
 > I still have a particularly vivid memory of one special moment from that period: one day, he took me along on his horse. I was about four or five years old. When we arrived at his house and he lifted me down from the horse, I suddenly found myself standing beside this enormous animal. The impression that moment made on me was so powerful that it has stayed with me vividly to this day.
 
