@@ -9,6 +9,7 @@
 ![](media-0/20220504-10h55_Haan_Koln-Bilhete.webp)![](media-0/20220504-17h54-CP-Porto_Braga.webp)
 
 </details>
+
 ![](media-0/20220505-120926.webp)
 
 ![](media-0/20220505-07_Braga_Rossio-da-Se.webp)
