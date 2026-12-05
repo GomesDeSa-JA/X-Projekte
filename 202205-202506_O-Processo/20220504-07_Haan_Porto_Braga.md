@@ -9,11 +9,11 @@
 ![](media-0/20220504-10h55_Haan_Koln-Bilhete.webp)![](media-0/20220504-17h54-CP-Porto_Braga.webp)
 
 </details>
-![](20220505-120926.webp)
+![](media-0/20220505-120926.webp)
 
-![](20220505-07_Braga_Rossio-da-Se.webp)
+![](media-0/20220505-07_Braga_Rossio-da-Se.webp)
 Googlemaps-Foto **↑**
-![](20220506-215540.webp)
+![](media-0/20220506-215540.webp)
 
 ### Braga
 
@@ -25,7 +25,7 @@ Googlemaps-Foto **↑**
 
 - 🇪🇸 Busqué un lugar tranquilo, me senté en una piedra en la esquina de la catedral de Santa María, esperé y dejé que el momento fluyera: no había nada más; fue un momento agradable y sorprendente que nunca habría podido planear.
 
-![](20220505-180636-.webp)
+![](media-0/20220505-180636-.webp)
 
 ---
 **🇵🇹 Braga:** Na verdade, não estava na minha lista,  pela simples razão de que é uma cidade grande e, como sempre, há mais trânsito e menos tranquilidade, além de os alugueres serem mais caros. Mas como tive de fazer aqui uma paragem, decidi passar duas noites num hostel e dar uma volta pela cidade – e fiquei encantado com o desfile dos estudantes, que inundavam as ruas com os seus trajes pretos, cantavam e me surpreenderam com grupos de música ao vivo.
