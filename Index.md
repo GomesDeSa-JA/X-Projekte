@@ -38,7 +38,7 @@
 - 
 -  [BMI – Body Mass Index ](Outros-Temas/Body-Mass-Index_BMI.md)
 - 
-- [20220504-07 Braga](20220504-07_Haan_Porto_Braga.md)
+- [Braga](202205-202506_O-Processo/20220504-07_Haan_Porto_Braga.md)
 
 
 ---
@@ -46,6 +46,10 @@
 [🔠](#Index) 
 
 -  [Campo Gerês](202205-202506_O-Processo/20220507-10_Campo-Geres.md)
+	-  Os Homens Bons
+	-  Los hombres buenos
+	-  Die guten Männer
+	-  The Good Men
 - 
 - [Coimbra  – Santa Clara – ](Before_1990/19880303_Coimbra_Santa-Clara.md)
 -  
