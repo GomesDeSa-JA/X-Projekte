@@ -135,13 +135,31 @@ Segundo outras fontes investigadoras, enviadas incognitamente pela nossa redaç�
 Entraram também na taberna local como **Refugiados‑da‑Sede** e tiveram contacto direto com os elementos radicais deste protesto, que, no meio de umas cervejas, começam a gaguejar: “Esses filhos de um Cabraz deixam‑nos morrer aqui à sede e não fazem nada!” Assim se desvenda a verdadeira intenção destes elementos desidratados: agitar o povo contra o Governo — e esvaziar barris.
 
 <details>
-<summary></summary>
+<summary>Alle Rechte vorbehalten</summary>
 
-Dicionário Público GdSJA[IwiekDadD]
+Dicionário semiprivado de GdSJA. Todos os direitos reservados
 
-**Cabraz:**  (Cabrão + capaz) — Pessoa ou ser com capacidades de cabrazear.  
+Significado da palavra «Cabraz»
 
-**Cabrazear** : *ser capaz de tudo ou tomar sempre uma posição geral.*
+**Cabraz**: Cabrão + capaz (composição Cabr Ʌ az) Pessoa ou ser com a capacidade de «Cabrazear»
+
+**Cabrazear:** ser capaz de ser, sentir e fazer tudo, ou assumir sempre uma atitude genérica e indiferente.
+
+> *A utilização deste dicionário composto por duas palavras pode prejudicar o seu «bom português»; destina-se exclusivamente a uso privado. Caso pretenda utilizá-lo em público, por favor, consulte o seu professor.*
+
+---
+
+Halbprivates Wörterbuch von GdSJA. Alle Rechte vorbehalten
+
+**Bedeutung des Wortes „Cabraz“**
+
+- **Cabraz:** Cabrão + capaz (Zusammensetzung **Cabr Ʌ az**) 
+		Person oder Wesen mit der Fähigkeit zum „Cabrazear“
+		
+- **Cabrazear:** fähig sein, alles zu sein, zu fühlen und zu tun, oder stets eine allgemeine und gleichgültige Haltung einzunehmen.
+
+> *Die Verwendung dieses aus zwei Wörtern bestehenden Wörterbuchs kann Ihr „gutes Portugiesisch“ beeinträchtigen; es ist ausschließlich für den privaten Gebrauch bestimmt. Falls Sie es in der Öffentlichkeit verwenden möchten, wenden Sie sich bitte an Ihren Lehrer.*
+
 
 ---
 

@@ -39,6 +39,7 @@
 -  [BMI – Body Mass Index ](Outros-Temas/Body-Mass-Index_BMI.md)
 - 
 -  [Braga](202205-202506_O-Processo/20220504-07_Haan_Porto_Braga.md)
+- 
 
 
 ---
@@ -87,7 +88,7 @@
 ---
 -  
 -  
-- 
+-  
 
 ---
 #### D
@@ -123,7 +124,7 @@
 -  [Fumadinha](202205-202506_O-Processo/20220521-19h00_Fumadinha.md)
 - 
 -  [Fátima](Before_2010/20200512_Fatima.md)
-- 
+-  
 
 ---
 ### G – L
@@ -132,8 +133,9 @@
  [🔠](#Index) 
 
 -  [Os velhos Gregos](Outros-Temas/Os-velhos-Gregos.md)
--  Die alten Griechen
-
+	-  Die alten Griechen
+- 
+-  [Guarda](202205-202506_O-Processo/20220510-12_Guarda.md)
 - 
 
 ---
@@ -142,7 +144,7 @@
 
 - [Handy Chronik](Outros-Temas/Handy_Telemovel-Chronik.md)
 - 
-- 
+-  
 
 -   [Horacio Coimbra Rodrigues](202205-202506_O-Processo/Infos_Horacio-Coimbra-Rodrigues.md)
 >Um  de muitos casos estranhos no processo
@@ -163,7 +165,7 @@
 
 -  [Jakobsweg 🥾](#Os_Caminhos)
 - 
-- [The journey was the best part ](Between1996–2011_2012–2021/2012-2021-Der-Weg-ist-das-Beste.md)
+-  [The journey was the best part ](Between1996–2011_2012–2021/2012-2021-Der-Weg-ist-das-Beste.md)
 	- Lo mejor era el camino
 	-  O melhor era o caminho
 	-  Der Weg war das Beste
@@ -308,6 +310,8 @@
 - 
 -  [Telemóvel Chronik](Outros-Temas/Handy_Telemovel-Chronik.md)
 - 
+-   [Aquele-tipo-isto-aquele-tipo-aquilo](Outros-Temas/Aquele-tipo-isto-aquele-tipo-aquilo.md)
+- 
 
 ---
 #### U
@@ -335,7 +339,10 @@
 #### W
  [🔠](#Index) 
 
-- 
+-  [Wie Wunderbar](Outros-Temas/Wie-Wunderbar.md)
+	-  Que maravilha
+	-  ¡Qué maravilla!
+	-  How wonderful!
 - 
 
 ---

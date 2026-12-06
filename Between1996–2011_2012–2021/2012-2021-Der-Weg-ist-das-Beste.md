@@ -1,9 +1,9 @@
  - [Index](../Index.md)
 ### 🇩🇪 Arbeitsweg-Zeit
 
-- - 🇬🇧 **Commuting time** 
-	- 🇪🇸 **Tiempo de trayecto al trabajo** 
-	-  🇵🇹 **Tempo de trajeto para o trabalho**
+-  🇬🇧 **Commuting time** 
+-  🇪🇸 **Tiempo de trayecto al trabajo** 
+-  🇵🇹 **Tempo de trajeto para o trabalho**
 
 ---
 #### September 1989 – Mai 1990
@@ -103,7 +103,6 @@ Wer aufgrund fehlender öffentlicher Verkehrsmittel nicht um 4:45 Uhr anfangen k
 *Die Regel, dass man nicht allein arbeiten darf, wird allerdings bis zu einem gewissen Grad mit zweierlei Maß angewendet. Um diese Doppelmoral zu beschreiben, bräuchte ich ein ganzes Kapitel. Vielleicht komme ich irgendwann einmal dazu.*
 
 </details>
-
 
 ---
 ### 🇵🇹 Outubro de 2012 – abril de 2020
@@ -232,7 +231,6 @@ The rule that nobody is allowed to work alone is, however, applied somewhat inco
 
 </details>
 ---
-
 
 ![](2012-2021-163447.webp)
 **↑ Im Sommer | Verão ↑**
