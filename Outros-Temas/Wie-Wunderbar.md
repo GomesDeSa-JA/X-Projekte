@@ -21,6 +21,8 @@ Wenn ich hingegen mit Portugiesen und anderen Menschen spreche, die aus Ländern
 
 Würde ich ihnen allerdings erzählen, dass ich für diesen Zeitraum 5.000 Euro erhalten hätte, würden sie mir das sofort glauben. Wahrscheinlich würden sie es sogar auf Facebook veröffentlichen und ihren Bekannten über WhatsApp erzählen, wie schön Deutschland doch ist.
 
+[Uebertreibung](../202205-202506_O-Processo/Uebertreibung.md)
+
 ---
 ---
 
@@ -44,6 +46,8 @@ A indignação que demonstravam era, por vezes, um tanto exagerada. Imaginem só
 Por outro lado, quando converso com portugueses e outras pessoas originárias de países entre a Sibéria e o Norte de África, ou até da América do Sul, que se encontram de passagem por Portugal ou a percorrer o Caminho de Santiago, e lhes conto que tirei férias não remuneradas, também eles mal conseguem acreditar.
 
 Mas, se lhes dissesse que tinha recebido 5.000 euros por esse período, acreditariam imediatamente. Provavelmente, até publicariam a notícia no Facebook e contariam aos conhecidos, através do WhatsApp, como a Alemanha é um país maravilhoso.
+
+[Exagero](../202205-202506_O-Processo/Exagero.md)
 
 ---
 ---
@@ -69,6 +73,8 @@ Sin embargo, cuando hablo con portugueses y otras personas procedentes de paíse
 
 Pero si les dijera que había recibido 5.000 euros por ese período, me creerían inmediatamente. Probablemente, incluso lo publicarían en Facebook y contarían a sus conocidos por WhatsApp lo maravilloso que es Alemania.
 
+[Exageración](../202205-202506_O-Processo/Exageración.md)
+
 ---
 ---
 
@@ -92,6 +98,8 @@ Their indignation was sometimes rather exaggerated. Just imagine if I had actual
 On the other hand, when I talk to Portuguese people and others from countries between Siberia and North Africa, or even from South America, who happen to be passing through Portugal or walking the Camino de Santiago, and tell them that I took unpaid leave, they can hardly believe it either.
 
 But if I told them that I had received €5,000 for that period, they would believe me immediately. They would probably even post it on Facebook and tell their friends and acquaintances on WhatsApp how wonderful Germany is.
+
+[Exaggeration](../202205-202506_O-Processo/Exaggeration.md)
 
 ---
 

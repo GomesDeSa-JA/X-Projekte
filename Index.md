@@ -137,6 +137,13 @@
 - 
 -  [Guarda](202205-202506_O-Processo/20220510-12_Guarda.md)
 - 
+- [Lo Gobierno paga?](202205-202506_O-Processo/20240509_Lo-Gobierno-paga.md)
+	-  Zahlt die Regierung?
+	-  O Governo paga?
+	-  Does the Government Pay?
+	 
+- 
+- 
 
 ---
 #### H

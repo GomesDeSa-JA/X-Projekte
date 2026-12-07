@@ -56,7 +56,7 @@ Selbst in den 1980er-Jahren hatte noch längst nicht jeder einen Kühlschrank, u
 Das sind Erinnerungen an eine Zeit, in der die Feldarbeit hart war, das Gemeinschaftsgefühl im Dorf jedoch vieles leichter machte und diese Erlebnisse bis heute unvergesslich bleiben lässt.
 
 ---
-### A malha
+### 🇵🇹 A malha
 
 _Histórias das espigas, do milho e do carolo — e outras menos agradáveis._
 

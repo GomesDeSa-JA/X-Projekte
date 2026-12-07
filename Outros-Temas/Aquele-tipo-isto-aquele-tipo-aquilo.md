@@ -1,5 +1,5 @@
  - [Index](../Index.md)
-### Aquele tipo é isto, aquele tipo é aquilo
+### 🇵🇹 Aquele tipo é isto, aquele tipo é aquilo
 
 
 Sentei-me no restaurante e perguntei: «Servem almoços aqui?»
@@ -25,10 +25,9 @@ Neste ambiente de mal-estar, já não há lugar para conversas simples nem para 
 
 > *No interesse da saúde mental, os nossos contactos sociais tornam-se mais seletivos – uma quarentena protetora contra crueldades verbais que, embora não deixem cicatrizes visíveis, marcam a nossa vida.*
 
-<details>
+</details>
 
-
-### Der eine Typ ist dies, der andere Typ ist jenes
+###  🇩🇪  Der eine Typ ist dies, der andere Typ ist jenes
 
 Ich setzte mich ins Restaurant und fragte: „Gibt es hier Mittagessen?“
 
@@ -55,10 +54,10 @@ In einer solchen Atmosphäre des Unbehagens gibt es keine einfachen Gespräche u
 
 > *Im Interesse der psychischen Gesundheit werden unsere sozialen Kontakte selektiver – eine schützende Quarantäne vor verbalen Grausamkeiten, die zwar keine sichtbaren Narben hinterlassen, aber unser Leben prägen.*
 
-<details>
+</details>
 
 ---
-### Ese tipo es esto, ese tipo es aquello
+### 🇪🇸 Ese tipo es esto, ese tipo es aquello
 
 Me senté en el restaurante y pregunté: «¿Sirven comidas aquí?»
 
@@ -83,11 +82,11 @@ En este ambiente de malestar ya no hay lugar para conversaciones sencillas ni di
 
 *En aras de la salud mental, nuestros contactos sociales se vuelven más selectivos: una cuarentena protectora frente a las crueldades verbales que, aunque no dejan cicatrices visibles, marcan nuestra vida.*
 
-<details>
+</details>
 
 ---
 
-### That Guy Is This, That Guy Is That
+### 🇬🇧 That Guy Is This, That Guy Is That
 
 I sat down at the restaurant and asked, “Do you serve lunch here?”
 
@@ -113,10 +112,13 @@ In this atmosphere of unease, there is no longer room for simple conversations o
 
 *In the interests of mental health, our social contacts become more selective – a protective quarantine against verbal cruelty which, whilst leaving no visible scars, nevertheless shapes our lives.*
 
-<details>
+</details>
 
 ---
-### **Eine kleine sprachliche Anmerkung**
+<details>
+<summary>📌</summary>
+
+### 🇩🇪 **Eine kleine sprachliche Anmerkung**
 
 Der Titel ist besonders interessant, weil er nicht nur die konkrete Situation beschreibt, sondern auch eine bestimmte Art des Redens und Urteilens charakterisiert.
 
@@ -185,9 +187,9 @@ Eu traduziria a expressão assim:
 
 **Uma ressalva:** «Ah pá» não tem um equivalente exato nas outras línguas. É uma interjeição muito característica do português europeu. Por isso, prefiro adaptar o tom e a intenção em vez de traduzir as palavras isoladamente.
 
+</details>
 
 ---
-
 ### ➢
 
 ↪ [Index](../Index.md)
