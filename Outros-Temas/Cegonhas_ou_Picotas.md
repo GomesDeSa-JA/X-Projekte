@@ -2,12 +2,14 @@
 
 
 ![](Media01/A-Cegonha.webp)
+> Foto aus dem Internet **↑**
+
 #### 🇩🇪  Die «Cegonhas» oder «Picotas» 
 – traditionelle Schöpfvorrichtungen
 
 *Ich habe noch selbst erlebt, wie diese Vorrichtungen in der Gegend von «Lameiro» eingesetzt wurden. Dort gab es Grundstücke, deren einzelne Parzellen teilweise kaum zwei Handbreit breit und etwa zwei Armlängen lang waren.*
 
-Der Grund für diese starke Aufteilung lag darin, dass auf diesen Terrassen Olivenbäume wuchsen. Wenn die Erben das Land unter sich aufteilten, wollte jeder wenigstens einen Olivenbaum bekommen, um Oliven zu ernten und eigenes Olivenöl herzustellen. Dieses Öl verwendete man im Winter beispielsweise zu Kartoffeln mit Kohl und Kabeljau oder Sardinen sowie für die Zubereitung der Suppe «Caldo Verde». Oliven und Maisbrot gehörten außerdem zu den Lebensmitteln, die man als Proviant – als «merendas» – mit aufs Feld nahm.
+Der Grund für diese starke Aufteilung lag darin, dass auf diesen Terrassen Olivenbäume wuchsen. Wenn die Erben das Land unter sich aufteilten, wollte jeder wenigstens einen Olivenbaum bekommen, um Oliven zu ernten und eigenes Olivenöl herzustellen. Dieses Öl verwendete man im Winter beispielsweise zu Kartoffeln mit Kohl und Kabeljau oder Sardinen sowie für die Zubereitung der Suppe «Caldo Verde». Oliven und Maisbrot gehörten neben anderen Produkten, zu den Lebensmitteln, die man als Proviant – als «merendas» – mit aufs Feld nahm.
 
 **Einige technische Informationen zu den damaligen Bewässerungsmotoren:**
 
@@ -38,7 +40,7 @@ Ab den 1980er-Jahren, als schließlich alle Häuser im Dorf an das Stromnetz ang
 
 *Ainda me lembro de ver como estes aparelhos eram utilizados na zona do «Lameiro». Ali existiam terrenos cujas parcelas, em alguns casos, tinham apenas dois palmos de largura e cerca de dois braços de comprimento.*
 
-A razão desta divisão tão fragmentada prendia-se com o facto de, naqueles socalcos, crescerem oliveiras. Quando os herdeiros procediam à partilha das propriedades, todos queriam ficar, pelo menos, com uma oliveira, para poderem colher azeitonas e produzir o seu próprio azeite. No inverno, esse azeite era utilizado, por exemplo, para acompanhar batatas com couves e bacalhau ou sardinhas, bem como na preparação do «caldo verde». As azeitonas e o pão de milho também faziam parte das provisões, as chamadas «merendas», que se levavam para o campo.
+A razão desta divisão tão fragmentada prendia-se com o facto de, naqueles socalcos, crescerem oliveiras. Quando os herdeiros procediam à partilha das propriedades, todos queriam ficar, pelo menos, com uma oliveira, para poderem colher azeitonas e produzir o seu próprio azeite. No inverno, esse azeite era utilizado, por exemplo, para acompanhar batatas com couves e bacalhau ou sardinhas, bem como na preparação do «caldo verde». As azeitonas e o pão de milho, entre outros produtos,  também faziam parte das provisões, as chamadas «merendas», que se levavam para o campo.
 
 **Algumas informações técnicas sobre os motores de rega daquela época:**
 
@@ -69,7 +71,7 @@ A partir da década de 1980, quando todas as casas da aldeia ficaram finalmente 
 
 *Todavía recuerdo haber visto cómo se utilizaban estos mecanismos en la zona de «Lameiro». Allí había terrenos cuyas parcelas, en algunos casos, apenas tenían dos palmos de ancho y unos dos brazos de largo.*
 
-La razón de esta fragmentación tan pronunciada era que en aquellas terrazas crecían olivos. Cuando los herederos procedían al reparto de las propiedades, todos querían quedarse al menos con un olivo para recoger aceitunas y producir su propio aceite. Durante el invierno, ese aceite se utilizaba, por ejemplo, para acompañar patatas con berza y bacalao o sardinas, así como para preparar la sopa tradicional «Caldo Verde». Las aceitunas y el pan de maíz también formaban parte de las provisiones, las llamadas «merendas», que se llevaban al campo.
+La razón de esta fragmentación tan pronunciada era que en aquellas terrazas crecían olivos. Cuando los herederos procedían al reparto de las propiedades, todos querían quedarse al menos con un olivo para recoger aceitunas y producir su propio aceite. Durante el invierno, ese aceite se utilizaba, por ejemplo, para acompañar patatas con berza y bacalao o sardinas, así como para preparar la sopa tradicional «Caldo Verde». Las aceitunas y el pan de maíz,  entre otros productos, formaban parte de las provisiones, las llamadas «merendas», que se llevaban al campo.
 
 **Algunos datos técnicos sobre los motores de riego de aquella época:**
 
@@ -100,7 +102,7 @@ A partir de la década de 1980, cuando todas las casas del pueblo quedaron final
 
 *I can still remember seeing these devices in use in the area known as «Lameiro». There were plots of land there whose individual sections were sometimes barely two handspans wide and approximately two arm-lengths long.*
 
-The reason for such extensive fragmentation was that olive trees were the crops growing on these terraces. When the heirs divided up the inherited land, everyone wanted to receive at least one olive tree so they could harvest olives and produce their own olive oil. During the winter, the oil was used, for example, with potatoes and cabbage served with cod or sardines, as well as in the preparation of the traditional soup «Caldo Verde». Olives and maize bread were also part of the provisions, known as «merendas», that people took with them to the fields.
+The reason for such extensive fragmentation was that olive trees were the crops growing on these terraces. When the heirs divided up the inherited land, everyone wanted to receive at least one olive tree so they could harvest olives and produce their own olive oil. During the winter, the oil was used, for example, with potatoes and cabbage served with cod or sardines, as well as in the preparation of the traditional soup «Caldo Verde». Olives and maize bread were among the items that made up the provisions – known as «merendas» – that people took with them to the fields.
 
 **Some technical information about the irrigation engines used at the time:**
 
@@ -124,7 +126,6 @@ Even after the introduction of the engines, during this transitional period, peo
 
 From the 1980s onwards, when all the houses in the village were finally connected to the electricity grid, electric motors gradually came into use, particularly on plots close to people's homes. These were more reliable when starting up, as they did not suffer from the problems of dirty or clogged spark plugs that sometimes affected petrol- and kerosene-powered engines.
 
-
 ---
 
 **Eine kleine redaktionelle Anmerkung:** Ich habe die Bezeichnungen «cegonhas», «picotas», «Lameiro», «merendas» und «Caldo Verde» bewusst nicht vollständig übersetzt. Sie gehören zum historischen und regionalen Wortschatz deiner Erinnerungen. Gerade bei einem autobiografischen Text über das ländliche Portugal der 1970er- und 1980er-Jahre sind solche Begriffe wertvoll.
@@ -132,6 +133,7 @@ From the 1980s onwards, when all the houses in the village were finally connecte
 - Vou levar uma **"merenda"**, pois já vou almoçar tarde, mas assim já termino o trabalho.
 - Me voy a llevar una «merienda» porque ya voy a almorzar tarde, pero así ya termino el trabajo.
 - I’m going to take a packed lunch, as I’ll be having lunch late, but that way I’ll have finished my work by then.
+- Ich nehme mir ein **„Vesperpaket“** mit, da ich erst spät zu Mittag essen werde, aber so kann ich die Arbeit schon erledigen.
 
 ---
 
