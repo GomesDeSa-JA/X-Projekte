@@ -23,6 +23,8 @@ Würde ich ihnen allerdings erzählen, dass ich für diesen Zeitraum 5.000 Euro 
 
 [Uebertreibung](../202205-202506_O-Processo/Uebertreibung.md)
 
+[Zahlt die Regierung? ](../202205-202506_O-Processo/20240509_Lo-Gobierno-paga.md)
+
 ---
 ---
 
@@ -48,6 +50,8 @@ Por outro lado, quando converso com portugueses e outras pessoas originárias de
 Mas, se lhes dissesse que tinha recebido 5.000 euros por esse período, acreditariam imediatamente. Provavelmente, até publicariam a notícia no Facebook e contariam aos conhecidos, através do WhatsApp, como a Alemanha é um país maravilhoso.
 
 [Exagero](../202205-202506_O-Processo/Exagero.md)
+
+[O Governo paga? ](../202205-202506_O-Processo/20240509_Lo-Gobierno-paga.md)
 
 ---
 ---
@@ -75,6 +79,8 @@ Pero si les dijera que había recibido 5.000 euros por ese período, me creería
 
 [Exageración](../202205-202506_O-Processo/Exageración.md)
 
+[¿El Gobierno paga?](../202205-202506_O-Processo/20240509_Lo-Gobierno-paga.md)
+
 ---
 ---
 
@@ -100,6 +106,8 @@ On the other hand, when I talk to Portuguese people and others from countries be
 But if I told them that I had received €5,000 for that period, they would believe me immediately. They would probably even post it on Facebook and tell their friends and acquaintances on WhatsApp how wonderful Germany is.
 
 [Exaggeration](../202205-202506_O-Processo/Exaggeration.md)
+
+[Does the Government Pay?](../202205-202506_O-Processo/20240509_Lo-Gobierno-paga.md)
 
 ---
 

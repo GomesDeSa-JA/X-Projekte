@@ -4,8 +4,6 @@
 ![](media-0/20220512-13h15_Guarda-Castelo-Branco-Bilhete.webp)
 
 
-
-
 ---
 
 ### ➢

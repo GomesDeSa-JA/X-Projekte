@@ -14,6 +14,27 @@ Ela ficou irritada. Cada um acabou por pagar a sua parte e, quando se levantaram
 
 Já desde a minha juventude que conheço este tipo de comportamento, próprio de parasitas repugnantes. Há sempre alguém que, nos dias seguintes, a vai atacar verbalmente, rodeando-a como abutres e cães esqueléticos e esfomeados.
 
+---
+<details>
+<summary>Peço desculpa</summary>
+
+
+
+#### Gostaria
+de aproveitar esta oportunidade para pedir desculpa aos animais que utilizei para descrever o caráter de algumas pessoas, embora essas pessoas não mereçam, nem de longe, ser comparadas a animais tão úteis.
+
+Ao longo dos milénios, os abutres salvaram a humanidade de muitas pandemias.
+
+O cão, o fiel companheiro, aceitaria um bife, mas não o roubaria, e já ficaria contente se lhe dessem pedaços de osso para roer.
+
+Quanto às sanguessugas, sei que alguns médicos me colocariam sanguessugas na cabeça para que elas me sugassem esses pensamentos discriminatórios em relação aos animais.
+
+E assim, as sanguessugas teriam uma **razão de existir** digna.
+
+</details>
+
+---
+  
 Ela tentará sempre afastá-los, para se livrar dessas pestes, mas eles continuarão a instalar-se persistentemente na sua cabeça, como sanguessugas, à espera de que ela lhes pague uma bebida. E, quando isso não acontece, ainda se deleitam com o prazer mesquinho de a irritar.
 
 Neste ambiente de mal-estar, já não há lugar para conversas simples nem para diálogos construtivos. Tudo se reduz a comentários do género: «Aquele tipo é isto, aquele tipo é aquilo.»
@@ -27,6 +48,8 @@ Neste ambiente de mal-estar, já não há lugar para conversas simples nem para 
 
 </details>
 
+---
+---
 ###  🇩🇪  Der eine Typ ist dies, der andere Typ ist jenes
 
 Ich setzte mich ins Restaurant und fragte: „Gibt es hier Mittagessen?“
@@ -40,6 +63,26 @@ Neben mir saßen vier oder fünf junge Leute, die um die Rechnung baten. Alle du
 Sie wurde ärgerlich. Schließlich bezahlte jeder seinen eigenen Anteil. Als sie aufstanden, war noch zu hören: „Mensch, du bist ja reich! Die nächste Runde geht auf dich!“ Dann gingen sie.
 
 Dieses Verhalten, das typisch für widerliche Schmarotzer ist, kenne ich schon seit meiner Jugend. Es findet sich immer jemand, der sie in den folgenden Tagen verbal angreift und sie umkreist wie Geier und ausgemergelte, ausgehungerte Hunde.
+
+---
+
+<details>
+<summary>Ich bitte um Entschuldigung</summary>
+
+#### Ich möchte
+diese Gelegenheit nutzen, um mich bei den Tieren zu entschuldigen, die ich zur Beschreibung des Charakters einiger Menschen herangezogen habe, obwohl diese Menschen es nicht verdienen, auch nur im Entferntesten mit solch nützlichen Tieren verglichen zu werden.
+
+Die Geier haben die Menschheit im Laufe der Jahrtausende vor vielen Pandemien bewahrt.
+
+Der Hund, der treue Begleiter, würde ein Steak zwar annehmen, es aber nicht stehlen, und er wäre schon froh, wenn man ihm Knochenstücke zum Kauen gäbe.
+
+Was die Blutegel angeht, so weiß ich, dass mir manche Ärzte Blutegel auf den Kopf setzen würden, damit sie mir diese diskriminierenden Gedanken gegenüber Tieren aussaugen.
+
+Und so hätten die Blutegel einen **würdigen Daseinsgrund**.
+
+</details>
+
+---
 
 Sie wird immer wieder versuchen, diese Leute zu verscheuchen, um die Plagegeister loszuwerden. Doch sie setzen sich hartnäckig in ihrem Kopf fest wie Blutegel, immer in der Hoffnung, dass sie ihnen ein Getränk spendiert. Und wenn das nicht geschieht, genießen sie noch die kleinliche Freude daran, sie zu provozieren und zu ärgern.
 
@@ -57,6 +100,7 @@ In einer solchen Atmosphäre des Unbehagens gibt es keine einfachen Gespräche u
 </details>
 
 ---
+---
 ### 🇪🇸 Ese tipo es esto, ese tipo es aquello
 
 Me senté en el restaurante y pregunté: «¿Sirven comidas aquí?»
@@ -70,6 +114,25 @@ A mi lado estaban sentados cuatro o cinco jóvenes que pidieron la cuenta. Todos
 Ella se molestó. Al final, cada uno pagó su parte y, cuando se levantaron, todavía se oyó: «¡Caramba, eres rica! ¡La próxima ronda la pagas tú!» Después se marcharon.
 
 Conozco este tipo de comportamiento, propio de parásitos repugnantes, desde mi juventud. Siempre hay alguien que, durante los días siguientes, la ataca verbalmente y la rodea como buitres y perros esqueléticos y hambrientos.
+
+---
+<details>
+<summary>Pido disculpas</summary>
+
+#### Quiero 
+aprovechar esta ocasión para pedir perdón a los animales a los que he utilizado para describir el carácter de algunas personas, aunque estas personas no merecen ni remotamente ser comparadas con animales tan útiles.
+
+Los buitres han salvado a la humanidad de muchas pandemias a lo largo de los milenios.
+
+El perro, ese fiel compañero, aceptaría un filete, pero no lo robaría, y ya se daría por satisfecho con que le dieran trozos de hueso para masticar.
+
+En cuanto a las sanguijuelas, sé que algunos médicos me pondrían sanguijuelas en la cabeza para que me chuparan esos pensamientos discriminatorios hacia los animales.
+
+Y así, las sanguijuelas tendrían una digna razón de ser.
+
+</details>
+
+---
 
 Ella intentará una y otra vez ahuyentarlos para librarse de semejantes plagas, pero ellos seguirán instalándose persistentemente en su cabeza como sanguijuelas, esperando que les invite a una bebida. Y cuando eso no sucede, todavía disfrutan del mezquino placer de irritarla.
 
@@ -85,7 +148,7 @@ En este ambiente de malestar ya no hay lugar para conversaciones sencillas ni di
 </details>
 
 ---
-
+---
 ### 🇬🇧 That Guy Is This, That Guy Is That
 
 I sat down at the restaurant and asked, “Do you serve lunch here?”
@@ -99,6 +162,28 @@ Sitting next to me were four or five young people who asked for the bill. They a
 She became annoyed. In the end, everyone paid their own share. As they got up, someone could still be heard saying, “Damn, you're rich! You're paying for the next round!” Then they left.
 
 I've known this kind of behaviour, typical of repulsive parasites, ever since I was young. There's always someone who, over the following days, will verbally attack her, circling around her like vultures and emaciated, starving dogs.
+
+---
+
+<details>
+<summary>I would like to apologise</summary>
+
+I would like to apologise
+
+#### I would 
+like to take this opportunity to apologise to the animals I have used to describe the character of certain people, even though these people do not deserve to be compared, even remotely, to such useful animals.
+
+Over the millennia, vultures have saved humanity from many pandemics.
+
+The dog, that faithful companion, would accept a steak but would not steal it, and would be happy enough just to be given bits of bone to chew on.
+
+As for leeches, I know that some doctors would place leeches on my head so that they might suck out these discriminatory thoughts I harbour towards animals.
+
+And so the leeches would have a worthy **reason for existing.**
+
+</details>
+
+---
 
 She will keep trying to drive them away to get rid of these pests, but they will persistently cling to her mind like leeches, hoping she'll buy them a drink. And when that doesn't happen, they take petty pleasure in annoying and provoking her.
 
@@ -115,6 +200,7 @@ In this atmosphere of unease, there is no longer room for simple conversations o
 </details>
 
 ---
+
 <details>
 <summary>📌</summary>
 

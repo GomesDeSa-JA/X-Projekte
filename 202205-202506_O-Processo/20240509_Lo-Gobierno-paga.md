@@ -225,6 +225,7 @@ Beide Bemerkungen sind auf ihre Weise nachvollziehbar, spiegeln aber eine Vorste
 ---
 
 </details>
+
 ### ➢
 
 ↪ [Index](../Index.md)
