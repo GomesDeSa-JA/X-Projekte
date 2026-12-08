@@ -168,8 +168,6 @@ I've known this kind of behaviour, typical of repulsive parasites, ever since I 
 <details>
 <summary>I would like to apologise</summary>
 
-I would like to apologise
-
 #### I would 
 like to take this opportunity to apologise to the animals I have used to describe the character of certain people, even though these people do not deserve to be compared, even remotely, to such useful animals.
 

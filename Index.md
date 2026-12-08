@@ -296,7 +296,6 @@
 - 
 
 
-
 ---
 ###  S – Z
 #### S
@@ -315,10 +314,18 @@
 - 
 -  [A-Taberna-do-Senhor-Valdemar](Before_1970/A-Taberna-do-Senhor-Valdemar.md)
 - 
+-   [Das Taschenmesser](202205-202506_O-Processo/20250502_Mein-Schweizer-Taschenmesser.md)
+	-  Mein Schweizer Taschenmesser
+	-  O meu canivete suíço
+	-  Mi navaja suiza
+	-  My Swiss Army Knife
+
+- 
 -  [Telemóvel Chronik](Outros-Temas/Handy_Telemovel-Chronik.md)
 - 
 -   [Aquele-tipo-isto-aquele-tipo-aquilo](Outros-Temas/Aquele-tipo-isto-aquele-tipo-aquilo.md)
 - 
+
 
 ---
 #### U
