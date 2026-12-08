@@ -40,8 +40,6 @@ I did not then go to a pub to repeat the story. After all, that is precisely one
 
 #### Second situation – €4,000
 
-I have already described this second incident in greater detail. It took place on 9 May 2022 in Campo do Gerês.
-
 #### Campo do Gerês
 
 This place made me want to stay longer. It was a completely different experience from the one I had had in Gerês. However, I had never been there in May, my favourite month. Perhaps that was precisely what made the difference.

@@ -21,7 +21,7 @@ Daraufhin fragte er erneut: „Zahlt die Regierung das?“
 
 Überrascht von dieser Frage, entgegnete ich: „Wie bitte?“
 
-„Die Regierung zahlt das“, wiederholte er: „¿El Gobierno paga?“
+„Die Regierung zahlt das“, wiederholte er: **„¿El Gobierno paga?“**
 
 Dabei machte er entsprechende Handbewegungen und ergänzte: „Para caminar“ – also dafür, dass ich wandere.
 
@@ -31,7 +31,7 @@ Ich bezahlte meinen Einkauf und ging. Kurz darauf unterhielt ich mich mit Roze �
 
 Doch diese Frage und die dahinterstehende Haltung blieben mir im Gedächtnis. Als mein Vater starb, erinnerte ich mich erneut an solche spontanen Bemerkungen, die scheinbar keinerlei Bedeutung haben, aber eine ganze Gedankenwelt offenbaren. Und das beschränkt sich keineswegs auf Pilgerreisen, sondern lässt sich auch auf viele andere Bereiche des Lebens übertragen.
 
-Mein Vater hatte in diesem Zusammenhang eine ganz andere spontane Bemerkung gemacht, die mir ebenfalls im Gedächtnis geblieben ist. Eines Tages, als ich nach einer langen Pilgerreise meine Eltern besuchte – oder besser gesagt, bei ihnen vorbeischaute, um einen „Arztbesuch“ zu machen –, fragten sie mich, was ich so treibe. Ich antwortete, dass ich gerade von einer Pilgerreise zurückgekehrt sei. Daraufhin erwiderte mein Vater in leicht ironischem Ton: „Welche Sünden hast du denn begangen, dass du so oft auf Pilgerreise gehst?“
+Mein Vater hatte in diesem Zusammenhang eine ganz andere spontane Bemerkung gemacht, die mir ebenfalls im Gedächtnis geblieben ist. Eines Tages, als ich nach einer langen Pilgerreise meine Eltern besuchte – oder besser gesagt, bei ihnen vorbeischaute, um einen „Arztbesuch“ zu machen –, fragten sie mich, was ich so treibe. Ich antwortete, dass ich gerade von einer Pilgerreise zurückgekehrt sei. Daraufhin erwiderte mein Vater in leicht ironischem Ton: **„Welche Sünden hast du denn begangen, dass du so oft auf Pilgerreise gehst?“**
 
 Diese Vorstellung ist, auch wenn sie ironisch gemeint war, in der Kultur älterer Menschen und insbesondere in der ländlichen Kultur Portugals nach wie vor tief verwurzelt. Sie spiegelt die traditionelle Auffassung wider, dass man durch das Pilgern Buße für seine Sünden tut.
 
@@ -70,7 +70,7 @@ Ele voltou a perguntar: «O Governo paga?»
 
 Surpreendido com aquela pergunta, respondi: «Como?»
 
-«O Governo paga», repetiu ele: «¿El Gobierno paga?»
+«O Governo paga», repetiu ele: **«¿El Gobierno paga?»**
 
 Ao mesmo tempo, fazia gestos com as mãos e acrescentou: «Para caminar» – ou seja, para caminhar.
 
@@ -80,7 +80,7 @@ Paguei as minhas compras e saí. Pouco depois, conversei com a Roze sobre as ide
 
 No entanto, aquela pergunta e a maneira de pensar que estava por detrás dela ficaram-me na memória. Quando o meu pai morreu, voltei a recordar-me destas observações espontâneas que, aparentemente, não têm qualquer significado, mas que revelam todo um mundo de pensamentos. E isto não se limita às peregrinações: também se aplica a muitas outras situações da vida.
 
-Neste contexto, o meu pai fez uma observação espontânea completamente diferente, que também me ficou na memória. Um dia, depois de uma longa peregrinação, fui visitar os meus pais – ou melhor, passei por casa deles para fazer uma espécie de «visita médica» – e perguntaram-me o que andava a fazer. Respondi que tinha acabado de regressar de uma peregrinação. O meu pai, num tom ligeiramente irónico, respondeu: «Que pecados cometeste para andares tantas vezes em peregrinação?»
+Neste contexto, o meu pai fez uma observação espontânea completamente diferente, que também me ficou na memória. Um dia, depois de uma longa peregrinação, fui visitar os meus pais – ou melhor, passei por casa deles para fazer uma espécie de «visita médica» – e perguntaram-me o que andava a fazer. Respondi que tinha acabado de regressar de uma peregrinação. O meu pai, num tom ligeiramente irónico, respondeu: **«Que pecados cometeste para andares tantas vezes em peregrinação?»**
 
 Esta ideia, embora expressa em tom de brincadeira, continua profundamente enraizada na cultura das pessoas mais velhas e, em particular, na cultura rural portuguesa. Reflete a conceção tradicional de que se faz uma peregrinação para expiar os próprios pecados.
 
@@ -118,7 +118,7 @@ Volvió a preguntarme: «¿El Gobierno paga?».
 
 Sorprendido por aquella pregunta, respondí: «¿Cómo?».
 
-«El Gobierno paga», repitió: «¿El Gobierno paga?».
+«El Gobierno paga», repitió: **«¿El Gobierno paga?».**
 
 Mientras tanto, hacía gestos con las manos y añadió: «Para caminar».
 
@@ -128,7 +128,7 @@ Pagué la compra y me marché. Poco después hablé con Roze sobre las ideas abs
 
 Sin embargo, aquella pregunta y la mentalidad que había detrás se quedaron grabadas en mi memoria. Cuando murió mi padre, volví a recordar este tipo de comentarios espontáneos que, aparentemente, no tienen ninguna importancia, pero que revelan todo un mundo de pensamientos. Y esto no se limita a las peregrinaciones, sino que también se puede aplicar a muchos otros aspectos de la vida.
 
-En este mismo contexto, mi padre hizo un comentario espontáneo completamente distinto que también se me quedó grabado en la memoria. Un día, después de una larga peregrinación, fui a visitar a mis padres –o, mejor dicho, pasé por su casa para hacer una especie de «visita médica»– y me preguntaron qué andaba haciendo. Les respondí que acababa de regresar de una peregrinación. Entonces mi padre, con un tono ligeramente irónico, me contestó: «¿Qué pecados has cometido para ir tantas veces de peregrinación?».
+En este mismo contexto, mi padre hizo un comentario espontáneo completamente distinto que también se me quedó grabado en la memoria. Un día, después de una larga peregrinación, fui a visitar a mis padres –o, mejor dicho, pasé por su casa para hacer una especie de «visita médica»– y me preguntaron qué andaba haciendo. Les respondí que acababa de regresar de una peregrinación. Entonces mi padre, con un tono ligeramente irónico, me contestó: **«¿Qué pecados has cometido para ir tantas veces de peregrinación?».**
 
 Esta idea, aunque expresada en tono de broma, sigue profundamente arraigada en la cultura de las personas mayores y, especialmente, en la cultura rural portuguesa. Refleja la concepción tradicional de que uno hace el Camino para expiar sus propios pecados.
 
@@ -167,7 +167,7 @@ He then asked again: “Does the Government pay?”
 
 Taken aback by the question, I replied: “Sorry, what?”
 
-“The Government pays,” he repeated: “¿El Gobierno paga?”
+“The Government pays,” he repeated: **“¿El Gobierno paga?”**
 
 As he spoke, he made some gestures with his hands and added: “Para caminar” – meaning, to walk.
 
@@ -177,7 +177,7 @@ I paid for my shopping and left. A little later, I talked to Roze about the absu
 
 Nevertheless, that question, and the attitude behind it, stayed with me. When my father died, I found myself remembering these spontaneous remarks again. They may seem to mean absolutely nothing, yet they can reveal an entire world of assumptions and ways of thinking. And this is by no means limited to pilgrimages; it applies to many other aspects of life as well.
 
-In this same context, my father once made a completely different spontaneous remark that has also stayed with me. One day, after returning from a long pilgrimage, I went to visit my parents – or rather, I stopped by their house for what I jokingly called a “medical check-up” – and they asked me what I had been up to. I replied that I had just returned from a pilgrimage. My father then remarked, in a slightly ironic tone: “What sins have you committed to go on pilgrimage so often?”
+In this same context, my father once made a completely different spontaneous remark that has also stayed with me. One day, after returning from a long pilgrimage, I went to visit my parents – or rather, I stopped by their house for what I jokingly called a “medical check-up” – and they asked me what I had been up to. I replied that I had just returned from a pilgrimage. My father then remarked, in a slightly ironic tone: **“What sins have you committed to go on pilgrimage so often?”**
 
 Although meant ironically, this idea remains deeply rooted in the culture of older generations and, in particular, in rural Portuguese culture. It reflects the traditional belief that going on a pilgrimage is a way of doing penance for one's sins.
 

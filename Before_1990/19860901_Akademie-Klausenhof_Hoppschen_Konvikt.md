@@ -20,7 +20,9 @@ Hat jemand von euch schon einmal vom **Hoppschen Konvikt** gehört?
 <details>
 <summary>Ich nicht</summary>
 
-Ich nicht. Dabei habe ich dort fast ein Jahr meines Lebens verbracht. Ich kann mich nicht erinnern, diesen Namen jemals gehört zu haben. Auch in meinen Unterlagen findet sich kein einziges Dokument, auf dem diese Adresse oder der ursprüngliche Name des Gebäudes erwähnt wird. Erst mithilfe von KI konnte ich den Ort  entdecken.
+##### ©
+
+Dabei habe ich dort fast ein Jahr meines Lebens verbracht. Ich kann mich nicht erinnern, diesen Namen jemals gehört zu haben. Auch in meinen Unterlagen findet sich kein einziges Dokument, auf dem diese Adresse oder der ursprüngliche Name des Gebäudes erwähnt wird. Erst mithilfe von KI konnte ich den Ort  entdecken.
 
 Der **Rheinmuseum** bzw. dem **Stadtarchiv Emmerich** ist der Ort, wo noch einige Spuren dieses Ortes erhalten geblieben sind.
 
@@ -69,7 +71,9 @@ Algum de vocês já ouviu falar do **Hoppsches Konvikt**?
 <details>
 <summary>Eu não</summary>
 
-Eu não. E, no entanto, passei lá quase um ano da minha vida. Não me lembro de alguma vez ter ouvido esse nome. Também não encontrei nos meus documentos um único registo que mencionasse aquela morada ou o nome original do edifício. Só com a ajuda da inteligência artificial consegui descobrir a verdadeira identidade daquele lugar.
+##### ©
+
+E, no entanto, passei lá quase um ano da minha vida. Não me lembro de alguma vez ter ouvido esse nome. Também não encontrei nos meus documentos um único registo que mencionasse aquela morada ou o nome original do edifício. Só com a ajuda da inteligência artificial consegui descobrir a verdadeira identidade daquele lugar.
 
 O **Rheinmuseum** e o **Arquivo Municipal de Emmerich (Stadtarchiv Emmerich)** são os locais onde ainda se conservam alguns vestígios da história deste edifício.
 
@@ -117,9 +121,9 @@ A veces, la búsqueda de nuestro propio pasado nos lleva a lugares cuyos nombres
 <details>
 <summary>Yo no.</summary>
 
-#### Yo no.
+##### ©
 
-Yo no. Y eso que pasé allí casi un año de mi vida. No recuerdo haber oído nunca ese nombre. Tampoco he encontrado entre mis documentos ni un solo registro en el que aparezcan aquella dirección o el nombre original del edificio. Solo con la ayuda de la inteligencia artificial conseguí descubrir de qué lugar se trataba.
+Y eso que pasé allí casi un año de mi vida. No recuerdo haber oído nunca ese nombre. Tampoco he encontrado entre mis documentos ni un solo registro en el que aparezcan aquella dirección o el nombre original del edificio. Solo con la ayuda de la inteligencia artificial conseguí descubrir de qué lugar se trataba.
 
 El **Rheinmuseum** y el **Archivo Municipal de Emmerich (Stadtarchiv Emmerich)** son los lugares donde todavía se conservan algunos vestigios de la historia de este edificio.
 
@@ -168,9 +172,9 @@ Have any of you ever heard of **Hoppsches Konvikt**?
 <details>
 <summary>I hadn't </summary>
 
-#### I hadn't
+##### ©
 
-And yet, I spent almost a year of my life there. I cannot remember ever hearing that name. Nor have I found a single document among my records mentioning that address or the building's original name. It was only with the help of AI that I managed to discover the identity of the place.
+I spent almost a year of my life there. I cannot remember ever hearing that name. Nor have I found a single document among my records mentioning that address or the building's original name. It was only with the help of AI that I managed to discover the identity of the place.
 
 The **Rheinmuseum** and the **Emmerich City Archives (Stadtarchiv Emmerich)** are where some traces of this building's history have been preserved.
 

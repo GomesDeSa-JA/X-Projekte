@@ -67,8 +67,6 @@ Ich ging anschließend nicht in eine Kneipe, um diese Geschichte weiterzuerzähl
 
 #### 2.   4.000 Euro in Campo do Gerês
 
-Den zweiten Fall habe ich ausführlicher beschrieben. Er ereignete sich am 9. Mai 2022 in Campo do Gerês.
-
 #### Campo do Gerês
 
 Dieser Ort lud mich geradezu dazu ein, länger zu bleiben. Es war ein ganz anderes Erlebnis als im eigentlichen Gerês. Dort war ich allerdings noch nie im Mai gewesen, meinem Lieblingsmonat. Vielleicht machte gerade das den Unterschied aus.

@@ -257,6 +257,8 @@ Agora temos de aguardar que eles passem pelas quatro estações de investigaçã
 
 — O objetivo do Governo ao criar a comissão de parlamentares competentes — mais conhecida pelo povo como “Chove ou não Chove, Talvez Faça Sol” — é precisamente evitar consensos. Consenso cria estabilidade, e estabilidade não dá trabalho a ninguém.
 
+ Por sua vez o grupo **“Chove ou não Chove, Talvez Faça Sol”** para atingir esse objetivo, estabeleceu , portanto, os critérios para a constituição do grupo **"Interdisciplinar de Peritos Indisciplinados"**. 
+
 Para que todos compreendam, vou ler o Decreto‑Lei “Vila‑Seca, 30 de Fevereiro de 2025”, aprovado com maioria absoluta no dia 31 de Fevereiro de 2025 — datas que demonstram a eficiência do Parlamento.
 
 As competências exigidas para ser membro do **Grupo‑de‑Peritos‑Indisciplinados** são:
@@ -270,7 +272,7 @@ As competências exigidas para ser membro do **Grupo‑de‑Peritos‑Indiscipli
 
 Como vê, tudo muito bem pensado pelo Grupo Parlamentar **“Chove ou não Chove, Talvez Faça Sol”**, meus amigos, a quem dei os meus pareceres — gratuitos, mas de valor incalculável.
 
-O objetivo desta lei é criar um grupo de inteligências extraordinárias, cabrazes de desenvolver um plano nacional que sirva como instrumento governamental.
+O objetivo desta lei é criar um grupo de inteligências extraordinárias, **cabrazes** de desenvolver um plano nacional que sirva como instrumento governamental.
 
 O desafio será enorme, porque o ser humano nem sempre age como o Governo quer — especialmente quando tem sede.
 
@@ -333,7 +335,7 @@ A força desta revolta vem da aliança entre o grupo **_Eu‑Sofro‑Mais‑Que�
 - **“ai! Com o sol alto não se pode andar!”** Não me conte histórias. Com reumatismo no dedo mindinho, as minhas são melhores.
 
 ![](Media01/Vila-seca-7.webp)
-Nome correto **"Frações‑do‑Sofrimento"** Um pequeno lapso ortográfico devido a desidratação
+> Nome correto **"Frações‑do‑Sofrimento"** Um pequeno lapso ortográfico devido a desidratação
 
 — Dra. Temporásia, o Governo não pode ignorar este mau‑estar de uma parte numerosa da população de Vila‑Seca.
 

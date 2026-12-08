@@ -40,8 +40,6 @@ Después no fui a una taberna para contar aquella historia. Precisamente ese es 
 
 #### Segunda situación – 4.000 euros
 
-Ya he descrito este segundo caso con mayor detalle. Ocurrió el 9 de mayo de 2022 en Campo do Gerês.
-
 #### Campo do Gerês
 
 Aquel lugar me invitaba a quedarme más tiempo. Fue una experiencia completamente diferente de la que había vivido en Gerês. Sin embargo, todavía no había estado allí en mayo, mi mes favorito. Quizás esa fuera precisamente la diferencia.

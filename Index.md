@@ -53,7 +53,8 @@
 	-  The Good Men
 - 
 - [Coimbra  – Santa Clara – ](Before_1990/19880303_Coimbra_Santa-Clara.md)
--  
+- 
+-  [As  Cegonhas ou as Picotas](Outros-Temas/Cegonhas_ou_Picotas.md)
 - 
 
 ---
@@ -68,6 +69,12 @@
 
 <details>
 <summary>⚠️ Os Caminhos</summary>
+
+>- Interne Links, die auf GitHub nicht funktionieren
+>- Links internos que não funcionam no GitHub
+>- Enlaces internos que no funcionan en GitHub
+
+
 
 ##### [Os Caminhos](Camino-del-Salvador/Os_Caminhos.md)
 
@@ -324,6 +331,10 @@
 -  [Telemóvel Chronik](Outros-Temas/Handy_Telemovel-Chronik.md)
 - 
 -   [Aquele-tipo-isto-aquele-tipo-aquilo](Outros-Temas/Aquele-tipo-isto-aquele-tipo-aquilo.md)
+	-  Não peço desculpa
+	-  No voy a pedir perdón
+	-  I won’t apologise
+	-  Ich entschuldige mich nicht
 - 
 
 
