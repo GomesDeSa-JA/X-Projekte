@@ -1,19 +1,21 @@
  - [Index](../Index.md)
 
+
+![](Media01/A-Cegonha.webp)
 #### 🇩🇪  Die «Cegonhas» oder «Picotas» 
 – traditionelle Schöpfvorrichtungen
 
-Ich habe noch selbst erlebt, wie diese Vorrichtungen in der Gegend von «Lameiro» eingesetzt wurden. Dort gab es Grundstücke, deren einzelne Parzellen teilweise kaum zwei Handbreit breit und etwa zwei Armlängen lang waren.
+*Ich habe noch selbst erlebt, wie diese Vorrichtungen in der Gegend von «Lameiro» eingesetzt wurden. Dort gab es Grundstücke, deren einzelne Parzellen teilweise kaum zwei Handbreit breit und etwa zwei Armlängen lang waren.*
 
-Der Grund für diese starke Aufteilung lag darin, dass auf diesen Terrassen ausschließlich Olivenbäume wuchsen. Wenn die Erben das Land unter sich aufteilten, wollte jeder wenigstens einen Olivenbaum bekommen, um Oliven zu ernten und eigenes Olivenöl herzustellen. Dieses Öl verwendete man im Winter beispielsweise zu Kartoffeln mit Kohl und Kabeljau oder Sardinen sowie für die Zubereitung der Suppe «Caldo Verde». Oliven und Maisbrot gehörten außerdem zu den Lebensmitteln, die man als Proviant – als «merendas» – mit aufs Feld nahm.
+Der Grund für diese starke Aufteilung lag darin, dass auf diesen Terrassen Olivenbäume wuchsen. Wenn die Erben das Land unter sich aufteilten, wollte jeder wenigstens einen Olivenbaum bekommen, um Oliven zu ernten und eigenes Olivenöl herzustellen. Dieses Öl verwendete man im Winter beispielsweise zu Kartoffeln mit Kohl und Kabeljau oder Sardinen sowie für die Zubereitung der Suppe «Caldo Verde». Oliven und Maisbrot gehörten außerdem zu den Lebensmitteln, die man als Proviant – als «merendas» – mit aufs Feld nahm.
 
 **Einige technische Informationen zu den damaligen Bewässerungsmotoren:**
 
-Die kleinen, leichteren Motoren, die man in der Hand halten konnte, liefen ausschließlich mit Benzin. Die etwas größeren Modelle, die mit einem Rad und zwei Griffen ähnlich einer Schubkarre ausgestattet waren, besaßen dagegen zwei Tanks: einen kleinen für Benzin und einen größeren für Petroleum.
+> Die kleinen, leichteren Motoren, die man in der Hand halten konnte, liefen ausschließlich mit Benzin. Die etwas größeren Modelle, die mit einem Rad und zwei Griffen ähnlich einer Schubkarre ausgestattet waren, besaßen dagegen zwei Tanks: einen kleinen für Benzin und einen größeren für Petroleum.
 
-Zum Starten des Motors zog man an einer Startleine und öffnete zunächst die Benzinzufuhr. Nachdem der Motor etwas warmgelaufen war, schloss man die Benzinzufuhr und öffnete die Leitung zum Petroleumtank. Benzin war deutlich teurer als Petroleum, sodass sich bei größeren landwirtschaftlichen Flächen eine erhebliche Ersparnis ergab.
+> Zum Starten des Motors zog man an einer Startleine und öffnete zunächst die Benzinzufuhr. Nachdem der Motor etwas warmgelaufen war, schloss man die Benzinzufuhr und öffnete die Leitung zum Petroleumtank. Benzin war deutlich teurer als Petroleum, sodass sich bei größeren landwirtschaftlichen Flächen eine erhebliche Ersparnis ergab.
 
-Im Dorf sprach man übrigens immer von «petróleo». Das Wort «querosene» habe ich dort nie gehört.
+> Im Dorf sprach man übrigens immer von «petróleo». Das Wort «querosene» habe ich dort nie gehört.
 
 Um 1978 verloren die traditionellen «cegonhas» zunehmend an Bedeutung. Mit dem Aufkommen der Wasserpumpen, die wir in unserer Dorfgemeinschaft einfach «motores de rega» nannten, begann eine neue Zeit. Wenn an einer «cegonha» eine größere Reparatur notwendig wurde, überlegten viele bereits, stattdessen eine motorbetriebene Pumpe anzuschaffen – den sogenannten «motor de rega a gasolina e petróleo». Diese Motoren, die mit Benzin und Petroleum betrieben wurden, markierten den Beginn der Motorisierung in der kleinbäuerlichen Landwirtschaft.
 
@@ -34,17 +36,17 @@ Ab den 1980er-Jahren, als schließlich alle Häuser im Dorf an das Stromnetz ang
 #### 🇵🇹 As «Cegonhas» ou «Picotas» 
 – dispositivos tradicionais para tirar água
 
-Ainda me lembro de ver como estes aparelhos eram utilizados na zona do «Lameiro». Ali existiam terrenos cujas parcelas, em alguns casos, tinham apenas dois palmos de largura e cerca de dois braços de comprimento.
+*Ainda me lembro de ver como estes aparelhos eram utilizados na zona do «Lameiro». Ali existiam terrenos cujas parcelas, em alguns casos, tinham apenas dois palmos de largura e cerca de dois braços de comprimento.*
 
-A razão desta divisão tão fragmentada prendia-se com o facto de, naqueles socalcos, apenas crescerem oliveiras. Quando os herdeiros procediam à partilha das propriedades, todos queriam ficar, pelo menos, com uma oliveira, para poderem colher azeitonas e produzir o seu próprio azeite. No inverno, esse azeite era utilizado, por exemplo, para acompanhar batatas com couves e bacalhau ou sardinhas, bem como na preparação do «caldo verde». As azeitonas e o pão de milho também faziam parte das provisões, as chamadas «merendas», que se levavam para o campo.
+A razão desta divisão tão fragmentada prendia-se com o facto de, naqueles socalcos, crescerem oliveiras. Quando os herdeiros procediam à partilha das propriedades, todos queriam ficar, pelo menos, com uma oliveira, para poderem colher azeitonas e produzir o seu próprio azeite. No inverno, esse azeite era utilizado, por exemplo, para acompanhar batatas com couves e bacalhau ou sardinhas, bem como na preparação do «caldo verde». As azeitonas e o pão de milho também faziam parte das provisões, as chamadas «merendas», que se levavam para o campo.
 
 **Algumas informações técnicas sobre os motores de rega daquela época:**
 
-Os motores mais pequenos e leves, que se podiam segurar na mão, funcionavam exclusivamente a gasolina. Os modelos um pouco maiores, equipados com uma roda e duas pegas, à semelhança de um carrinho de mão, tinham dois depósitos: um mais pequeno, para gasolina, e outro maior, para petróleo.
+> Os motores mais pequenos e leves, que se podiam segurar na mão, funcionavam exclusivamente a gasolina. Os modelos um pouco maiores, equipados com uma roda e duas pegas, à semelhança de um carrinho de mão, tinham dois depósitos: um mais pequeno, para gasolina, e outro maior, para petróleo.
 
-Para pôr o motor a trabalhar, puxava-se a corda de arranque e abria-se inicialmente a alimentação de gasolina. Depois de o motor aquecer um pouco, fechava-se a passagem da gasolina e abria-se a do depósito de petróleo. Como a gasolina era bastante mais cara do que o petróleo, a utilização deste último permitia uma poupança significativa, sobretudo nas propriedades de maior dimensão.
+> Para pôr o motor a trabalhar, puxava-se a corda de arranque e abria-se inicialmente a alimentação de gasolina. Depois de o motor aquecer um pouco, fechava-se a passagem da gasolina e abria-se a do depósito de petróleo. Como a gasolina era bastante mais cara do que o petróleo, a utilização deste último permitia uma poupança significativa, sobretudo nas propriedades de maior dimensão.
 
-Na aldeia, aliás, toda a gente dizia «petróleo». Nunca ouvi ninguém utilizar a palavra «querosene».
+>Na aldeia, aliás, toda a gente dizia «petróleo». Nunca ouvi ninguém utilizar a palavra «querosene».
 
 Por volta de 1978, as tradicionais «cegonhas» começaram a perder importância com o aparecimento das bombas de água. Na nossa comunidade, chamávamos-lhes simplesmente «motores de rega». Quando surgia uma avaria mais grave numa «cegonha», muitas pessoas já começavam a considerar a compra de uma bomba com motor de combustão – o chamado «motor de rega a gasolina e petróleo». Estes motores, que funcionavam com gasolina e petróleo, assinalaram o início da motorização da pequena agricultura.
 
@@ -65,17 +67,17 @@ A partir da década de 1980, quando todas as casas da aldeia ficaram finalmente 
 #### 🇪🇸 Las «Cegonhas» o «Picotas» 
 – dispositivos tradicionales para sacar agua
 
-Todavía recuerdo haber visto cómo se utilizaban estos mecanismos en la zona de «Lameiro». Allí había terrenos cuyas parcelas, en algunos casos, apenas tenían dos palmos de ancho y unos dos brazos de largo.
+*Todavía recuerdo haber visto cómo se utilizaban estos mecanismos en la zona de «Lameiro». Allí había terrenos cuyas parcelas, en algunos casos, apenas tenían dos palmos de ancho y unos dos brazos de largo.*
 
-La razón de esta fragmentación tan pronunciada era que en aquellas terrazas únicamente crecían olivos. Cuando los herederos procedían al reparto de las propiedades, todos querían quedarse al menos con un olivo para recoger aceitunas y producir su propio aceite. Durante el invierno, ese aceite se utilizaba, por ejemplo, para acompañar patatas con berza y bacalao o sardinas, así como para preparar la sopa tradicional «Caldo Verde». Las aceitunas y el pan de maíz también formaban parte de las provisiones, las llamadas «merendas», que se llevaban al campo.
+La razón de esta fragmentación tan pronunciada era que en aquellas terrazas crecían olivos. Cuando los herederos procedían al reparto de las propiedades, todos querían quedarse al menos con un olivo para recoger aceitunas y producir su propio aceite. Durante el invierno, ese aceite se utilizaba, por ejemplo, para acompañar patatas con berza y bacalao o sardinas, así como para preparar la sopa tradicional «Caldo Verde». Las aceitunas y el pan de maíz también formaban parte de las provisiones, las llamadas «merendas», que se llevaban al campo.
 
 **Algunos datos técnicos sobre los motores de riego de aquella época:**
 
-Los motores más pequeños y ligeros, que podían sostenerse con una sola mano, funcionaban exclusivamente con gasolina. Los modelos algo más grandes, equipados con una rueda y dos asas, a modo de carretilla, disponían de dos depósitos: uno pequeño para la gasolina y otro más grande para el queroseno o petróleo.
+> Los motores más pequeños y ligeros, que podían sostenerse con una sola mano, funcionaban exclusivamente con gasolina. Los modelos algo más grandes, equipados con una rueda y dos asas, a modo de carretilla, disponían de dos depósitos: uno pequeño para la gasolina y otro más grande para el queroseno o petróleo.
 
-Para poner el motor en marcha, se tiraba de la cuerda de arranque y se abría inicialmente el conducto de la gasolina. Una vez que el motor se había calentado un poco, se cerraba el paso de la gasolina y se abría el del depósito de petróleo. Como la gasolina era bastante más cara que el petróleo, su utilización suponía un ahorro considerable, especialmente en las propiedades de mayor extensión.
+> Para poner el motor en marcha, se tiraba de la cuerda de arranque y se abría inicialmente el conducto de la gasolina. Una vez que el motor se había calentado un poco, se cerraba el paso de la gasolina y se abría el del depósito de petróleo. Como la gasolina era bastante más cara que el petróleo, su utilización suponía un ahorro considerable, especialmente en las propiedades de mayor extensión.
 
-Por cierto, en el pueblo siempre se hablaba de «petróleo». Nunca oí utilizar la palabra «queroseno».
+> Por cierto, en el pueblo siempre se hablaba de «petróleo». Nunca oí utilizar la palabra «queroseno».
 
 Hacia 1978, las tradicionales «cegonhas» comenzaron a perder importancia con la aparición de las bombas de agua. En nuestra comunidad las llamábamos simplemente «motores de rega». Cuando una «cegonha» necesitaba una reparación importante, muchas personas ya empezaban a plantearse la compra de una bomba con motor de combustión, conocida como «motor de rega a gasolina e petróleo». Estos motores, que funcionaban con gasolina y petróleo, marcaron el comienzo de la mecanización de la pequeña agricultura.
 
@@ -96,17 +98,17 @@ A partir de la década de 1980, cuando todas las casas del pueblo quedaron final
 #### 🇬🇧 The «Cegonhas» or «Picotas» 
 – Traditional Water-Lifting Devices
 
-I can still remember seeing these devices in use in the area known as «Lameiro». There were plots of land there whose individual sections were sometimes barely two handspans wide and approximately two arm-lengths long.
+*I can still remember seeing these devices in use in the area known as «Lameiro». There were plots of land there whose individual sections were sometimes barely two handspans wide and approximately two arm-lengths long.*
 
-The reason for such extensive fragmentation was that olive trees were the only crops growing on these terraces. When the heirs divided up the inherited land, everyone wanted to receive at least one olive tree so they could harvest olives and produce their own olive oil. During the winter, the oil was used, for example, with potatoes and cabbage served with cod or sardines, as well as in the preparation of the traditional soup «Caldo Verde». Olives and maize bread were also part of the provisions, known as «merendas», that people took with them to the fields.
+The reason for such extensive fragmentation was that olive trees were the crops growing on these terraces. When the heirs divided up the inherited land, everyone wanted to receive at least one olive tree so they could harvest olives and produce their own olive oil. During the winter, the oil was used, for example, with potatoes and cabbage served with cod or sardines, as well as in the preparation of the traditional soup «Caldo Verde». Olives and maize bread were also part of the provisions, known as «merendas», that people took with them to the fields.
 
 **Some technical information about the irrigation engines used at the time:**
 
-The smaller, lighter engines, which could be held in one hand, ran exclusively on petrol. The slightly larger models, fitted with one wheel and two handles like a wheelbarrow, had two fuel tanks: a small one for petrol and a larger one for kerosene.
+> The smaller, lighter engines, which could be held in one hand, ran exclusively on petrol. The slightly larger models, fitted with one wheel and two handles like a wheelbarrow, had two fuel tanks: a small one for petrol and a larger one for kerosene.
 
-To start the engine, the operator pulled the starting cord and initially opened the petrol supply. Once the engine had warmed up a little, the petrol supply was shut off and the line from the kerosene tank was opened. Since petrol was considerably more expensive than kerosene, using the latter represented a significant saving, particularly on larger farms.
+> To start the engine, the operator pulled the starting cord and initially opened the petrol supply. Once the engine had warmed up a little, the petrol supply was shut off and the line from the kerosene tank was opened. Since petrol was considerably more expensive than kerosene, using the latter represented a significant saving, particularly on larger farms.
 
-Incidentally, in our village everyone simply called it «petróleo». I never heard anyone use the word «querosene».
+> Incidentally, in our village everyone simply called it «petróleo». I never heard anyone use the word «querosene».
 
 Around 1978, the traditional «cegonhas» began to lose their importance with the arrival of water pumps. In our community, we simply called these machines «motores de rega», meaning irrigation engines. Whenever a «cegonha» required a more substantial repair, many people were already considering buying a motorised water pump instead – the so-called «motor de rega a gasolina e petróleo». These engines, which ran on petrol and kerosene, marked the beginning of mechanisation in small-scale farming.
 
@@ -122,9 +124,14 @@ Even after the introduction of the engines, during this transitional period, peo
 
 From the 1980s onwards, when all the houses in the village were finally connected to the electricity grid, electric motors gradually came into use, particularly on plots close to people's homes. These were more reliable when starting up, as they did not suffer from the problems of dirty or clogged spark plugs that sometimes affected petrol- and kerosene-powered engines.
 
+
+---
+
 **Eine kleine redaktionelle Anmerkung:** Ich habe die Bezeichnungen «cegonhas», «picotas», «Lameiro», «merendas» und «Caldo Verde» bewusst nicht vollständig übersetzt. Sie gehören zum historischen und regionalen Wortschatz deiner Erinnerungen. Gerade bei einem autobiografischen Text über das ländliche Portugal der 1970er- und 1980er-Jahre sind solche Begriffe wertvoll.
 
-Auch die zeitliche Abfolge ist jetzt klarer: traditionelle Wasserförderung, erste Verbrennungsmotoren, eine Übergangsphase mit gelegentlicher Rückkehr zum Eimer und schließlich die Elektromotoren nach dem Anschluss des Dorfes an das Stromnetz.
+- Vou levar uma **"merenda"**, pois já vou almoçar tarde, mas assim já termino o trabalho.
+- Me voy a llevar una «merienda» porque ya voy a almorzar tarde, pero así ya termino el trabajo.
+- I’m going to take a packed lunch, as I’ll be having lunch late, but that way I’ll have finished my work by then.
 
 ---
 
