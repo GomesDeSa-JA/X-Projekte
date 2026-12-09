@@ -52,7 +52,7 @@
 	-  Die guten Männer
 	-  The Good Men
 - 
-- [Coimbra  – Santa Clara – ](Before_1990/19880303_Coimbra_Santa-Clara.md)
+-  [Coimbra  – Santa Clara – ](Before_1990/19880303_Coimbra_Santa-Clara.md)
 - 
 -  [As  Cegonhas ou as Picotas](Outros-Temas/Cegonhas_ou_Picotas.md)
 - 
@@ -143,6 +143,10 @@
 	-  Die alten Griechen
 - 
 -  [Guarda](202205-202506_O-Processo/20220510-12_Guarda.md)
+	-  También aquí pregunté,
+	-  Auch hier fragte ich,
+	-  Também aqui perguntei,
+	-   Here, too, I asked
 - 
 -  [Lo Gobierno paga?](202205-202506_O-Processo/20240509_Lo-Gobierno-paga.md)
 	-  Zahlt die Regierung?
