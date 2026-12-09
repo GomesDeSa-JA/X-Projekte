@@ -228,6 +228,8 @@ Beide Bemerkungen sind auf ihre Weise nachvollziehbar, spiegeln aber eine Vorste
 
 ### ➢
 
+↪  [Wie-Wunderbar](../Outros-Temas/Wie-Wunderbar.md)
+
 ↪ [Index](../Index.md)
 
  ...→

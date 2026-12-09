@@ -9,7 +9,7 @@
 -  [Akademie Klausenhof Emmerich – Hoppsches Konvikt](Before_1990/19860901_Akademie-Klausenhof_Hoppschen_Konvikt.md)
 - 
 -  [A gestão tradicional da paisagem](Before_1960/A-gestao-tradicional-da-paisagem.md)
-- 
+-  
 
 ---
 #### Advogada(s)
