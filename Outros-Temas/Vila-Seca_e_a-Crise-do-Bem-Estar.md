@@ -1,8 +1,39 @@
  - [Index](../Index.md)
 
-- ↪  [O roda pé e os efeitos psicologicos](O-roda-pe_e_os-efeitos-psicologicos.md)
+- ↪  [O roda pé e os efeitos psicológicos](O-roda-pe_e_os-efeitos-psicologicos.md)
 
 ### Vila-Seca e a Televisão
+
+<details>
+<summary></summary>
+
+#### ©
+
+> Como a falta de uma molécula de água deu origem a uma reportagem televisiva sensacionalista e exagerada. Wie ein Wassermolekül zu einer übertriebenen, sensationslüsternen Fernsehreportage führte. How a water molecule gave rise to an exaggerated sensationalist television report.
+
+Não ultrapassou “a cota de 0,0m3”
+
+Na Nação corre a notícia que a água atingiu um preço tão absurdo que nem a atmosfera aceita financiar uma gota.“
+
+Uma fatura de 40€ por um consumo de 0,0 m³ de água espalhou-se pelos canais de televisão como um incêndio viral —daqueles que nem a intervenção de emergência consegue travar — .
+
+A história infiltrou-se na memória dos cidadãos como fumo tóxico, deixando todos com a lógica corroída.
+
+“Ai! A vida está tão cara… só de água no mês passado paguei 40€!”  
+E assim nasce um novo vírus nacional: o _Ai-Vírus_, altamente contagioso e cientificamente comprovado como inimigo mortal do raciocínio.
+
+Cada “ai!” suspirado paralisa mais um neurónio. As pessoas repetem a notícia em transe — incapazes de formular um pensamento próprio.
+
+A única calamidade comparável que ouvi em Setembro de 2022 foi sobre uma fatura de 400€ de Agosto 2022.
+
+> _400€ Wasser-Rechnung für den Monat August.  
+> Mit diesen Berechnungen bricht das Universum in sich zusammen. — e pede reembolso_.
+
+> Talvez a senhora da história devesse pedir aos hóspedes que não só respeitem os seus animais, mas também que tomem banho no oceano. Água grátis, ilimitada e sem taxa de saneamento.
+
+**41°49'24.8"N 8°52'30.4"W** Sentei-me num rochedo à beira-mar, em pose meditativa. Uma onda bateu, deu-me um banho gelado e ativou o cérebro. Pensei: “Ficar aqui seria maravilhoso, … mas assim? Não.”
+
+</details>
 
 > **O Meio Propagandista da Pandemia e do Fim do Mundo**
 
@@ -135,7 +166,9 @@ Segundo outras fontes investigadoras, enviadas incognitamente pela nossa redaç�
 Entraram também na taberna local como **Refugiados‑da‑Sede** e tiveram contacto direto com os elementos radicais deste protesto, que, no meio de umas cervejas, começam a gaguejar: “Esses filhos de um Cabraz deixam‑nos morrer aqui à sede e não fazem nada!” Assim se desvenda a verdadeira intenção destes elementos desidratados: agitar o povo contra o Governo — e esvaziar barris.
 
 <details>
-<summary>Alle Rechte vorbehalten</summary>
+<summary>©</summary>
+
+#### © Alle Rechte vorbehalten
 
 Dicionário semiprivado de GdSJA. Todos os direitos reservados
 
@@ -278,7 +311,7 @@ O desafio será enorme, porque o ser humano nem sempre age como o Governo quer �
 
 Só no futuro, quando o Sistema de Pulverização estiver implantado, veremos se o Governo conseguirá cumprir a promessa de aumentar o Bem‑Estar da Nação.
 
-— Dra. Temporásia, há algo preocupante para a Democracia: ao criar uma comissão de parlamentares competentes que define um grupo interdisciplinar com poderes extraordinários sobre o Bem‑Estar, o Governo não está a ser transparente, traindo a promessa eleitoral da transparência absoluta prematura.
+— Dra. Temporásia, há algo preocupante para a Democracia: ao criar uma comissão de parlamentares competentes que define um grupo interdisciplinar com poderes extraordinários sobre o Bem‑Estar, o Governo ao criar este Grupo‑de‑Trabalho,  não está a ser transparente, traindo a promessa eleitoral da transparência absoluta prematura.
 
 — Em primeiro lugar, ainda não podemos falar em Grupo‑de‑Trabalho. Eles, numa comodidade intransparente, vão esperar as quatro estações passarem. Só então serão cabrazes de trabalhar. Até lá, não usemos essa palavra — pode criar expectativas perigosas.
 
