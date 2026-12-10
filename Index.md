@@ -182,6 +182,8 @@
  [🔠](#Index) 
 
 -  [Jakobsweg 🥾](#Os_Caminhos)
+	-  Saint James Way 🥾
+
 - 
 -  [The journey was the best part ](Between1996–2011_2012–2021/2012-2021-Der-Weg-ist-das-Beste.md)
 	- Lo mejor era el camino
@@ -382,6 +384,7 @@
 	-  Que maravilha
 	-  ¡Qué maravilla!
 	-  How wonderful!
+	- 
 - 
 
 ---
