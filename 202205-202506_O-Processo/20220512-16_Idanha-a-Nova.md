@@ -37,9 +37,18 @@ Eine wirklich weiße und offene Stadt mit guten Zug- und Busverbindungen nach Li
 
 </details>
 
+---
+
+- **Dieses Foto ist keine Täuschung.**
+- **This photo isn't fake.**
+- **Esta fotografia não é uma ilusão.**
+- **Esta foto no es un engaño.**
+
 ![](media-0/20220512-170025-.webp)
 
 #### 🇩🇪 Es handelte sich nicht um dieses Objekt, sondern um ein anderes.
+
+- **Dieses Foto ist keine Täuschung.**
 
 Immobilienagenturen veröffentlichen oft nicht die Originalfotos oder Bilder, die die tatsächlichen Gegebenheiten der Objekte zeigen, sondern mit AutoCAD oder einem anderen Programm erstellte Zeichnungen, auf denen ein fantastischer Entwurf zu sehen ist, um so Kunden anzulocken. und genau das passierte einem Niederländer, der bereits mit der Absicht angereist war, eine Immobilie in dieser Gegend zu kaufen, aber als er ankam, war er so enttäuscht und empört darüber, dass er eine lange Reise auf sich genommen und Geld und Zeit verschwendet hatte, dass er sogar zum Gesprächsthema im Café an der Ecke wurde.
 
@@ -49,6 +58,8 @@ Immobilienagenturen veröffentlichen oft nicht die Originalfotos oder Bilder, di
 
 ####  🇵🇹 Não se tratava deste imóvel, mas sim de outro.
 
+- **Esta fotografia não é uma ilusão.**
+
 Muitas vezes, as agências imobiliárias não publicam fotografias reais que mostrem o verdadeiro estado dos imóveis, mas sim imagens criadas em AutoCAD ou noutros programas, onde se vê um projeto fantástico apenas para atrair clientes. Foi exatamente isso que aconteceu a um holandês que viajou de propósito com a intenção de comprar uma propriedade na zona. Quando lá chegou e viu a realidade, ficou tão desapontado e indignado por ter feito uma longa viagem — desperdiçando tempo e dinheiro — que a situação acabou por se tornar tema de conversa no café da esquina.
 
 **Não há nada pior na vida do que a desilusão de ver um plano concreto desmoronar-se numa fração de segundo.**
@@ -56,6 +67,7 @@ Muitas vezes, as agências imobiliárias não publicam fotografias reais que mos
 ---
 
 #### 🇪🇸 No se trataba de esa vivienda, sino de otra.
+- **Esta foto no es un engaño.**
 
 A menudo, las agencias inmobiliarias no publican las fotos originales ni las imágenes que muestran el estado real de las viviendas, sino planos creados con AutoCAD u otro programa en los que se aprecia un diseño fantástico, con el fin de atraer a los clientes. Y eso fue precisamente lo que le ocurrió a un holandés que ya había viajado con la intención de comprar una vivienda en esa zona, pero que, al llegar, se sintió tan decepcionado e indignado por haber emprendido un largo viaje y haber malgastado tiempo y dinero, que incluso se convirtió en tema de conversación en la cafetería de la esquina.
 
@@ -65,9 +77,13 @@ A menudo, las agencias inmobiliarias no publican las fotos originales ni las im�
 
 #### 🇬🇧 It wasn’t this property, but another one.
 
+- This photo isn't fake.
+
 Estate agents often do not publish the original photographs or images that show the actual condition of the properties, but instead use drawings created in AutoCAD or another programme, depicting a fantastical design, in order to attract customers. And that is exactly what happened to a Dutchman who had travelled there with the intention of buying a property in the area, but when he arrived, he was so disappointed and outraged that he had undertaken such a long journey and wasted his time and money that he even became the talk of the café on the corner.
 
 **There is nothing worse in life than the disappointment of watching a concrete plan fall apart in a fraction of a second.**
+
+---
 
 ![](media-0/20220512-200116.webp)
 
@@ -198,7 +214,7 @@ A truly white and open city with good train and bus connections to Lisbon and Gu
 ---
 ### ➢
 
-↪ [20220521-15h00-18h00_Moimenta-da-Beira](media-0/20220521-15h00-18h00_Moimenta-da-Beira.md)
+↪  
 
 ↪ [Index](../Index.md)
 

@@ -173,6 +173,10 @@
 -   [IA – Inteligência Artificial ](Outros-Temas/Artificial-Intelligence.md)
 - 
 -  [Idanha a Nova](202205-202506_O-Processo/20220512-16_Idanha-a-Nova.md)
+	-  This photo isn't fake.
+	-   Dieses Foto ist keine Täuschung.
+	-   Esta fotografia não é uma ilusão.
+	-   Esta foto no es un engaño.
 
 
 ---
@@ -302,6 +306,10 @@
 -   [Readme_Rents_and-affordable-prices](Readme_Rents_and-affordable-prices.md)
 - 
 -   [O roda pé e os efeitos psicológicos](Outros-Temas/O-roda-pe_e_os-efeitos-psicologicos.md)
+	-  Um café expresso sem informações – e também dispenso o cheirinho.
+	-  Espresso ohne Informationen – und auf den Duft verzichte ich auch.
+	-  Un espresso sin información… y tampoco quiero que huela.
+	-  Espresso without any information – and I’ll do without the smell too.
 - 
 
 
