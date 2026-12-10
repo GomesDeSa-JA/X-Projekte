@@ -162,8 +162,6 @@
 
 - [Handy Chronik](Outros-Temas/Handy_Telemovel-Chronik.md)
 - 
--  
-
 -   [Horacio Coimbra Rodrigues](202205-202506_O-Processo/Infos_Horacio-Coimbra-Rodrigues.md)
 >Um  de muitos casos estranhos no processo
 
@@ -173,8 +171,8 @@
  [🔠](#Index) 
  
 -   [IA – Inteligência Artificial ](Outros-Temas/Artificial-Intelligence.md)
-
 - 
+-  [Idanha a Nova](202205-202506_O-Processo/20220512-16_Idanha-a-Nova.md)
 
 
 ---

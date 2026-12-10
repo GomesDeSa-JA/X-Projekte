@@ -1,7 +1,7 @@
  - [Index](../Index.md)
 
 ![](Media01/A-Cegonha.webp)
-> Foto aus dem Internet **↑** : Ver Facebook: **BAIRRADA LOVERS 
+> Foto aus dem Internet **↑** : Ver Facebook: **BAIRRADA LOVERS** 
 
 Comentários no Facebook
 
