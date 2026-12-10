@@ -26,10 +26,10 @@ Eine wirklich weiße und offene Stadt mit guten Zug- und Busverbindungen nach Li
 
 
 <details>
-<summary>©</summary>
+<summary>This photo isn't fake.</summary>
 
 <details>
-<summary></summary>
+<summary>©</summary>
 
 ![](media-0/20220512-13h15_Guarda-Castelo-Branco-Bilhete.webp) ![](media-0/20220512-15h15_Castelo-Branco_Idanha-a-Nova.webp)
 
@@ -182,6 +182,11 @@ A truly white and open city with good train and bus connections to Lisbon and Gu
 > **In May 2022, I stayed at the youth hostel in Idanha-a-Nova, but today, on 9 December 2026 at 8.57 pm, I would book a room at the youth hostel in Castelo Branco, as I don’t know whether, once it has been converted into student accommodation, they would still accept guests who are already nearly 60.**
 
 ![](media-0/20220514-095057.webp)
+- Foto do  Museu  ... de Idanha-a-Nova **↑** 
+
+See: Markina-Xemein – Elexalde Mendata: A Day That Stayed With Me [the old days](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/04_Camino-del-Norte_2018-X/Etappe-05_Markina-Xemein_Elexalde-Mendata.md)
+or
+**"Tio" Agostinho :**  [20 anos Muito mais que duas Semanas na vida](Before_2000/20anos_Muito-mais-que-duas_Semanas_na_vida.md)
 
 ![](media-0/20220515-141723.webp)
 

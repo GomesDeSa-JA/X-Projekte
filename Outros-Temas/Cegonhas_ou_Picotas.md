@@ -12,6 +12,9 @@ Comentários no Facebook
 #### 🇩🇪  Die «Cegonhas» oder «Picotas» 
 – traditionelle Schöpfvorrichtungen
 
+<details>
+<summary>Traditionelle Wasser-Schöpfvorrichtungen</summary>
+
 *Ich habe noch selbst erlebt, wie diese Vorrichtungen in der Gegend von «Lameiro» eingesetzt wurden. Dort gab es Grundstücke, deren einzelne Parzellen teilweise kaum zwei Handbreit breit und etwa zwei Armlängen lang waren.*
 
 Der Grund für diese starke Aufteilung lag darin, dass auf diesen Terrassen Olivenbäume wuchsen. Wenn die Erben das Land unter sich aufteilten, wollte jeder wenigstens einen Olivenbaum bekommen, um Oliven zu ernten und eigenes Olivenöl herzustellen. Dieses Öl verwendete man im Winter beispielsweise zu Kartoffeln mit Kohl und Kabeljau oder Sardinen sowie für die Zubereitung der Suppe «Caldo Verde». Oliven und Maisbrot gehörten neben anderen Produkten, zu den Lebensmitteln, die man als Proviant – als «merendas» – mit aufs Feld nahm.
@@ -43,10 +46,15 @@ Auch nach der Einführung der Motoren griff man in dieser Übergangszeit bei ein
 Ab den 1980er-Jahren, als schließlich alle Häuser im Dorf an das Stromnetz angeschlossen waren, kamen zunehmend Elektromotoren zum Einsatz. Das galt insbesondere für die Grundstücke in unmittelbarer Nähe der Häuser. Diese Motoren waren beim Starten zuverlässiger, da es keine Probleme mit verrußten oder verstopften Zündkerzen gab, wie sie bei den benzin- und petroleum betriebenen Motoren gelegentlich auftraten.
 
 ---
----
 
+</details>
+
+---
 #### 🇵🇹 As «Cegonhas» ou «Picotas» 
 – dispositivos tradicionais para tirar água
+
+<details>
+<summary>dispositivos tradicionais para tirar água</summary>
 
 *Ainda me lembro de ver como estes aparelhos eram utilizados na zona do «Lameiro». Ali existiam terrenos cujas parcelas, em alguns casos, tinham apenas dois palmos de largura e cerca de dois braços de comprimento.*
 
@@ -77,9 +85,15 @@ Mesmo depois da introdução dos motores, durante esta fase de transição, quan
 A partir da década de 1980, quando todas as casas da aldeia ficaram finalmente ligadas à rede elétrica, começaram a utilizar-se motores elétricos, sobretudo nos terrenos situados junto às habitações. Estes eram mais fiáveis no arranque, pois não apresentavam os problemas das velas de ignição sujas ou entupidas, que por vezes ocorriam nos motores a gasolina e petróleo.
 
 ---
+
+</details>
+
 ---
 #### 🇪🇸 Las «Cegonhas» o «Picotas» 
 – dispositivos tradicionales para sacar agua
+
+<details>
+<summary>Tispositivos tradicionales para sacar agua</summary>
 
 *Todavía recuerdo haber visto cómo se utilizaban estos mecanismos en la zona de «Lameiro». Allí había terrenos cuyas parcelas, en algunos casos, apenas tenían dos palmos de ancho y unos dos brazos de largo.*
 
@@ -110,9 +124,15 @@ Incluso después de la introducción de los motores, durante aquella etapa de tr
 A partir de la década de 1980, cuando todas las casas del pueblo quedaron finalmente conectadas a la red eléctrica, comenzaron a utilizarse motores eléctricos, sobre todo en las parcelas situadas cerca de las viviendas. Estos eran más fiables a la hora de arrancar, ya que no presentaban los problemas de las bujías sucias o atascadas que a veces se producían en los motores de gasolina y petróleo.
 
 ---
+
+</details>
+
 ---
 #### 🇬🇧 The «Cegonhas» or «Picotas» 
 – Traditional Water-Lifting Devices
+
+<details>
+<summary>Traditional Water-Lifting Devices </summary>
 
 *I can still remember seeing these devices in use in the area known as «Lameiro». There were plots of land there whose individual sections were sometimes barely two handspans wide and approximately two arm-lengths long.*
 
@@ -144,6 +164,10 @@ From the 1980s onwards, when all the houses in the village were finally connecte
 
 ---
 
+</details>
+
+---
+
 **Eine kleine redaktionelle Anmerkung:** Ich habe die Bezeichnungen «cegonhas», «picotas», «Lameiro», «merendas» und «Caldo Verde» bewusst nicht vollständig übersetzt. Sie gehören zum historischen und regionalen Wortschatz deiner Erinnerungen. Gerade bei einem autobiografischen Text über das ländliche Portugal der 1970er- und 1980er-Jahre sind solche Begriffe wertvoll.
 
 - Vou levar uma **"merenda"**, pois já vou almoçar tarde, mas assim já termino o trabalho.
@@ -152,7 +176,6 @@ From the 1980s onwards, when all the houses in the village were finally connecte
 - Ich nehme mir ein **„Vesperpaket“** mit, da ich erst spät zu Mittag essen werde, aber so kann ich die Arbeit schon erledigen.
 
 ---
-
 ### ➢
 
 ↪ [Index](../Index.md)
