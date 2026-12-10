@@ -2,7 +2,7 @@
 
 **🇩🇪 Informationen – Nachrichtenlaufband  – und ihre psychologischen Auswirkungen**
 
-> **Thema: Der Fernseher und der zugedrehte Wasserhahn**
+> #### **Thema: Der Fernseher und der zugedrehte Wasserhahn**
 
 <details>
 <summary>©</summary>
@@ -33,7 +33,7 @@ Wenn man einen gewöhnlichen "Café"  Espresso bestellt, kann man sich darauf ve
 
 > Die Bezeichnung **_Café com cheirinho_** ist besonders reizvoll, weil sie wörtlich ungefähr „Kaffee mit einem kleinen Duft“ bedeutet. Der Ausdruck klingt wesentlich harmloser, als das Getränk tatsächlich ist.
 
-In meiner Heimat gab es in den 1980er-Jahren ältere Menschen, die, als es zunehmend modern wurde, in eine Bar oder ein Café zu gehen, um einen Espresso zu trinken, nur meinten: „Das ist doch nichts!“ Besonders im Winter bestellten sie sich lieber einen Cachaça (portugiesisch: „Aguardente“) und sagten dazu: „Der wärmt wenigstens!“
+In meiner Heimat gab es in den 1980er-Jahren ältere Menschen, die, als es zunehmend modern wurde, in eine Bar oder ein Café zu gehen, um einen Espresso zu trinken, nur meinten: „Das ist doch nichts!“ Besonders im Winter bestellten sie sich lieber einen Cachaça (portugiesisch: „Aguardente“) und sagten dazu: **„Der wärmt wenigstens!“**
 
 Da sie angesichts all dieser neuen Modeerscheinungen aber auch nicht altmodisch wirken wollten, kamen sie auf eine neue Geschmackskombination: Sie bestellten einen Kaffee mit einem Schuss Aguardente "Schnaps".
 
@@ -85,7 +85,7 @@ Und wenn ich diese Zahlen hörte und sie mit den Nachrichten im Laufband verglic
 
 **🇵🇹 Informações – rodapé ou faixa informativa – e os seus efeitos psicológicos**
 
-> **Tema: A televisão e a torneira fechada**
+> #### **Tema: A televisão e a torneira fechada**
 
 <details>
 <summary>©</summary>
@@ -117,7 +117,7 @@ Quando se pede um expresso normal, pode contar-se com uma qualidade praticamente
 > A designação **«Café com cheirinho»** é particularmente cativante, porque significa, literalmente, algo como «café com um cheirinho». A expressão soa muito mais inofensiva do que a bebida realmente é.
 
 
-Na minha terra, havia pessoas mais velhas que, nos anos 80, quando começou a tornar-se moda ir ao bar ou ao café para beber um expresso, diziam simplesmente: «Isso não é nada!». Sobretudo no inverno, preferiam pedir uma aguardente e justificavam a escolha dizendo: «Isso é que aquece!»
+Na minha terra, havia pessoas mais velhas que, nos anos 80, quando começou a tornar-se moda ir ao bar ou ao café para beber um expresso, diziam simplesmente: «Isso não é nada!». Sobretudo no inverno, preferiam pedir uma aguardente e justificavam a escolha dizendo: **«Isso é que aquece!»**
 
 Mas, como também não queriam parecer antiquadas perante todas aquelas novidades e modas, acabaram por inventar uma nova combinação de sabores: passaram a pedir um café com um pouco de aguardente.
 
@@ -161,8 +161,6 @@ E, quando ouvia esses valores e os comparava com as notícias que passavam no ro
     
 - _Banner_ = faixa de informações na parte inferior do ecrã (rodapé informativo).
 
-
-
 ---
 
 </details>
@@ -171,7 +169,7 @@ E, quando ouvia esses valores e os comparava com as notícias que passavam no ro
 
 ** 🇪🇸 Información – faldón informativo o banda de noticias – y sus efectos psicológicos**
 
-> **Tema: La televisión y el grifo cerrado**
+> #### **Tema: La televisión y el grifo cerrado**
 
 <details>
 <summary>©</summary>
@@ -202,7 +200,7 @@ Cuando se pide un espresso normal, se puede contar con una calidad prácticament
 ![](Media01/Cafe-com-Cheirinho.webp)
 > El nombre **«Café com cheirinho»** resulta especialmente atractivo, ya que, literalmente, significa algo así como «café con un ligero aroma». La expresión suena mucho más inofensiva de lo que realmente es la bebida.
 
-En mi tierra había personas mayores que, en los años ochenta, cuando empezó a ponerse de moda ir al bar o al café a tomar un espresso, decían sencillamente: «¡Eso no es nada!». Sobre todo en invierno, preferían pedir un aguardiente y justificaban su elección diciendo: «¡Eso sí que calienta!».
+En mi tierra había personas mayores que, en los años ochenta, cuando empezó a ponerse de moda ir al bar o al café a tomar un espresso, decían sencillamente: «¡Eso no es nada!». Sobre todo en invierno, preferían pedir un aguardiente y justificaban su elección diciendo: **«¡Eso sí que calienta!».**
 
 Pero, como tampoco querían parecer anticuados ante todas aquellas novedades y modas, acabaron inventando una nueva combinación de sabores: empezaron a pedir un café con un chorrito de aguardiente.
 
@@ -254,7 +252,7 @@ Y cuando oía aquellas cantidades y las comparaba con las noticias que aparecía
 
 **🇬🇧 Information – News Tickers or Banners – and Their Psychological Effects**
 
-> **Theme: The Television and the Turned-Off Tap**
+> #### **Theme: The Television and the Turned-Off Tap**
 
 <details>
 <summary>©</summary>
@@ -285,7 +283,7 @@ When ordering an ordinary espresso, you can generally expect the quality to be p
 ![](Media01/Cafe-com-Cheirinho.webp)
 > The name **_Café com cheirinho_** is particularly charming because it literally means something like ‘coffee with a little scent’. The expression sounds far more innocuous than the drink actually is.
 
-Back home, there were older people who, in the 1980s, when going to a bar or café for an espresso was becoming fashionable, would simply say: “That's nothing!” Especially in winter, they preferred to order a shot of aguardente (Portuguese brandy) and would justify their choice by saying: “Now that's something that really warms you up!”
+Back home, there were older people who, in the 1980s, when going to a bar or café for an espresso was becoming fashionable, would simply say: “That's nothing!” Especially in winter, they preferred to order a shot of aguardente (Portuguese brandy) and would justify their choice by saying: **“Now that's something that really warms you up!”**
 
 However, they did not want to appear old-fashioned in the face of all these new trends either. So they came up with a new flavour combination: they began ordering a coffee with a splash of aguardente.
 
