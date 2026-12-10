@@ -224,3 +224,4 @@ or
 ↪ [Index](../Index.md)
 
  ...→
+Foto do  Museu  ... de Idanha-a-Nova ￼￼↑￼￼ 

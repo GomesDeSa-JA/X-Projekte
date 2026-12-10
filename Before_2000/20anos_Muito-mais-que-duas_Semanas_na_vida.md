@@ -19,6 +19,8 @@ Etwa 20 Jahre lang sprachen sie immer davon, Portugal zu besuchen, aber da sie d
 
 Eines Tages habe ich gemeinsam mit ihnen einen Plan ausgearbeitet und dafür gesorgt, dass sie ihn auch umsetzten.
 
+### 🇵🇹 O "Tio" Agostinho 
+
 <details>
 <summary>Eu vivi e fui testemunha  deste mundo</summary>
 
@@ -27,13 +29,25 @@ Eines Tages habe ich gemeinsam mit ihnen einen Plan ausgearbeitet und dafür ges
 ![](media01/20260702215456_Anni-Hubert_com_Tio-Agostinho.webp)
 
 
-### 🇵🇹 O "Tio" Agostinho 
+####  A eletricidade chegou antes do asfalto
 
 Nas poucas conversas que tive com ele, contou-me muito sobre o aldeia de antigamente e uma  anedota sobre os mal-entendidos entre as culturas do seu tempo de trabalho na França.
 
 Depois do trabalho, uma cerveja fresquinha e, ao almoço ou ao jantar, um bom vinho francês da adega – mas como é que se explica isto aos italianos?
 
-E assim, durante toda a época, só bebeu cerveja.
+**E assim, durante toda a época, só bebeu cerveja.**
+
+---
+
+Chegou mesmo a transportar os postes elétricos num carro de vacas, penso que  desde  Decermilo até Vila Boa, uma vez que os camiões pesados não conseguiam passar pelas estradas rurais de terra batida.
+
+Só quem conheceu, nos anos 80, a estrada que vai de Vila Boa a Fraga e, daí, segue para Pinheiro ou Senhor dos Caminhos, consegue imaginar como era a estrada de Decermilo a Vila Boa. 
+
+Quem carregava os seus reboques bem cheios de pinheiros, lenha ou feno tinha de conduzir muito devagar devido à inclinação e ao caminho irregular, com buracos, sulcos e poças de lama causados por tratores e carroças de gado, sobretudo quando chovia.
+
+Ainda me lembro de quando a estrada de Santinha até ao Carril — ou, melhor dizendo, até ao café do senhor Alberto — foi asfaltada. 
+
+ O termo «alcatrão» era antigamente utilizado também para designar o asfalto. "Estrada de alcatrão" Já não tenho é correto.  
 
 ---
 
@@ -68,7 +82,6 @@ Als mein Vater nach Portugal ging, war er fest entschlossen, diese Tradition for
 **..., ... .**
 
 ---
-
 ### 🇵🇹 «Acidente ferroviário de Eschede»
 
 Quando?
@@ -101,7 +114,6 @@ A minha tia Cacilda, que morreu (20xx? ) de cancro — creio que ainda antes de 
 **..., ... .** 
 
 Sempre foi muito, muito menos , e não sei por que razão pensam que deveria ser muito, muito mais.
-
 
 Sei o que as pessoas pensavam; expliquei que não era assim, mas elas mantiveram a mesma atitude mesmo depois disso.
 

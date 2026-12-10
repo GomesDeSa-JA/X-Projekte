@@ -62,14 +62,12 @@
 
 🔁 [ Os Caminhos](https://github.com/GomesDeSa-JA/Camino-del-Salvador_2023-2025/blob/main/Os_Caminhos.md)
 
----
 #### **Obsidian Links** 
-
->*⚠️  Internal links that don't work on GitHub*
 
 <details>
 <summary>⚠️ Os Caminhos</summary>
 
+>- Internal links that don't work on GitHub*
 >- Interne Links, die auf GitHub nicht funktionieren
 >- Links internos que não funcionam no GitHub
 >- Enlaces internos que no funcionan en GitHub
@@ -369,7 +367,13 @@
 -  [Vila Seca e a Crise do Bem-Estar](Outros-Temas/Vila-Seca_e_a-Crise-do-Bem-Estar.md)
 	-  [O roda pé e os efeitos psicológicos](O-roda-pe_e_os-efeitos-psicologicos.md)
 
-
+-  [Visuelle Theaterstück ](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/04_Camino-del-Norte_2018-X/Etappe-16_Serdio_Poo-de-Llanes.md)
+	-  Visual Theatre Piece
+	-  Peça de Teatro Visual
+	-  Obra de Teatro Visual
+-  
+-  
+- 
 ---
 #### W
  [🔠](#Index) 
@@ -400,8 +404,6 @@
 - 
 - 
 - -
-
-
 
 ---
 
