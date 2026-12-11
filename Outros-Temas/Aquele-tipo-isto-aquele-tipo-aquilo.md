@@ -14,13 +14,12 @@ Ela ficou irritada. Cada um acabou por pagar a sua parte e, quando se levantaram
 
 Já desde a minha juventude que conheço este tipo de comportamento, próprio de parasitas repugnantes. Há sempre alguém que, nos dias seguintes, a vai atacar verbalmente, rodeando-a como abutres e cães esqueléticos e esfomeados.
 
-Não peço desculpa por ser um pouco brusco quando descrevo alguém desta forma. 
+---
 
+Não peço desculpa por ser um pouco brusco quando descrevo alguém desta forma. 
 
 <details>
 <summary>Mas, peço desculpa</summary>
-
-
 
 #### Gostaria
 de aproveitar esta oportunidade para pedir desculpa aos animais que utilizei para descrever o caráter de algumas pessoas, embora essas pessoas não mereçam, nem de longe, ser comparadas a animais tão úteis.
@@ -39,7 +38,9 @@ E assim, as sanguessugas teriam uma **razão de existir** digna.
   
 Ela tentará sempre afastá-los, para se livrar dessas pestes, mas eles continuarão a instalar-se persistentemente na sua cabeça, como sanguessugas, à espera de que ela lhes pague uma bebida. E, quando isso não acontece, ainda se deleitam com o prazer mesquinho de a irritar.
 
-Neste ambiente de mal-estar, já não há lugar para conversas simples nem para diálogos construtivos. Tudo se reduz a comentários do género: «Aquele tipo é isto, aquele tipo é aquilo.»
+Neste ambiente de mal-estar, já não há lugar para conversas simples nem para diálogos construtivos. 
+
+Tudo se reduz a comentários do género: «Aquele tipo é isto, aquele tipo é aquilo.»
 
 <details>
 <summary></summary>
@@ -72,6 +73,7 @@ Ich entschuldige mich nicht dafür, dass ich etwas schroff bin, wenn ich jemande
 <summary>Aber, ich bitte um Entschuldigung</summary>
 
 #### Ich möchte
+
 diese Gelegenheit nutzen, um mich bei den Tieren zu entschuldigen, die ich zur Beschreibung des Charakters einiger Menschen herangezogen habe, obwohl diese Menschen es nicht verdienen, auch nur im Entferntesten mit solch nützlichen Tieren verglichen zu werden.
 
 Die Geier haben die Menschheit im Laufe der Jahrtausende vor vielen Pandemien bewahrt.
@@ -88,7 +90,9 @@ Und so hätten die Blutegel einen **würdigen Daseinsgrund**.
 
 Sie wird immer wieder versuchen, diese Leute zu verscheuchen, um die Plagegeister loszuwerden. Doch sie setzen sich hartnäckig in ihrem Kopf fest wie Blutegel, immer in der Hoffnung, dass sie ihnen ein Getränk spendiert. Und wenn das nicht geschieht, genießen sie noch die kleinliche Freude daran, sie zu provozieren und zu ärgern.
 
-In einer solchen Atmosphäre des Unbehagens gibt es keine einfachen Gespräche und keine konstruktiven Dialoge mehr. Alles reduziert sich auf Bemerkungen nach dem Muster: „Der eine Typ ist dies, der andere Typ ist jenes.“
+In einer solchen Atmosphäre des Unbehagens gibt es keine einfachen Gespräche und keine konstruktiven Dialoge mehr. 
+
+**Alles reduziert sich auf Bemerkungen nach dem Muster: „Der eine Typ ist dies, der andere Typ ist jenes.“**
 
 ---
 
@@ -117,7 +121,7 @@ Ella se molestó. Al final, cada uno pagó su parte y, cuando se levantaron, tod
 
 Conozco este tipo de comportamiento, propio de parásitos repugnantes, desde mi juventud. Siempre hay alguien que, durante los días siguientes, la ataca verbalmente y la rodea como buitres y perros esqueléticos y hambrientos.
 
-No voy a disculparme por ser un poco brusco al describir a alguien de esta manera. Pero 
+No voy a disculparme por ser un poco brusco al describir a alguien de esta manera.
 
 <details>
 <summary>Pero, pido disculpas</summary>
@@ -188,8 +192,9 @@ And so the leeches would have a worthy **reason for existing.**
 
 She will keep trying to drive them away to get rid of these pests, but they will persistently cling to her mind like leeches, hoping she'll buy them a drink. And when that doesn't happen, they take petty pleasure in annoying and provoking her.
 
-In this atmosphere of unease, there is no longer room for simple conversations or constructive dialogue. Everything boils down to comments along the lines of: “That guy is this, that guy is that.”
+In this atmosphere of unease, there is no longer room for simple conversations or constructive dialogue. 
 
+**Everything boils down to comments along the lines of: “That guy is this, that guy is that.”**
 
 <details>
 <summary></summary>
@@ -213,9 +218,7 @@ Die Schlussformel „Aquele tipo é isto, aquele tipo é aquilo“ lässt sich i
 
 Auch die Unterscheidung zwischen dem eigentlichen Vorfall und dem, was sich in den darauffolgenden Tagen daraus entwickelt, ist wichtig: Es geht nicht mehr um die Bezahlung eines Getränks, sondern um das Verhalten von Menschen, die aus einer kleinen Gelegenheit einen dauerhaften Anlass für Provokationen machen.
 
-
 «Ah pá, tu estás rica! Pagas a próxima rodada!»
-
 
 A expressão **«Ah pá, tu estás rica!»** é, neste contexto, mais interessante e provavelmente mais negativa do que «Caramba, tu és rica!».
 

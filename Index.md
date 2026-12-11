@@ -32,6 +32,11 @@
 [🔠](#Index) 
 
 
+-  [Behaviour-and-Trust](Outros-Temas/Behaviour-and-Trust.md)
+	-  Verhalten und Vertrauen
+	-  Comportamento e confiança
+	-  Comportamiento y confianza
+- 
 -  [Bernoulli-Effekt](Outros-Temas/Bernoulli-Effekt.md)
 - 
 -  [Os Bisavós](Before_1950/Meine_Urgroßeltern.md)

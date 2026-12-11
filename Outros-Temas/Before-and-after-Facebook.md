@@ -34,7 +34,7 @@ An diesem Tag war sie jedoch kurz. Als ich mich zu den drei oder vier Männern i
 
 #### **Die letzten Relikte einer vergangenen Zeit**
 
-Genau diese „Compadres“ und „Comadres“ waren unsere imaginären Facebook-Freunde aus der Steinzeit. Dieser Mann war eines der letzten Relikte einer vergangenen Zeit, in der jeder irgendwo eine „Comadre“ oder einen „Compadre“ kannte und diese imaginären Facebook-Freunde aus der Steinzeit überall anzutreffen waren – sei es bei den Wallfahrten zu Ehren des heiligen Devasahayam und des heiligen Valentin oder in der „Taverne von Zé-Povinho“.
+Genau diese „Compadres“ und „Comadres“ waren unsere imaginären Facebook-Freunde aus der Steinzeit. Dieser Mann war eines der letzten Relikte einer vergangenen Zeit, in der jeder irgendwo eine „Comadre“ oder einen „Compadre“ kannte und diese imaginären Facebook-Freunde aus der Steinzeit überall anzutreffen waren – sei es bei den Wallfahrten zu Ehren des heiligen Devasahayam und des heiligen "São Martinho" oder in der „Taverne von Zé-Povinho“.
 
 Deshalb hatte ich bereits einige Zeit zuvor auf Medium eine etwas absurde Geschichte über Bekanntschaften und Beziehungen veröffentlicht.
 
@@ -145,7 +145,7 @@ Naquele dia, porém, a fila era curta. Quando me juntei aos três ou quatro home
 
 #### **Os últimos vestígios de uma época passada**
 
-Eram precisamente esses «Compadres» e «Comadres» os nossos amigos imaginários do Facebook da Idade da Pedra. Aquele homem era um dos últimos vestígios de uma época passada, em que toda a gente conhecia algures uma «Comadre» ou um «Compadre» e em que estes amigos imaginários do Facebook da Idade da Pedra se encontravam por toda a parte, fosse nas romarias em honra de São Devasahayam e de São Valentim, fosse na «Taberna do Zé-Povinho».
+Eram precisamente esses «Compadres» e «Comadres» os nossos amigos imaginários do Facebook da Idade da Pedra. Aquele homem era um dos últimos vestígios de uma época passada, em que toda a gente conhecia algures uma «Comadre» ou um «Compadre» e em que estes amigos imaginários do Facebook da Idade da Pedra se encontravam por toda a parte, fosse nas romarias em honra de São Devasahayam e de São Martinho, fosse na «Taberna do Zé-Povinho».
 
 ---
 
@@ -256,7 +256,7 @@ Aquel día, sin embargo, la cola era corta. Cuando me incorporé a la fila de tr
 
 #### **Los últimos vestigios de una época pasada**
 
-Precisamente aquellos «Compadres» y «Comadres» eran nuestros amigos imaginarios de Facebook de la Edad de Piedra. Aquel hombre era uno de los últimos vestigios de una época pasada, en la que todo el mundo conocía en algún lugar a una «Comadre» o a un «Compadre», y en la que aquellos amigos imaginarios de Facebook de la Edad de Piedra estaban por todas partes, ya fuera en las romerías en honor de San Devasahayam y San Valentín o en la «Taberna de Zé-Povinho».
+Precisamente aquellos «Compadres» y «Comadres» eran nuestros amigos imaginarios de Facebook de la Edad de Piedra. Aquel hombre era uno de los últimos vestigios de una época pasada, en la que todo el mundo conocía en algún lugar a una «Comadre» o a un «Compadre», y en la que aquellos amigos imaginarios de Facebook de la Edad de Piedra estaban por todas partes, ya fuera en las romerías en honor de San Devasahayam y São Martinho en la «Taberna de Zé-Povinho».
 
 Por eso, algún tiempo antes había publicado en Medium una historia un tanto absurda sobre conocidos y relaciones personales.
 
@@ -366,7 +366,7 @@ On this particular day, however, the queue was short. As I joined the three or f
 
 #### **The last remnants of a bygone era**
 
-Those very «Compadres» and «Comadres» were our imaginary Facebook friends from the Stone Age. That man was one of the last remnants of a bygone era, when everyone knew a «Comadre» or a «Compadre» somewhere, and those imaginary Facebook friends from the Stone Age could be found everywhere – whether at pilgrimages in honour of Saint Devasahayam and Saint Valentine or in the «Tavern of Zé-Povinho».
+Those very «Compadres» and «Comadres» were our imaginary Facebook friends from the Stone Age. That man was one of the last remnants of a bygone era, when everyone knew a «Comadre» or a «Compadre» somewhere, and those imaginary Facebook friends from the Stone Age could be found everywhere – whether at pilgrimages in honour of Saint Devasahayam and São Martinho or in the «Tavern of Zé-Povinho».
 
 That is why, some time earlier, I had published a rather absurd story on Medium about acquaintances and personal relationships.
 

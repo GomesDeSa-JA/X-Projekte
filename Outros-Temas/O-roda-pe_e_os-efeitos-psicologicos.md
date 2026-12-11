@@ -114,7 +114,7 @@ Quando se pede um expresso normal, pode contar-se com uma qualidade praticamente
 - **Do expresso ao «café com cheirinho»**
 
 ![](Media01/Cafe-com-Cheirinho.webp)
-> A designação **«Café com cheirinho»** é particularmente cativante, porque significa, literalmente, algo como «café com um cheirinho». A expressão soa muito mais inofensiva do que a bebida realmente é.
+> A designação **«Café com cheirinho»** é particularmente cativante, porque significa, literalmente, algo como «café com um pequeno aroma vital». A expressão soa muito mais inofensiva do que a bebida realmente é.
 
 
 Na minha terra, havia pessoas mais velhas que, nos anos 80, quando começou a tornar-se moda ir ao bar ou ao café para beber um expresso, diziam simplesmente: «Isso não é nada!». Sobretudo no inverno, preferiam pedir uma aguardente e justificavam a escolha dizendo: **«Isso é que aquece!»**
