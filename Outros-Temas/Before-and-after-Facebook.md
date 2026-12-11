@@ -98,9 +98,9 @@ Wenn er allein Urlaub in seinem Haus machte, das er nach dem Bau des kleinen Was
 
 Bei einem solchen Maß an Vertrautheit und einem entsprechenden Informationsaustausch bleiben zwangsläufig der eine oder andere Name und weitere persönliche Informationen hängen. Später können genau diese Informationen dazu dienen, eine scheinbare Vertrauensbasis aufzubauen.
 
-#### Genau so
+### Genau so
 
-Ganz ähnlich verhält es sich auf Facebook: Man tauscht unzählige oberflächliche Informationen mit Hunderten von Menschen aus, die sich irgendwo zwischen dem Nordpol, der Wüste Gobi und dem Amazonas-Regenwald befinden. Und irgendwann glaubt man tatsächlich, jeden zu kennen und mit allen befreundet zu sein.
+***Ganz ähnlich verhält es sich auf Facebook: Man tauscht unzählige oberflächliche Informationen mit Hunderten von Menschen aus, die sich irgendwo zwischen dem Nordpol, der Wüste Gobi und dem Amazonas-Regenwald befinden. Und irgendwann glaubt man tatsächlich, jeden zu kennen und mit allen befreundet zu sein.***
 
 ---
 
@@ -211,9 +211,9 @@ Quando passava férias sozinho na casa, que tinha renovado completamente depois 
 
 Com tanta familiaridade e tanta troca de informações, é inevitável que um ou outro nome e determinados pormenores pessoais acabem por ficar na memória. Mais tarde, essas mesmas informações podem ser utilizadas para criar uma aparente relação de confiança.
 
-#### Tal e qual
+### Tal e qual
 
-Tal como acontece no Facebook, onde trocamos inúmeras informações superficiais com centenas de pessoas que se encontram algures entre o Polo Norte, o deserto de Gobi e a floresta amazónica, até que acabamos por acreditar que conhecemos toda a gente e que somos amigos de todos.
+***Tal como acontece no Facebook, onde trocamos inúmeras informações superficiais com centenas de pessoas que se encontram algures entre o Polo Norte, o deserto de Gobi e a floresta amazónica, até que acabamos por acreditar que conhecemos toda a gente e que somos amigos de todos.***
 
 ---
 
@@ -320,9 +320,9 @@ Cuando pasaba las vacaciones solo en su casa, que había reformado por completo 
 
 Con tanta familiaridad y tanto intercambio de información, es inevitable que algún nombre y determinados detalles personales queden en la memoria. Más adelante, esa misma información puede utilizarse para construir una aparente relación de confianza.
 
-#### Tal cual
+### Tal cual
 
-Exactamente igual que en Facebook, donde intercambiamos innumerables informaciones superficiales con cientos de personas que se encuentran en algún lugar entre el Polo Norte, el desierto del Gobi y la selva amazónica, hasta que acabamos creyendo que conocemos a todo el mundo y que somos amigos de todos.
+**Exactamente igual que en Facebook, donde intercambiamos innumerables informaciones superficiales con cientos de personas que se encuentran en algún lugar entre el Polo Norte, el desierto del Gobi y la selva amazónica, hasta que acabamos creyendo que conocemos a todo el mundo y que somos amigos de todos.**
 
 ---
 
@@ -338,7 +338,7 @@ Exactamente igual que en Facebook, donde intercambiamos innumerables informacion
 <details>
 <summary>🌿</summary>
 
-### **Mr Carlos Machado knows your niece.**
+#### **Mr Carlos Machado knows your niece.**
 
 Mrs Alcinda said these words to me on 9 June 2022. I was surprised and initially remained silent. Faced with that assertion, I maintained an outwardly indifferent attitude, especially since I knew it could only have been a misunderstanding, an assumption or some piece of information that had been misinterpreted.
 
@@ -348,7 +348,7 @@ Another reason why I doubted the accuracy of the statement was the distance betw
 
 But life is full of surprises. So I decided to ask my niece directly. I was not surprised to find that she was just as astonished as I was. When I asked her how it was possible for Mrs Alcinda to have made such a statement, she explained, in essence, that it was a way of creating a certain atmosphere of trust and familiarity.
 
-### **The «Compadres» and the «Comadres»**
+#### **The «Compadres» and the «Comadres»**
 
 - The atmosphere of apparent trust and the famous «Compadres» and «Comadres»
 
@@ -364,13 +364,13 @@ On this particular day, however, the queue was short. As I joined the three or f
 
 ---
 
-### **The last remnants of a bygone era**
+#### **The last remnants of a bygone era**
 
 Those very «Compadres» and «Comadres» were our imaginary Facebook friends from the Stone Age. That man was one of the last remnants of a bygone era, when everyone knew a «Comadre» or a «Compadre» somewhere, and those imaginary Facebook friends from the Stone Age could be found everywhere – whether at pilgrimages in honour of Saint Devasahayam and Saint Valentine or in the «Tavern of Zé-Povinho».
 
 That is why, some time earlier, I had published a rather absurd story on Medium about acquaintances and personal relationships.
 
-### **Conhecia? Não conhecia?**
+#### **Conhecia? Não conhecia?**
 
 _An explanatory work of fiction_
 
@@ -406,7 +406,7 @@ When I think back to the stories told in taverns or at village festivals, I real
 
 Many of those stories were far more moving, vivid and interesting than the stories we see on Facebook today, even when the latter come accompanied by beautiful photographs.
 
-### **A final reflection**
+#### **A final reflection**
 
 After gathering a great deal of information and reflecting on what people had said, trying to understand how statements of this kind can come about, certain things began to make more sense.
 
@@ -416,7 +416,7 @@ Furthermore, knowing that there was a relationship of trust between Mr Carlos Ma
 
 There was also a kind of unwritten agreement concerning the house that was up for sale: Mrs Alcinda and Mr Manuel would look after the house and garden, drop by from time to time to make sure everything was in order and, if necessary, receive the occasional prospective buyer.
 
-### **Information and observations**
+#### **Information and observations**
 
 Tarouca is a city and municipality in Portugal. The city has a population of 7,363. Arouca is also a city and municipality in Portugal, with a population of 3,195.
 
@@ -428,9 +428,9 @@ When he spent his holidays alone at the house, which he had completely renovated
 
 With such familiarity and such an exchange of information, it is inevitable that a name here and there, along with certain personal details, will stick in people's minds. Later on, that very same information can be used to establish an apparent relationship of trust.
 
-#### As is
+### As is
 
-It is much the same on Facebook: we exchange countless superficial bits of information with hundreds of people scattered somewhere between the North Pole, the Gobi Desert and the Amazon rainforest, until eventually we come to believe that we know everyone and are friends with them all.
+***It is much the same on Facebook: we exchange countless superficial bits of information with hundreds of people scattered somewhere between the North Pole, the Gobi Desert and the Amazon rainforest, until eventually we come to believe that we know everyone and are friends with them all.***
 
 ---
 
