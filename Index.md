@@ -126,11 +126,17 @@
 #### F
  [🔠](#Index) 
 
--  [Fumadinha](202205-202506_O-Processo/20220521-19h00_Fumadinha.md)
+
 - 
 -  [Fátima](Before_2010/20200512_Fatima.md)
--  
-
+- 
+-  [Facebook – Before Today ](Outros-Temas/Before-and-after-Facebook.md)
+	-  Facebook – Antes de hoy
+	-  Facebook – Antes de hoje
+	-  Facebook – davor
+- 
+-  [Fumadinha](202205-202506_O-Processo/20220521-19h00_Fumadinha.md)
+- 
 ---
 ### G – L
 

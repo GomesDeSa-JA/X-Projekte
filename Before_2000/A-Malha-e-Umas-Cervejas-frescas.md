@@ -43,13 +43,15 @@ Ja, daran erinnere ich mich sehr gut. Nach Stunden in der Sonne und mitten im St
 
 Das war der Moment, in dem die Müdigkeit langsam verflog, Gespräche aufkamen, gelacht wurde und manchmal sogar das eine oder andere Lied angestimmt wurde.
 
-Und natürlich durften auch ein guter Teller **Hühnerreis** und ein paar eiskalte Biere nicht fehlen!
+**Und natürlich durften auch ein guter Teller **Hühnerreis** und ein paar **eiskalte Biere** nicht fehlen!**
 
 > Das gehörte allerdings erst ab den 1980er-Jahren dazu. Bis Ende der 1970er-Jahre waren Bier, Coca-Cola, Orangenlimonade und ähnliche Getränke im Dorf noch keine alltäglichen Konsumgüter. Sie waren eher etwas Besonderes und kamen nur gelegentlich auf den Tisch.
 
 Selbst in den 1980er-Jahren hatte noch längst nicht jeder einen Kühlschrank, um Getränke kühl zu halten. Wer jedoch das Glück hatte, einen tiefen Brunnen zu besitzen, wusste sich zu helfen: Man steckte einige Bierflaschen in einen Sack, band ihn an ein Seil und ließ ihn bis auf den Grund des Brunnens hinab. Dort blieben die Getränke angenehm kühl.
 
-*Und was die Straßen betrifft: Auch in den 1980er-Jahren gab es noch genügend Schlaglöcher. Das war nur eine kleine humorvolle Anspielung am Rande – schließlich mussten die Bierflaschen ja auch irgendwie ihren Weg ins Dorf finden, möglichst ohne Schaden den holprigen Transport  überstehen.*
+#### **Die eiskalten Biere**
+
+Was die eiskalten Biere zu Beginn der 1980er-Jahre angeht, muss man bedenken, dass der Weg in die Dörfer oft lang war und die Straßen noch holprig und voller Schlaglöcher waren. Deshalb freute sich jeder, der für eine Feier eine Kiste Bier bestellt hatte, wenn die Flaschen es überhaupt bis ins Dorf schafften und den holprigen Transport möglichst unbeschadet überstanden.
 
 </details>
 
@@ -109,7 +111,9 @@ No entanto, isso só começou a fazer parte desses convívios a partir dos anos 
 
 Mesmo durante os anos oitenta, ainda nem toda a gente tinha frigorífico para manter as bebidas frescas. Mas quem tinha a sorte de possuir um poço fundo sabia como resolver o problema: colocava algumas garrafas de cerveja dentro de um saco, prendia-o a uma corda e fazia-o descer até ao fundo do poço. Assim, as bebidas mantinham-se fresquinhas.
 
-*E, quanto às estradas, ainda havia bastantes buracos durante os anos oitenta. Era apenas uma pequena observação humorística, quase de passagem — afinal, as garrafas de cerveja também tinham de conseguir chegar à aldeia, de preferência sem sofrer demasiado com o transporte por aquelas estradas esburacadas!*
+### **As cervejas bem fresquinhas**
+
+Quanto às cervejas bem fresquinhas do início da década de 1980, convém lembrar que o caminho até às aldeias era muitas vezes longo e que as estradas ainda eram bastante acidentadas e estavam cheias de buracos. Por isso, quem encomendava uma grade de cerveja para uma festa ficava contente só pelo facto de as garrafas conseguirem chegar à aldeia e sobreviverem ao transporte acidentado com o mínimo de estragos possível.
 
 </details>
 
@@ -166,7 +170,9 @@ Y, por supuesto, tampoco podían faltar un buen plato de **arroz con pollo** y u
 
 Incluso durante los años ochenta, todavía no todo el mundo tenía frigorífico para mantener las bebidas frías. Pero quienes tenían la suerte de disponer de un pozo profundo sabían cómo solucionar el problema: metían unas cuantas botellas de cerveza en un saco, lo ataban a una cuerda y lo bajaban hasta el fondo del pozo. Así conseguían mantener las bebidas fresquitas.
 
-*Y, en cuanto a las carreteras, durante los años ochenta todavía había bastantes baches. Era simplemente una pequeña observación humorística al final —al fin y al cabo, las botellas de cerveza también tenían que llegar al pueblo, preferiblemente sin sufrir demasiado durante el traqueteo por aquellos caminos llenos de baches.*
+#### **Las cervezas bien frías**
+
+En cuanto a las cervezas bien frías de principios de los años ochenta, hay que tener en cuenta que el camino hasta los pueblos solía ser largo y que las carreteras todavía eran bastante irregulares y estaban llenas de baches. Por eso, quien encargaba una caja de cerveza para una celebración se alegraba simplemente de que las botellas consiguieran llegar al pueblo y soportaran el accidentado transporte con los menores daños posibles.
 
 </details>
 
@@ -223,7 +229,9 @@ However, these only became part of such gatherings from the 1980s onwards. Until
 
 Even during the 1980s, not everyone had a refrigerator to keep drinks cold. However, those lucky enough to have a deep well knew a simple way around the problem: they would put a few bottles of beer in a sack, tie it to a rope and lower it right down to the bottom of the well. That way, the drinks stayed nicely chilled.
 
-As for the roads, there were still plenty of potholes during the 1980s. That was just a little humorous aside towards the end – after all, the beer bottles also had to make their way to the village, preferably without suffering too much from the bumpy journey!
+### **The ice-cold beers**
+
+As for the ice-cold beers in the early 1980s, it is worth remembering that the journey to the villages was often long and the roads were still rough and full of potholes. So anyone who had ordered a crate of beer for a celebration was simply glad if the bottles actually made it to the village and survived the bumpy journey with as little damage as possible.
 
 </details>
 

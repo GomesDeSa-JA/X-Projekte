@@ -14,9 +14,11 @@ Ela ficou irritada. Cada um acabou por pagar a sua parte e, quando se levantaram
 
 Já desde a minha juventude que conheço este tipo de comportamento, próprio de parasitas repugnantes. Há sempre alguém que, nos dias seguintes, a vai atacar verbalmente, rodeando-a como abutres e cães esqueléticos e esfomeados.
 
----
+Não peço desculpa por ser um pouco brusco quando descrevo alguém desta forma. 
+
+
 <details>
-<summary>Peço desculpa</summary>
+<summary>Mas, peço desculpa</summary>
 
 
 
@@ -64,10 +66,10 @@ Sie wurde ärgerlich. Schließlich bezahlte jeder seinen eigenen Anteil. Als sie
 
 Dieses Verhalten, das typisch für widerliche Schmarotzer ist, kenne ich schon seit meiner Jugend. Es findet sich immer jemand, der sie in den folgenden Tagen verbal angreift und sie umkreist wie Geier und ausgemergelte, ausgehungerte Hunde.
 
----
+Ich entschuldige mich nicht dafür, dass ich etwas schroff bin, wenn ich jemanden auf diese Weise beschreibe. 
 
 <details>
-<summary>Ich bitte um Entschuldigung</summary>
+<summary>Aber, ich bitte um Entschuldigung</summary>
 
 #### Ich möchte
 diese Gelegenheit nutzen, um mich bei den Tieren zu entschuldigen, die ich zur Beschreibung des Charakters einiger Menschen herangezogen habe, obwohl diese Menschen es nicht verdienen, auch nur im Entferntesten mit solch nützlichen Tieren verglichen zu werden.
@@ -115,9 +117,10 @@ Ella se molestó. Al final, cada uno pagó su parte y, cuando se levantaron, tod
 
 Conozco este tipo de comportamiento, propio de parásitos repugnantes, desde mi juventud. Siempre hay alguien que, durante los días siguientes, la ataca verbalmente y la rodea como buitres y perros esqueléticos y hambrientos.
 
----
+No voy a disculparme por ser un poco brusco al describir a alguien de esta manera. Pero 
+
 <details>
-<summary>Pido disculpas</summary>
+<summary>Pero, pido disculpas</summary>
 
 #### Quiero 
 aprovechar esta ocasión para pedir perdón a los animales a los que he utilizado para describir el carácter de algunas personas, aunque estas personas no merecen ni remotamente ser comparadas con animales tan útiles.
@@ -163,10 +166,10 @@ She became annoyed. In the end, everyone paid their own share. As they got up, s
 
 I've known this kind of behaviour, typical of repulsive parasites, ever since I was young. There's always someone who, over the following days, will verbally attack her, circling around her like vultures and emaciated, starving dogs.
 
----
+I’m not going to apologise for being a bit blunt when I describe someone in this way. 
 
 <details>
-<summary>I would like to apologise</summary>
+<summary>But, I would like to apologise</summary>
 
 #### I would 
 like to take this opportunity to apologise to the animals I have used to describe the character of certain people, even though these people do not deserve to be compared, even remotely, to such useful animals.
