@@ -19,56 +19,166 @@ Etwa 20 Jahre lang sprachen sie immer davon, Portugal zu besuchen, aber da sie d
 
 Eines Tages habe ich gemeinsam mit ihnen einen Plan ausgearbeitet und dafür gesorgt, dass sie ihn auch umsetzten.
 
-### 🇵🇹 O "Tio" Agostinho 
+###  O «Tio» Agostinho
 
 <details>
-<summary>Eu vivi e fui testemunha  deste mundo</summary>
+<summary>Eu vivi e fui testemunha deste mundo</summary>
 
 **..., ... .**
 
 ![](media01/20260702215456_Anni-Hubert_com_Tio-Agostinho.webp)
 
 
-####  A eletricidade chegou antes do asfalto
+#### 🇩🇪 Der Strom kam früher als der Asphalt
 
-Nas poucas conversas que tive com ele, contou-me muito sobre o aldeia de antigamente e uma  anedota sobre os mal-entendidos entre as culturas do seu tempo de trabalho na França.
+Ich habe diese Welt selbst erlebt und war ihr Zeuge.
 
-Depois do trabalho, uma cerveja fresquinha e, ao almoço ou ao jantar, um bom vinho francês da adega – mas como é que se explica isto aos italianos?
+In den wenigen Gesprächen, die ich mit ihm führte, erzählte er mir viel über das Dorfleben von früher. Auch eine Anekdote über die Missverständnisse zwischen den verschiedenen Kulturen während seiner Arbeitszeit in Frankreich ist mir in Erinnerung geblieben.
 
-**E assim, durante toda a época, só bebeu cerveja.**
+Nach der Arbeit ein kühles Bier und zum Mittag- oder Abendessen ein guter französischer Wein aus dem Keller – aber wie sollte man das dem italienischen Ehepaar erklären, bei dem er seine Mahlzeiten einnahm?
 
----
+Eines Tages zeigten sie ihm nach Feierabend eine Flasche Bier und eine Flasche Wein. Da er gerade von der Arbeit gekommen war, signalisierte er mit einer Handbewegung, dass ihm jetzt ein kühles Bier am liebsten wäre. Von da an bekam er in jeder Situation ausschließlich Bier: nach der Arbeit ebenso wie zum Mittag- und Abendessen.
 
-Chegou mesmo a transportar os postes elétricos num carro de vacas, penso que  desde  Decermilo até Vila Boa, uma vez que os camiões pesados não conseguiam passar pelas estradas rurais de terra batida.
+Da er sich auf Französisch nicht ausdrücken konnte und um künftige Missverständnisse zu vermeiden, nahm er schließlich einfach das an, was man ihm servierte.
 
-Só quem conheceu, nos anos 80, a estrada que vai de Vila Boa a Fraga e, daí, segue para Pinheiro ou Senhor dos Caminhos, consegue imaginar como era a estrada de Decermilo a Vila Boa. 
-
-Quem carregava os seus reboques bem cheios de pinheiros, lenha ou feno tinha de conduzir muito devagar devido à inclinação e ao caminho irregular, com buracos, sulcos e poças de lama causados por tratores e carroças de gado, sobretudo quando chovia.
-
-Ainda me lembro de quando a estrada de Santinha até ao Carril — ou, melhor dizendo, até ao café do senhor Alberto — foi asfaltada. 
-
- O termo «alcatrão» era antigamente utilizado também para designar o asfalto. "Estrada de alcatrão" Já não tenho é correto.  
+**Und so trank er während der gesamten Saison nur Bier.**
 
 ---
 
-**- Uma das últimas carros de gado "vacas" da aldeia.**
+Tatsächlich übernahm er sogar Transportarbeiten, um die Strommasten mit seinem Ochsenkarren zu befördern. Ich glaube, die Strecke führte von Decermilo nach Vila Boa – etwa drei Kilometer –, da die schweren Lastwagen die unbefestigten ländlichen Wege nicht passieren konnten.
 
-Quando o meu pai voltou definitivamente para Portugal, estava firmemente decidido a dar continuidade a esta tradição, mas acabou por ceder, porque o trator é mais cómodo.
+Nur wer in den 1980er-Jahren die Straße von Vila Boa nach Fraga und von dort weiter nach Pinheiro oder Senhor dos Caminhos kannte, kann sich vorstellen, wie der Weg von Decermilo nach Vila Boa damals ausgesehen haben muss.
 
-**..., ... .** 
+Wer seine Anhänger bis obenhin mit Kiefern, Brennholz oder Heu belud, musste wegen der Steigungen und des unebenen Untergrunds sehr langsam fahren. Tiefe Löcher, Fahrspuren und Schlammpfützen, die von Traktoren und Viehkarren hinterlassen wurden, machten die Wege besonders bei Regen zu einer Herausforderung.
+
+In den 1980er-Jahren kam es gelegentlich vor, dass ein bis an die Grenze beladener Traktoranhänger umkippte, wenn eines der Räder in ein Loch oder eine durch Regen entstandene Fahrspur geriet. Mal war er mit Heu beladen, mal mit Stroh oder Gestrüpp. Manchmal geschah es auch, weil man nach einem anstrengenden Arbeitstag möglichst schnell nach Hause wollte und nicht rechtzeitig daran dachte, langsamer zu fahren.
+
+Ich erinnere mich noch gut daran, als die Straße von der „Santinha“ bis zum „Carril“ – oder besser gesagt, bis zum Café von Senhor Alberto – asphaltiert wurde.
+
+Früher wurde im Portugiesischen auch der Begriff „alcatrão“ für Asphalt verwendet. Die Bezeichnung „Estrada de alcatrão“ war damals geläufig. Ob sie heute noch überall gebräuchlich ist, weiß ich nicht.
+
+---
+
+**Einer der letzten Ochsenkarren („carro de vacas“) im Dorf.**
+
+Als mein Vater endgültig nach Portugal zurückkehrte, war er fest entschlossen, diese Tradition weiterzuführen. Schließlich gab er aber doch nach, denn mit einem Traktor war vieles bequemer.
 
 ---
 
-🇩🇪  In den wenigen Gesprächen, die ich mit ihm geführt habe, erzählte er mir viel über das Dorf von früher und eine Anekdote über die kulturellen Missverständnisse während seiner Arbeitszeit in Frankreich.
+#### 🇵🇹 A eletricidade chegou antes do alcatrão
 
-Nach der Arbeit ein kühles Bierchen und zum Mittag- oder Abendessen ein guter französischer Wein vom Weingut – aber wie sollte man das den Italienern erklären? 
+Eu vivi este mundo e fui testemunha dele.
 
-Und so trank er die ganze Saison über nur Bier.
+Nas poucas conversas que tive com ele, contou-me muitas coisas sobre a vida na aldeia de antigamente. Contou-me também uma anedota sobre os mal-entendidos entre culturas, durante o tempo em que trabalhou em França.
+
+Depois do trabalho, uma cerveja fresquinha e, ao almoço ou ao jantar, um bom vinho francês da adega. Mas como é que se explica isto ao casal italiano em casa de quem ele fazia as refeições?
+
+Um dia, depois de regressar do trabalho, mostraram-lhe uma garrafa de cerveja e outra de vinho. Como vinha de um dia de trabalho, fez um gesto com a mão para indicar que, naquele momento, o que realmente lhe apetecia era uma cervejinha fresca. A partir daí, passaram a servir-lhe exclusivamente cerveja em todas as ocasiões: depois do trabalho, ao almoço e ao jantar.
+
+Como não conseguia expressar-se em francês e para evitar futuros mal-entendidos, acabou por aceitar simplesmente o que lhe serviram.
+
+**E assim, durante toda a época de trabalho, só bebeu cerveja.**
 
 ---
-**-  Einer der letzten Kuhwagen im Dorf.** "Ochsenkarren"
 
-Als mein Vater nach Portugal ging, war er fest entschlossen, diese Tradition fortzuführen, gab aber schließlich nach, weil der Traktor bequemer ist.
+Chegou mesmo a fazer alguns fretes, transportando os postes de eletricidade no seu carro de vacas. Penso que o percurso era de Decermilo até Vila Boa – cerca de três quilómetros –, uma vez que os camiões pesados não conseguiam passar pelos caminhos rurais de terra batida.
+
+Só quem conheceu, nos anos 80, a estrada que vai de Vila Boa a Fraga e que, daí, continua para Pinheiro ou Senhor dos Caminhos consegue imaginar como seria o caminho entre Decermilo e Vila Boa naquela época.
+
+Quem carregava os reboques "até ao topo, alto " até cima com pinheiros, lenha ou feno tinha de conduzir muito devagar, devido às inclinações e ao piso irregular. Os buracos, os sulcos e as poças de lama, provocados pela passagem dos tratores e dos carros de gado, tornavam os caminhos particularmente difíceis, sobretudo quando chovia.
+
+Nos anos 80, acontecia, de vez em quando, um ou outro reboque de trator, carregado até ao limite, tombar quando uma das rodas entrava num buraco ou num sulco formado pela chuva. Ora transportava feno, ora palha ou mato. Por vezes, também acontecia porque, depois de um dia de trabalho extenuante, havia vontade de chegar rapidamente a casa e não se tinha o cuidado de reduzir a velocidade a tempo.
+
+Ainda me lembro de quando foi alcatroada a estrada desde a «Santinha» até ao «Carril» – ou, mais precisamente, até ao café do senhor Alberto.
+
+Antigamente, também se utilizava a palavra «alcatrão» para designar o asfalto. A expressão «estrada de alcatrão» era bastante comum. Já não sei se continua a ser utilizada com a mesma frequência nos dias de hoje.
+
+---
+
+**Um dos últimos carros de vacas da aldeia.**
+
+Quando o meu pai regressou definitivamente a Portugal, estava firmemente decidido a dar continuidade a esta tradição. Acabou, porém, por ceder, porque o trator era mais cómodo.
+
+----
+
+#### 🇪🇸 La electricidad llegó antes que el asfalto
+
+Viví aquel mundo y fui testigo de él.
+
+En las pocas conversaciones que mantuve con él, me contó muchas cosas sobre la vida de antaño en el pueblo. También me contó una anécdota sobre los malentendidos entre culturas durante la época en que trabajó en Francia.
+
+Después del trabajo, una cerveza bien fresquita y, para comer o cenar, un buen vino francés de la bodega. Pero ¿cómo se le explica esto al matrimonio italiano en cuya casa comía?
+
+Un día, al regresar del trabajo, le mostraron una botella de cerveza y otra de vino. Como acababa de terminar su jornada laboral, hizo un gesto con la mano para indicar que, en aquel momento, lo que realmente le apetecía era una cerveza bien fría. A partir de entonces, empezaron a servirle exclusivamente cerveza en todas las ocasiones: después del trabajo, en la comida y en la cena.
+
+Como no podía expresarse en francés y para evitar futuros malentendidos, al final se limitó a aceptar lo que le sirvieron.
+
+**Y así, durante toda la temporada de trabajo, solo bebió cerveza.**
+
+---
+
+Incluso llegó a realizar algunos portes, transportando los postes de electricidad con su carro de bueyes. Creo que el recorrido iba desde Decermilo hasta Vila Boa – unos tres kilómetros –, ya que los camiones pesados no podían circular por aquellos caminos rurales sin asfaltar.
+
+Solo quien conoció en los años ochenta la carretera que va de Vila Boa a Fraga y que, desde allí, continúa hacia Pinheiro o Senhor dos Caminhos puede imaginar cómo debía de ser el camino entre Decermilo y Vila Boa en aquella época.
+
+Quienes cargaban sus remolques hasta arriba de pinos, leña o heno tenían que conducir muy despacio debido a las pendientes y al terreno irregular. Los baches, los surcos y los charcos de barro, provocados por el paso de los tractores y los carros de ganado, convertían aquellos caminos en un verdadero desafío, sobre todo cuando llovía.
+
+En los años ochenta, de vez en cuando, algún remolque de tractor, cargado hasta el límite, acababa volcando cuando una de las ruedas caía en un bache o en un surco formado por la lluvia. Unas veces iba cargado de heno, otras de paja o de maleza. En ocasiones, también ocurría porque, después de una jornada agotadora, uno tenía ganas de llegar cuanto antes a casa y no había tenido la precaución de reducir la velocidad a tiempo.
+
+Todavía recuerdo cuando asfaltaron la carretera desde la «Santinha» hasta el «Carril» o, mejor dicho, hasta el café de Senhor Alberto.
+
+Antiguamente, también se utilizaba la palabra portuguesa «alcatrão» para referirse al asfalto. La expresión «estrada de alcatrão» era bastante habitual. Ya no sé si hoy en día sigue utilizándose con la misma frecuencia.
+
+---
+
+**Uno de los últimos carros de bueyes del pueblo.**
+
+Cuando mi padre regresó definitivamente a Portugal, estaba firmemente decidido a continuar con esta tradición. Sin embargo, terminó cediendo, porque el tractor resultaba más cómodo.
+
+---
+
+
+#### 🇬🇧 Electricity arrived before the tarmac
+
+I lived through that world and witnessed it firsthand.
+
+In the few conversations I had with him, he told me many things about village life in the old days. He also shared an anecdote about the misunderstandings between different cultures during the time he worked in France.
+
+A cold beer after work and a good French wine from the cellar with lunch or dinner. But how could he explain this to the Italian couple whose home he went to for his meals?
+
+One day, after returning from work, they showed him a bottle of beer and a bottle of wine. Having just finished a day's work, he gestured with his hand to indicate that, at that moment, what he really fancied was a nice cold beer. From then on, they served him nothing but beer on every occasion: after work, at lunch and at dinner.
+
+As he was unable to express himself in French, and to avoid any future misunderstandings, he eventually just accepted whatever was served to him.
+
+**And so, for the entire working season, he drank nothing but beer.**
+
+---
+
+He even took on some transport work, using his ox cart to carry electricity poles. I believe the route ran from Decermilo to Vila Boa – about three kilometres – because the heavy lorries couldn't get through the unpaved rural roads.
+
+Only those who knew the road from Vila Boa to Fraga in the 1980s, continuing from there towards Pinheiro or Senhor dos Caminhos, can imagine what the road between Decermilo and Vila Boa must have been like back then.
+
+Anyone loading their trailers to the brim with pine trees, firewood or hay had to drive very slowly because of the slopes and uneven ground. Potholes, ruts and muddy puddles left by tractors and livestock carts made the tracks particularly difficult to negotiate, especially when it rained.
+
+In the 1980s, it occasionally happened that a tractor trailer, loaded right up to its limit, overturned when one of its wheels dropped into a pothole or a rain-cut rut. Sometimes it was carrying hay, sometimes straw or brushwood. On other occasions, it happened because, after an exhausting day's work, the driver was eager to get home and failed to slow down in time.
+
+I still remember when the road from “Santinha” to “Carril” was finally paved – or, more precisely, the stretch leading as far as Senhor Alberto's café.
+
+In the past, the Portuguese word “alcatrão” was also used to refer to asphalt. The expression “estrada de alcatrão” (asphalt road) was quite common. I no longer know whether it is still used as frequently nowadays.
+
+---
+
+**One of the last ox carts in the village.**
+
+When my father returned to Portugal for good, he was firmly determined to carry on this tradition. In the end, however, he gave in, because using a tractor was more convenient.
+
+#### **Zwei kleine Anmerkungen zur historischen und sprachlichen Genauigkeit**
+
+- **„A eletricidade chegou antes do alcatrão“** ist als portugiesischer Originaltitel besonders gelungen. Er vermittelt mit wenigen Worten einen ganzen Abschnitt des dörflichen Lebens. Ich würde ihn in allen vier Sprachen sinngemäß beibehalten.
+    
+- Beim Begriff **„carro de vacas“** habe ich im Deutschen „Ochsenkarren“, im Spanischen „carro de bueyes“ und im Englischen „ox cart“ verwendet. Das sind verständliche Entsprechungen, auch wenn die portugiesische Bezeichnung im Original den stärksten lokalen Bezug hat.
+    
+Gerade der Gegensatz zwischen der Ankunft der Elektrizität und dem späteren Asphalt ist ein schöner roter Faden für diesen Text: Er erzählt nicht nur von einem Mann, sondern auch davon, wie sich das Leben im Dorf verändert hat.
 
 **..., ... .** 
 
@@ -122,7 +232,7 @@ Sei o que as pessoas pensavam; expliquei que não era assim, mas elas mantiveram
  Eu corrigi o mal pensado ou suposto, mas mesmo aqueles que viveram e sabem disso negam-no com o seu silêncio. Trata-se de um tema muito complexo da psicologia geral da sociedade portuguesa, que tem origem nos copos da taberna do «Zé Po Vinho» e que chega mesmo a afetar pessoas ao mais alto nível académico. É um tema sobre o qual, um dia, gostaria de escrever em pormenor. 
 
 ---
-### À procura do Senhor  Pinto na Beira Alta
+### À procura do Senhor Pinto na Beira Alta
 
 Fiquei a saber do acidente na quinta-feira de manhã. Estava a viajar de carro algures no distrito da Guarda e procurava no mapa uma pequena aldeia cujo nome já me escapou.
 

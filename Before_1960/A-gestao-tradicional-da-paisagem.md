@@ -54,8 +54,9 @@ Quando este modo de vida desapareceu, desapareceram também os equilíbrios que 
 
 E, ao contrário do que hoje se pensa, as pessoas tinham plena consciência disso. Quando alguém deixava a mata por limpar, o vizinho lembrava-o sem rodeios:
 
-«A tua mata está cheia de mato. Tens de ir limpá-la, porque se houver um incêndio, tanto a tua como a minha vão arder.»
-Era uma vigilância comunitária natural, baseada no bom senso e na interdependência.
+**«A tua mata está cheia de mato. Tens de ir limpá-la, porque se houver um incêndio, tanto a tua como a minha vão arder.»**
+
+> Era uma vigilância comunitária natural, baseada no bom senso e na interdependência.
 
 ---
 ### ➢
