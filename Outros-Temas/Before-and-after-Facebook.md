@@ -44,7 +44,7 @@ _Erklärende Fiktion_
 
 > Ich habe versucht, diese Behauptung einzuordnen, und glaube, die Wahrheit in der Erinnerung der Menschen gefunden zu haben.
 
-In Wahrheit gibt es im Gehirn die eine oder andere verbliebene, ererbte oder gedanklich konstruierte Information. Sie gesellt sich zu der Flut aktueller Informationen und löst sich beim Denken mit Lichtgeschwindigkeit von allem anderen, um sich über sämtliche übrigen Informationen hinwegzusetzen.
+> **In Wahrheit gibt es im Gehirn die eine oder andere verbliebene, ererbte oder gedanklich konstruierte Information. Sie gesellt sich zu der Flut aktueller Informationen und löst sich beim Denken mit Lichtgeschwindigkeit von allem anderen, um sich über sämtliche übrigen Informationen hinwegzusetzen.**
 
 Ich weiß zwar, kenne aber nicht persönlich jene Menschen, die früher in den Dörfern selbst in den entlegensten Gegenden zahlreiche „Compadres“ und „Comadres“ hatten. Es waren die Paten und Patinnen von Verwandten der Urgroßeltern irgendwelcher Cousins, die über eine Tante mit der Familie verbunden waren. Diese Tante war vor mehr als hundert Jahren nach Brasilien ausgewandert und hatte dort den Vater eines Onkels geheiratet, der einst in Indien gewesen war. Dieser wiederum war der Großvater von Nachbarn der Eltern der Großmutter mütterlicherseits, die bereits gestorben war, bevor es bei ihnen überhaupt elektrisches Licht gab.
 
@@ -157,7 +157,7 @@ _Ficção explicativa_
 
 > Tentei avaliar esta afirmação e penso que encontrei a verdade na memória das pessoas.
 
-A verdade é que, no cérebro, existe uma ou outra informação remanescente, herdada ou construída pelo pensamento, que se junta ao dilúvio de informações atuais. E, quando pensamos à velocidade da luz, essa informação desprende-se das restantes e acaba por se sobrepor a todas as outras.
+> **A verdade é que, no cérebro, existe uma ou outra informação remanescente, herdada ou construída pelo pensamento, que se junta ao dilúvio de informações atuais. E, quando pensamos à velocidade da luz, essa informação desprende-se das restantes e acaba por se sobrepor a todas as outras.**
 
 Sei, mas não conheço pessoalmente, aquelas pessoas que, antigamente, nas aldeias, conheciam inúmeros compadres e comadres até nas terras mais longínquas. Eram compadres e comadres de familiares dos bisavós de uns primos, por intermédio de uma tia que tinha emigrado para o Brasil há mais de cem anos e que lá casara com o pai de um tio que andara pelas Índias. Esse tio era, por sua vez, avô de uns vizinhos dos pais da avó materna, que morreu quando ainda nem sequer havia eletricidade.
 
@@ -266,7 +266,7 @@ _Ficción explicativa_
 
 > He intentado valorar esta afirmación y creo que he encontrado la verdad en la memoria de las personas.
 
-La verdad es que en el cerebro queda alguna que otra información residual, heredada o construida por el pensamiento, que se suma al diluvio de información actual. Y, cuando pensamos a la velocidad de la luz, esa información se desprende de las demás y termina imponiéndose sobre todas las otras.
+> **La verdad es que en el cerebro queda alguna que otra información residual, heredada o construida por el pensamiento, que se suma al diluvio de información actual. Y, cuando pensamos a la velocidad de la luz, esa información se desprende de las demás y termina imponiéndose sobre todas las otras.**
 
 Sé, pero no conozco personalmente, a aquellas personas que antiguamente, en los pueblos, conocían a numerosos compadres y comadres incluso en los lugares más remotos. Eran los compadres y las comadres de los familiares de los bisabuelos de unos primos, por medio de una tía que había emigrado a Brasil hacía más de cien años y que allí se había casado con el padre de un tío que había estado en las Indias. A su vez, aquel tío era el abuelo de unos vecinos de los padres de la abuela materna, que murió cuando todavía ni siquiera había electricidad.
 
@@ -376,7 +376,7 @@ _An explanatory work of fiction_
 
 > I tried to assess this assertion, and I believe I have found the truth in people's memories.
 
-The truth is that the brain retains the odd fragment of information, inherited or constructed through thought, which joins the flood of present-day information. And when we think at the speed of light, that fragment breaks away from the rest and eventually takes precedence over everything else.
+> **The truth is that the brain retains the odd fragment of information, inherited or constructed through thought, which joins the flood of present-day information. And when we think at the speed of light, that fragment breaks away from the rest and eventually takes precedence over everything else.**
 
 I know, but do not personally know, those people who, in the old days, knew countless Compadres and Comadres, even in the most distant villages. They were the Compadres and Comadres of relatives of the great-grandparents of some cousins, connected through an aunt who had emigrated to Brazil more than a hundred years ago and married there the father of an uncle who had once travelled to the Indies. That uncle, in turn, was the grandfather of some neighbours of the parents of the maternal grandmother, who had died before electricity had even reached their home.
 
