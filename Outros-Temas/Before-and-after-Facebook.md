@@ -30,6 +30,8 @@ An diesem Tag war sie jedoch kurz. Als ich mich zu den drei oder vier Männern i
 
 „Früher war das besser. Wenn man hierherkam, hatte man immer den einen oder anderen ‚Compadre‘, mit dem man anschließend noch auf ein Gläschen gehen konnte. Heutzutage kennt man ja niemanden mehr.“
 
+> *Das Leid des Herrn war darauf zurückzuführen, dass er sein Handy vergessen hatte – etwas, womit er sich die Zeit hätte vertreiben können.*
+
 #### **Die letzten Relikte einer vergangenen Zeit**
 
 Genau diese „Compadres“ und „Comadres“ waren unsere imaginären Facebook-Freunde aus der Steinzeit. Dieser Mann war eines der letzten Relikte einer vergangenen Zeit, in der jeder irgendwo eine „Comadre“ oder einen „Compadre“ kannte und diese imaginären Facebook-Freunde aus der Steinzeit überall anzutreffen waren – sei es bei den Wallfahrten zu Ehren des heiligen Devasahayam und des heiligen Valentin oder in der „Taverne von Zé-Povinho“.
@@ -82,6 +84,8 @@ Da ich außerdem wusste, dass zwischen Herrn Carlos Machado, Herrn Manuel und Fr
 
 Hinzu kam eine Art ungeschriebene Vereinbarung im Zusammenhang mit dem zum Verkauf stehenden Haus: Frau Alcinda und Herr Manuel sollten sich um Haus und Garten kümmern, gelegentlich nach dem Rechten sehen und gegebenenfalls den einen oder anderen potenziellen Käufer empfangen.
 
+---
+
 #### **Informationen und Beobachtungen**
 
 Tarouca ist eine Stadt und ein Kreis in Portugal. Die Stadt hat 7.363 Einwohner. Arouca ist ebenfalls eine Stadt und ein Kreis in Portugal und hat 3.195 Einwohner.
@@ -123,6 +127,8 @@ Outro motivo que me levou a duvidar da veracidade daquela afirmação foi a dist
 
 Mas a vida está cheia de surpresas. Por isso, decidi perguntar diretamente à minha sobrinha. Não me surpreendeu que ela tivesse ficado tão admirada como eu. Quando lhe perguntei como era possível que a senhora Alcinda tivesse feito uma afirmação daquelas, respondeu-me, em termos gerais, que isso servia para criar uma certa atmosfera de confiança e familiaridade.
 
+---
+
 #### **Os «Compadres» e as «Comadres»**
 
 - A atmosfera de aparente confiança e os famosos «Compadres» e «Comadres»
@@ -134,6 +140,8 @@ Uma pequena observação à margem: evitava sempre o dia de feira, porque nesses
 Naquele dia, porém, a fila era curta. Quando me juntei aos três ou quatro homens que estavam à espera, um deles, que também aguardava a sua vez e parecia já estar a sofrer com a situação, comentou de repente:
 
 «Antigamente era melhor. Quando se vinha aqui, havia sempre um ou outro compadre com quem ainda se podia ir beber um copito. Hoje em dia já não se conhece ninguém.»
+
+> *O sofrimento do Senhor deveu-se ao facto de ele se ter esquecido do telemóvel – algo com que poderia ter ocupado o tempo.*
 
 #### **Os últimos vestígios de uma época passada**
 
@@ -244,6 +252,8 @@ Aquel día, sin embargo, la cola era corta. Cuando me incorporé a la fila de tr
 
 «Antes era mejor. Cuando uno venía aquí, siempre tenía algún que otro compadre con quien podía ir después a tomar una copita. Hoy en día ya no se conoce a nadie».
 
+> *El sufrimiento del Señor se debió a que se había olvidado el móvil, algo con lo que podría haber pasado el rato.*
+
 #### **Los últimos vestigios de una época pasada**
 
 Precisamente aquellos «Compadres» y «Comadres» eran nuestros amigos imaginarios de Facebook de la Edad de Piedra. Aquel hombre era uno de los últimos vestigios de una época pasada, en la que todo el mundo conocía en algún lugar a una «Comadre» o a un «Compadre», y en la que aquellos amigos imaginarios de Facebook de la Edad de Piedra estaban por todas partes, ya fuera en las romerías en honor de San Devasahayam y San Valentín o en la «Taberna de Zé-Povinho».
@@ -349,6 +359,10 @@ Just a small side note: I always avoided market day because the queue was partic
 On this particular day, however, the queue was short. As I joined the three or four men waiting, one of my fellow customers, who was also waiting and apparently suffering through the experience, suddenly remarked:
 
 "It used to be better. When you came here, you always had one Compadre or another you could go and have a little drink with afterwards. These days, you don't know anyone anymore."
+
+> *The Lord’s distress was due to the fact that he had forgotten his mobile phone – something that might have helped him pass the time.*
+
+---
 
 ### **The last remnants of a bygone era**
 
