@@ -14,7 +14,7 @@ Dieser Satz wurde mir am 9. Juni 2022 von Frau Alcinda gesagt. Ich reagierte üb
 
 Das Wenige, was ich zu jener Zeit über meine Nichte wusste, war, dass sie zuletzt im Alentejo gearbeitet hatte, in der Gegend von Reguengos de Monsaraz. Kurz zuvor, wie ich es Frau Dr. Graça Leão Moreira gegenüber am 7. Mai 2024  erwähnt hatte, war sie offenbar in den Norden Portugals gegangen, nach Arouca oder Tarouca. Dr. Graça nannte mir damals den Ort, den ich allerdings bereits wieder vergessen hatte. Auch das überraschte mich, da sie offenbar mehr über meine Nichte zu wissen schien als ich selbst.
 
-Ein weiterer Grund, weshalb ich an der Richtigkeit dieser Aussage zweifelte, war die Entfernung zwischen Vila Nova de Paiva und Arouca beziehungsweise Tarouca. Hinzu kam der denkbar große Unterschied zwischen den sozialen Kontakten meiner Nichte und denen von Herrn Carlos Machado.
+Ein weiterer Grund, weshalb ich an der Richtigkeit dieser Aussage zweifelte, war die Entfernung zwischen Viseu und Arouca beziehungsweise Tarouca. Hinzu kam der denkbar große Unterschied zwischen den sozialen Kontakten meiner Nichte und denen von Herrn Carlos Machado.
 
 Aber das Leben steckt voller Überraschungen. Deshalb beschloss ich, meine Nichte selbst zu fragen. Es überraschte mich nicht, dass sie genauso erstaunt war wie ich. Als ich sie fragte, wie es möglich sei, dass Frau Alcinda eine solche Aussage gemacht hatte, erklärte sie mir sinngemäß, dass dies dazu diene, eine gewisse Atmosphäre des Vertrauens und der Vertrautheit zu schaffen.
 
@@ -119,7 +119,7 @@ Esta frase foi-me dita pela senhora Alcinda no dia 9 de junho de 2022. Fiquei su
 
 O pouco que sabia, na altura, sobre a minha sobrinha era que tinha trabalhado recentemente no Alentejo, na zona de Reguengos de Monsaraz. Pouco tempo antes, conforme tinha referido à senhora Dra. Graça Leão Moreira no dia 7 de maio de 2024 , teria ido para o norte de Portugal, para Arouca ou Tarouca. A Dra. Graça indicou-me então o nome da localidade, que entretanto já tinha esquecido. Isso também me surpreendeu, pois aparentemente sabia mais sobre a minha sobrinha do que eu próprio.
 
-Outro motivo que me levou a duvidar da veracidade daquela afirmação foi a distância entre Vila Nova de Paiva e Arouca ou Tarouca. A isto juntava-se a enorme diferença entre os círculos de contactos sociais da minha sobrinha e os do senhor Carlos Machado.
+Outro motivo que me levou a duvidar da veracidade daquela afirmação foi a distância entre Viseu e Arouca ou Tarouca. A isto juntava-se a enorme diferença entre os círculos de contactos sociais da minha sobrinha e os do senhor Carlos Machado.
 
 Mas a vida está cheia de surpresas. Por isso, decidi perguntar diretamente à minha sobrinha. Não me surpreendeu que ela tivesse ficado tão admirada como eu. Quando lhe perguntei como era possível que a senhora Alcinda tivesse feito uma afirmação daquelas, respondeu-me, em termos gerais, que isso servia para criar uma certa atmosfera de confiança e familiaridade.
 
@@ -228,7 +228,7 @@ Esta frase me la dijo la señora Alcinda el 9 de junio de 2022. Me mostré sorpr
 
 Lo poco que sabía por entonces de mi sobrina era que había trabajado recientemente en el Alentejo, en la zona de Reguengos de Monsaraz. Poco antes, según le había comentado a la señora Dra. Graça Leão Moreira el 7 de mayo de 2024 , se había trasladado al norte de Portugal, a Arouca o Tarouca. La Dra. Graça me indicó entonces el nombre de la localidad, que entretanto ya había olvidado. Aquello también me sorprendió, pues aparentemente sabía más sobre mi sobrina que yo mismo.
 
-Otro motivo que me llevó a dudar de la veracidad de aquella afirmación fue la distancia entre Vila Nova de Paiva y Arouca o Tarouca. A ello se sumaba la enorme diferencia entre los círculos de relaciones sociales de mi sobrina y los del señor Carlos Machado.
+Otro motivo que me llevó a dudar de la veracidad de aquella afirmación fue la distancia entre Viseu y Arouca o Tarouca. A ello se sumaba la enorme diferencia entre los círculos de relaciones sociales de mi sobrina y los del señor Carlos Machado.
 
 Pero la vida está llena de sorpresas. Por eso decidí preguntárselo directamente a mi sobrina. No me sorprendió que ella se mostrara tan asombrada como yo. Cuando le pregunté cómo era posible que la señora Alcinda hubiera hecho semejante afirmación, me respondió, en términos generales, que aquello servía para crear cierto ambiente de confianza y familiaridad.
 
@@ -334,7 +334,7 @@ Mrs Alcinda said these words to me on 9 June 2022. I was surprised and initially
 
 The little I knew about my niece at the time was that she had most recently been working in the Alentejo, in the Reguengos de Monsaraz area. Shortly before that, as I had mentioned to Dr Graça Leão Moreira on 7 May 2024 , she had apparently moved to the north of Portugal, to Arouca or Tarouca. Dr Graça gave me the name of the place at the time, although I have since forgotten it. That surprised me too, as she apparently seemed to know more about my niece than I did.
 
-Another reason why I doubted the accuracy of the statement was the distance between Vila Nova de Paiva and Arouca or Tarouca. Added to that was the enormous difference between my niece's social circles and those of Mr Carlos Machado.
+Another reason why I doubted the accuracy of the statement was the distance between Viseu and Arouca or Tarouca. Added to that was the enormous difference between my niece's social circles and those of Mr Carlos Machado.
 
 But life is full of surprises. So I decided to ask my niece directly. I was not surprised to find that she was just as astonished as I was. When I asked her how it was possible for Mrs Alcinda to have made such a statement, she explained, in essence, that it was a way of creating a certain atmosphere of trust and familiarity.
 
