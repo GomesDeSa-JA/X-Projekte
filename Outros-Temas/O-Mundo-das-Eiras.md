@@ -24,9 +24,13 @@ tags:
 
 
 
+![](Media01/laje.webp)
 
-
-
+Foto aus dem Internet **↑**
+-  **Laje:** uma grande superfície de granito mais ou menos plana.
+-  **Laje:** eine große, mehr oder weniger ebene Granitfläche
+-  **Laje:** a large, more or less flat granite surface
+-  **Laje:** una gran superficie de granito más o menos plana.
 ---
 
 ### Índice / Inhaltsverzeichnis / Table of Contents / Índice
@@ -96,6 +100,9 @@ A lo largo de las últimas décadas, muchas de las funciones tradicionales de la
 ---
 🇵🇹
 ### Português
+
+<details>
+<summary>©</summary>
 
 #### 1. A eira, as lajes e os métodos de secagem
 
@@ -212,11 +219,16 @@ Esta sementeira permitia dois aproveitamentos distintos ao longo do ciclo:
 
 Este feno era muito diferente do feno dos lameiros: tratava‑se de um produto de monocultura, mais uniforme e com menor variedade de espécies vegetais.
 
+</details>
+
 [Top](#Top)
 
 ---
 🇩🇪
 ### Deutsch
+
+<details>
+<summary>©</summary>
 
 #### 1. Die Dreschtenne (Eira), Granitplatten und Trocknungsmethoden
 
@@ -334,12 +346,17 @@ Diese Aussaat ermöglichte im weiteren Verlauf zwei verschiedene Ernten:
 
 Dieses Heu unterschied sich deutlich vom klassischen Wiesenheu der Feuchtwiesen (_lameiros_): Es handelte sich um ein Produkt aus Monokultur, das deutlich einheitlicher war und eine geringere Artenvielfalt aufwies
 
+</details>
+
 [Top](#Top)
 
 ---
 ---
 🇬🇧
 ### English
+
+<details>
+<summary>©</summary>
 
 #### 1. The Threshing Floor (Eira), Granite Slabs, and Drying Methods
 
@@ -453,12 +470,17 @@ This sowing allowed for two distinct harvests during the season:
 
 This hay was very different from traditional meadow hay (_feno dos lameiros_): it was a monoculture product, much more uniform and with less variety of plant species.
 
+</details>
+
 [Top](#Top)
 
 ---
 ---
 🇪🇸
 ### Español
+
+<details>
+<summary>©</summary>
 
 #### 1. La era, las losas de granito y los métodos de secado
 
@@ -576,7 +598,7 @@ Esta siembra permitía dos aprovechamientos distintos a lo largo del ciclo:
 
 Este heno era muy diferente del heno de los prados naturales (_lameiros_): se trataba de un producto de monocultivo, más uniforme y con menor variedad de especies vegetales.
 
-
+</details>
 
 [Top](#Top)
 
