@@ -22,49 +22,79 @@ tags:
 > [!info] Nota sobre o arquivo / Hinweis zum Archiv
 > Este documento reúne memórias vividas da agricultura tradicional na região de **Viseu (Beira Alta, Portugal)**, estruturadas em quatro idiomas (**Português, Deutsch, English, Español**) para preservação cultural e consulta.
 
+
+
+
+
+
 ---
 
 ### Índice / Inhaltsverzeichnis / Table of Contents / Índice
 #### Top
 
 1. 🇵🇹 [Português](#Português)
+#### 🌾 **Funções esquecidas das eiras e das lajes
+
+Ao longo das últimas décadas, muitas das funções tradicionais das eiras e das lajes desapareceram ou tornaram‑se residuais. Estes espaços, outrora centrais na economia agrícola das aldeias, serviam não apenas para malhar o cereal ou secar o milho, mas também para tratar outros produtos essenciais ao ciclo agrícola anual. Entre essas práticas, hoje quase esquecidas, destacam‑se a secagem do feno de semente, do ferrã (ferrém) e das crutas do milho.
+
    -  **1. A eira, as lajes e os métodos de secagem**
    -  **2. Da malha tradicional às máquinas**
    -  **3. As crutas do milho: um uso menos frequente, mas significativo**
    -  **4. A paisagem agrícola, as sachas e o trabalho «de troca**
    -  **5. Memórias da malha, os cantares e a merenda comunitária**
    -  **6. Glossário agrícola da Beira Alta (Viseu)**
+   -  **7. O feno de semente: um produto das terras húmidas** (informações adicionais)
 ---
 
 1. 🇩🇪  [ Deutsch](#Deutsch)
+
+#### 🌾 **Vergessene Funktionen der Dreschplätze und Steinplatten
+
+Im Laufe der letzten Jahrzehnte sind viele der traditionellen Funktionen von Dreschplätzen (_eiras_) und felsigen Trockenflächen (_lajes_) verschwunden oder kaum noch von Bedeutung. Diese Orte, die einst das Zentrum der dörflichen Landwirtschaft bildeten, dienten nicht nur zum Dreschen von Getreide oder zum Trocknen von Mais, sondern auch zur Verarbeitung anderer Produkte, die für den landwirtschaftlichen Jahreszyklus unerlässlich waren. Zu diesen heute fast vergessenen Tätigkeiten gehört das Trocknen von Samenheu (_feno de semente_), Grünfuttergetreide (_ferrém_) und Maisstroh bzw. Maisblättern (_crutas do milho_).
+
    -  **1. Die Dreschtenne (Eira), Granitplatten und Trocknungsmethoden**
    -  **2. Vom traditionellen Dreschen zu den Maschinen**
    -  **3. Die Crutas des Maises: Eine weniger bekannte, aber bedeutende Nutzung**
    -  **4. Die Agrarlandschaft, das Hacken (Sachas) und das System «ir de troca**
    -  **5. Erinnerungen an das Dreschen, die Arbeitsgesänge und das Festmahl (Merenda**
    -  **6. Landwirtschaftliches Glossar aus der Region Viseu (Beira Alta** 
+   -  **7. Das Samenheu: Ein Produkt der feuchten Böden** (ergänzende Informationen)
 
 ---
 
 1. 🇬🇧  [English](#English)
+
+#### 🌾 **Forgotten Functions of Threshing Floors and Rock Slabs: Seed Hay**
+
+Over the last few decades, many of the traditional functions of threshing floors (_eiras_) and flat rock outcrops (_lajes_) have disappeared or become marginal. Once central to the agricultural economy of rural villages, these spaces were used not only for threshing grain or drying corn, but also for processing other products essential to the annual farming cycle. Among these nearly forgotten practices are the drying of seed hay (_feno de semente_), green fodder grain (_ferrém_), and corn husks or stalks (_crutas do milho_).
+
    -  **1. The Threshing Floor (Eira), Granite Slabs, and Drying Methods**
    -  **2. From Traditional Threshing to Machinery**
    -  **3. Corn Tops (Crutas do Milho): A Less Frequent, Yet Meaningful Practice**
    -  **4. Agricultural Landscape, Hoeing (Sachas), and Mutual Labor Exchange («ir de troca»)**
    -  **5. Memories of Threshing, Work Songs, and the Communal Meal (Merenda)**
    -  **6. Agricultural Glossary of Beira Alta (Viseu)**
+   -  **7. Seed Hay: A Product of the Wetlands** (additional information)
 
 ---
 
 1. 🇪🇸  [ Español](#Español)
+
+🌾 **Funciones olvidadas de las eras y las lajas**
+
+A lo largo de las últimas décadas, muchas de las funciones tradicionales de las eras y las lajas han desaparecido o se han vuelto residuales. Estos espacios, antaño centrales en la economía agrícola de las aldeas, servían no solo para majar el cereal o secar el maíz, sino también para tratar otros productos esenciales del ciclo agrícola anual. Entre estas prácticas, hoy casi olvidadas, destacan el secado del heno de semilla (_feno de semente_), del alcacer (_ferrém_) y de las hojas o restos del maíz (_crutas do milho_).
+
    -  **1. La era, las losas de granito y los métodos de secado**
    -  **2. De la trilla tradicional a las máquinas**
    -  **3. Las crutas del maíz: un uso menos frecuente, pero significativo**
    -  **4. El paisaje agrícola, las sachas y el trabajo «de troca»**
    -  **5. Recuerdos de la trilla, los cantos y la merienda comunitaria**
    -  **6. Glosario agrícola de la Beira Alta (Viseu)** 
----
+   -  **7. El heno de semilla: un producto de las tierras húmedas** (información complementaria)
 
+---
+---
+🇵🇹
 ### Português
 
 #### 1. A eira, as lajes e os métodos de secagem
@@ -78,6 +108,8 @@ Contudo, o mais comum para secar o feijão — mas sobretudo o milho — era o u
 * ideais para espalhar os cereais ao sol.
 
 Antes das máquinas modernas, também se malhava o feijão, o grão-de-bico, o centeio e o milho com o mangual nessas mesmas lajes ou eiras. Mesmo depois do aparecimento das malhadeiras mecânicas, ainda se continuou a usar o mangual para malhar o feijão e o grão-de-bico.
+
+**Laje:** uma grande superfície de granito mais ou menos plana.
 
 #### 2. Da malha tradicional às máquinas
 
@@ -161,10 +193,29 @@ Também nas malhas havia grandes contrastes: enquanto a malha do milho (no outon
 | **Folhas da espiga**               | As folhas que envolvem diretamente a espiga (retiradas nas _cascadas_).                                                                                                                                                |
 | **Carolo** _(padrão: sabugo)_      | O eixo central do milho depois de debulhado. Na região de Viseu diz-se _carolo_, guardado em sacos para acender o lume na lareira ou no forno.                                                                         |
 | **Ir de troca**                    | Sistema tradicional de entreajuda agrícola baseado na troca de jornadas de trabalho entre vizinhos.                                                                                                                    |
+|                                    |                                                                                                                                                                                                                        |
+
+#### 7. **O feno de semente: um produto das terras húmidas**
+> (informações adicionais)
+
+Nas zonas mais húmidas, sobretudo nas margens dos rios, os lavradores praticavam uma agricultura muito marcada pela fertilidade sazonal do solo.
+
+Após a colheita do milho — e, muitas vezes, ainda antes desta —, semeava-se erva nestas áreas. Dependendo do estado da cultura e da qualidade do solo, existiam duas formas de proceder:
+
+- **Com o milho ainda na terra:** Se o milho ainda estivesse muito verde e para não atrasar a sementeira, lançava-se a semente da erva com a planta ainda de pé. De seguida, mexia-se e soltava-se a terra com ganchos ou ancinhos para revolver o solo e permitir que as sementes penetrassem.
+- **Após a colheita do milho:** Se a sementeira fosse feita apenas depois de colhido o milho, utilizava-se uma junta de vacas a puxar uma grade, revirando a terra para enterrar as sementes.
+
+Esta sementeira permitia dois aproveitamentos distintos ao longo do ciclo:
+
+- uma primeira colheita de erva fresca para alimentar os animais;
+- e uma segunda colheita, conhecida como corte ou ceifa, destinada à produção de feno de semente.
+
+Este feno era muito diferente do feno dos lameiros: tratava‑se de um produto de monocultura, mais uniforme e com menor variedade de espécies vegetais.
+
 [Top](#Top)
 
 ---
-
+🇩🇪
 ### Deutsch
 
 #### 1. Die Dreschtenne (Eira), Granitplatten und Trocknungsmethoden
@@ -179,6 +230,7 @@ Noch verbreiteter zum Trocknen von Bohnen und vor allem Mais waren jedoch flache
 
 Vor der Einführung moderner Maschinen wurden Bohnen, Kichererbsen, Roggen und Mais auf diesen Tenne- oder Granitflächen mit dem Dreschflegel (_mangual_) gedroschen. Selbst nach dem Aufkommen mechanischer Dreschmaschinen blieb der Dreschflegel für Bohnen und Kichererbsen weiter im Einsatz.
 
+**Laje:** eine große, mehr oder weniger ebene Granitfläche
 #### 2. Vom traditionellen Dreschen zu den Maschinen
 
 Das Dreschen von Hand wich nach und nach den Dreschmaschinen (_malhadeiras_). Da der Roggen im Hochsommer (Juli/August) bei großer Hitze und Trockenheit geerntet wurde, musste er nach dem Dreschen nicht nachgetrocknet werden – es genügte, an heißen Tagen zu ernten.
@@ -221,7 +273,6 @@ Wenn im Dorf von einem bestimmten Flurnamen die Rede war, wusste jeder sofort, u
 - **Der «Soito»:** Felder mit trockeneren, sandigen Böden, auf denen deutlich weniger Unkraut wuchs, sodass die Feldarbeit dort leichter von der Hand ging.
 - **Die «Moita»:** Höher gelegene, windige Flächen, auf denen das Regenwasser schnell abfließt. Der Boden trocknet dort leicht aus und begünstigt widerstandsfähige, niedrige Sträucher wie den **Ginster (_giesta_)**. In den feuchteren Senken wuchs Gras, das vom Spätwinter bis zum späten Frühjahr als Weide für Ziegen, Schafe und Kühe diente. Zudem wurden diese trockenen Anhöhen genutzt, um frisch gemähtes Gras zum Trocknen auszubreiten.
 
-
 > Ergänzende Korrektur* **„A Moita“:** Es handelte sich um ein Gebiet, das zwar nicht immer auf einer Anhöhe lag, aber weder für die Landwirtschaft noch als Weideland im engeren Sinne geeignet war und auf dem lediglich Sträucher und spärliches Gras wuchsen, das meist gegen Ende des Frühlings verdorrte. 
 
 ---
@@ -263,11 +314,31 @@ Als Dank für die unentgeltliche Nachbarschaftshilfe endete der Arbeitstag stets
 | **Folhas da espiga**                | Die Hüllblätter direkt am Kolben (die bei den _cascadas_ entfernt wurden).                                                                                                                                                                                                           |
 | **Carolo** _(Standard: sabugo)_     | Der entkörnte Strunk des Maiskolbens. In Viseu nennt man ihn _carolo_; er wurde in Säcken gesammelt und zum Anfeuern von Herd und Backofen verwendet.                                                                                                                                |
 | **Ir de troca**                     | Traditionelles System der Nachbarschaftshilfe, bei dem Arbeitstage zwischen den Bauern getauscht wurden.                                                                                                                                                                             |
+|                                     |                                                                                                                                                                                                                                                                                      |
+
+
+#### 7. **Das Samenheu: Ein Produkt der feuchten Böden**
+> (ergänzende Informationen)
+
+In den feuchteren Gebieten, vor allem entlang der Flussufer, betrieben die Bauern eine Landwirtschaft, die stark von der saisonalen Fruchtbarkeit des Bodens geprägt war.
+
+Nach der Maisernte – und oft schon davor – wurde auf diesen Flächen Gras ausgesät. Je nach Zustand der Maispflanzen und der Bodenbeschaffenheit gab es zwei Vorgehensweisen:
+
+- **Während der Mais noch stand:** War der Mais noch zu grün und wollte man die Aussaat nicht verzögern, wurde das Gras zwischen die stehenden Pflanzen gesät. Anschließend lockerte man den Boden mit Haken oder Rechen auf, um die Erde zu wenden und den Samen das Eindringen zu ermöglichen.
+- **Nach der Maisernte:** Erfolgte die Aussaat erst nach dem Einbringen des Maises, kam ein Kuhgespann mit einer Egge zum Einsatz, um den Boden umzubrechen und die Samen einzuarbeiten.
+
+Diese Aussaat ermöglichte im weiteren Verlauf zwei verschiedene Ernten:
+
+- einen ersten Schnitt frischen Grases als Direktfutter für die Tiere;
+- und einen zweiten Schnitt, bekannt als Mahd (_corte_ oder _ceifa_), der zur Gewinnung von Samenheu bestimmt war.
+
+Dieses Heu unterschied sich deutlich vom klassischen Wiesenheu der Feuchtwiesen (_lameiros_): Es handelte sich um ein Produkt aus Monokultur, das deutlich einheitlicher war und eine geringere Artenvielfalt aufwies
 
 [Top](#Top)
 
 ---
 ---
+🇬🇧
 ### English
 
 #### 1. The Threshing Floor (Eira), Granite Slabs, and Drying Methods
@@ -282,6 +353,7 @@ However, the most widespread method for drying beans—and especially corn—was
 
 Before modern machinery, beans, chickpeas, rye, and corn were threshed with a flail (_mangual_) on these same slabs or threshing floors. Even after mechanical threshers arrived, the flail continued to be used for threshing beans and chickpeas.
 
+**Laje:** a large, more or less flat granite surface
 #### 2. From Traditional Threshing to Machinery
 
 Manual threshing with a flail was gradually replaced by mechanical threshers. Because rye was harvested in July or August during hot, dry weather, it did not need to be dried after threshing—harvesting on hot days was enough.
@@ -320,7 +392,7 @@ In the rural life of Beira Alta, a few words were enough to describe an entire d
 
 Whenever villagers mentioned a specific local area, everyone immediately knew what the land was like and what kind of effort it required, without needing further explanation:
 
-- **«Chões»:** An area located along the banks of the Rio do Convento, a tributary of the Vouga River. Being close to the river, it had damper, heavier soils—very fertile, yet prone to heavy weed growth (and requiring more intensive sun-drying of corn on the slabs—see  [    2. From Traditional Threshing to Machinery)).
+- **«Chões»:** An area located along the banks of the Rio do Convento, a tributary of the Vouga River. Being close to the river, it had damper, heavier soils—very fertile, yet prone to heavy weed growth (and requiring more intensive sun-drying of corn on the slabs—see  **2. From Traditional Threshing to Machinery.**
 - **«Soito»:** Plots with drier, sandier soils where fewer weeds grew, making fieldwork much easier and faster.
 - **«Moita»:** Higher, sloped ground where rainwater drains quickly and the wind blows harder. The soil dries out easily, favoring hardy, low-growing shrubs such as **broom (_giesta_)**. In the damper hollows, grass grew that served as pasture for goats, sheep, and cows from late winter until late spring. Its dry, open ground was also used for spreading out cut grass to dry.
 
@@ -347,27 +419,45 @@ To reward the hard work and thank neighbors for their mutual aid, the day always
 
 #### 6. Agricultural Glossary of Beira Alta (Viseu)
 
-|**Regional Term**|**Meaning and Traditional Use**|
-|---|---|
-|**Ferrã** _(pronunciation: ferrém)_|Rye (or barley/oats) mowed while still green and tender, before forming ears, used as fresh fodder for livestock.|
-|**Relvão**|Very young, tender corn (often harvested while thinning out the fields), fed fresh to cattle or dried as winter hay.|
-|**Crutas do milho**|The top portion of the corn stalk (cut at the first node above the ear) removed during late ripening to reduce water evaporation and serve as fresh or dried cattle fodder.|
-|**Sachar / Sacha**|Weeding and hilling soil around corn, potato, or bean plants.|
-|**Sachola** _(pronunciation: seixola)_|Small hand hoe used for weeding and loosening the soil (_sachar_).|
-|**Palha**|Strictly the dry straw of cereal grains such as wheat or rye.|
-|**Canas secas de milho**|The tall, dry corn stalks left after harvest. They were placed in the manger so cattle could eat any remaining leaves—_"what they chew, they chew, and the rest goes to the animals' bedding"_ (which later became natural manure).|
-|**Maçaroca / Espiga**|The whole ear of corn.|
-|**Grãos / Bagos de milho**|The individual corn kernels.|
-|**Cabelo / Barba de milho**|The fine silk threads on the corn cob.|
-|**Folhas da espiga**|The outer husks wrapping the corn cob (removed during the _cascadas_).|
-|**Carolo** _(standard: sabugo)_|The bare corn cob after the kernels have been removed. In the Viseu region, it is called _carolo_ and was stored in sacks to be used as kindling for the hearth or oven.|
-|**Ir de troca**|Traditional system of mutual agricultural aid based on exchanging workdays among neighbors.|
+| **Regional Term**                      | **Meaning and Traditional Use**                                                                                                                                                                                                     |
+| -------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Ferrã** _(pronunciation: ferrém)_    | Rye (or barley/oats) mowed while still green and tender, before forming ears, used as fresh fodder for livestock.                                                                                                                   |
+| **Relvão**                             | Very young, tender corn (often harvested while thinning out the fields), fed fresh to cattle or dried as winter hay.                                                                                                                |
+| **Crutas do milho**                    | The top portion of the corn stalk (cut at the first node above the ear) removed during late ripening to reduce water evaporation and serve as fresh or dried cattle fodder.                                                         |
+| **Sachar / Sacha**                     | Weeding and hilling soil around corn, potato, or bean plants.                                                                                                                                                                       |
+| **Sachola** _(pronunciation: seixola)_ | Small hand hoe used for weeding and loosening the soil (_sachar_).                                                                                                                                                                  |
+| **Palha**                              | Strictly the dry straw of cereal grains such as wheat or rye.                                                                                                                                                                       |
+| **Canas secas de milho**               | The tall, dry corn stalks left after harvest. They were placed in the manger so cattle could eat any remaining leaves—_"what they chew, they chew, and the rest goes to the animals' bedding"_ (which later became natural manure). |
+| **Maçaroca / Espiga**                  | The whole ear of corn.                                                                                                                                                                                                              |
+| **Grãos / Bagos de milho**             | The individual corn kernels.                                                                                                                                                                                                        |
+| **Cabelo / Barba de milho**            | The fine silk threads on the corn cob.                                                                                                                                                                                              |
+| **Folhas da espiga**                   | The outer husks wrapping the corn cob (removed during the _cascadas_).                                                                                                                                                              |
+| **Carolo** _(standard: sabugo)_        | The bare corn cob after the kernels have been removed. In the Viseu region, it is called _carolo_ and was stored in sacks to be used as kindling for the hearth or oven.                                                            |
+| **Ir de troca**                        | Traditional system of mutual agricultural aid based on exchanging workdays among neighbors.                                                                                                                                         |
+|                                        |                                                                                                                                                                                                                                     |
+
+#### 7. **Seed Hay: A Product of the Wetlands**
+(additional information)
+
+In wetter areas, especially along riverbanks, farmers practiced a type of agriculture heavily shaped by the seasonal fertility of the soil.
+
+After the corn harvest—and often even before it—grass was sown in these fields. Depending on the stage of the crop and the quality of the soil, there were two ways of doing this:
+
+- **With the corn still standing:** If the corn was still too green and farmers did not want to delay sowing, the grass seed was broadcast while the corn was still in the ground. Afterward, the soil was loosened and turned over with hooks or rakes so the seeds could penetrate the earth.
+- **After the corn harvest:** If sowing took place only after the corn had been harvested, a team of cows pulling a harrow was used to turn the soil and work the seeds in.
+
+This sowing allowed for two distinct harvests during the season:
+
+- a first harvest of fresh grass to feed the livestock;
+- and a second harvest, known as the cut or mowing (_corte_ or _ceifa_), intended for producing seed hay.
+
+This hay was very different from traditional meadow hay (_feno dos lameiros_): it was a monoculture product, much more uniform and with less variety of plant species.
 
 [Top](#Top)
 
 ---
 ---
-
+🇪🇸
 ### Español
 
 #### 1. La era, las losas de granito y los métodos de secado
@@ -381,6 +471,8 @@ Sin embargo, lo más común para secar las alubias —y sobre todo el maíz— e
 - ideales para extender el grano al sol.
 
 Antes de la llegada de las máquinas modernas, se majaban las alubias, los garbanzos, el centeno y el maíz con el mayal (_mangual_) en esas mismas losas o eras. Incluso después de aparecer las trilladoras mecánicas, se siguió usando el mayal para desgranar alubias y garbanzos.
+
+**Laje:** una gran superficie de granito más o menos plana.
 
 #### 2. De la trilla tradicional a las máquinas
 
@@ -434,9 +526,9 @@ La cooperación entre vecinos —conocida en la aldea como trabajar **«à base 
 - **Sachar el maíz, las patatas o las alubias:** Con la pequeña azada o **sachola** (pronunciada a menudo como _«seixola»_ en el habla local), se limpiaban las malas hierbas y se arrimaba tierra a las plantas. Quien iba a ayudar en las _sachas_ al «Soito» sabía que el suelo arenoso permitía avanzar deprisa. En cambio, en los «Chões», la tierra pesada y húmeda exigía mucho más esfuerzo y se avanzaba más despacio.
 - **Recoger pinos o arbustos (leña y roza):** En los lugares más llanos y cercanos, el trabajo cundía y daba tiempo a volver a casa para el almuerzo. En los parajes más lejanos y de difícil acceso, resultaba difícil llegar a tiempo.
 
-Eran exactamente las mismas tareas, pero con grados de dificultad muy distintos, algo que los labradores siempre tenían en cuenta al acordar el intercambio de ayuda.
+**Eran exactamente las mismas tareas, pero con grados de dificultad muy distintos, algo que los labradores siempre tenían en cuenta al acordar el intercambio de ayuda.**
 
-El uso compartido de las losas (_Lajes_) y las eras (_Eiras_)
+#### El uso compartido de las losas (_Lajes_) y las eras (_Eiras_)
 
 No todas las familias poseían eras o losas de granito propias. Los labradores que disponían de ellas las prestaban a sus vecinos dentro de un sistema de apoyo mutuo muy característico de las aldeas tradicionales. Esta cooperación comunitaria permitía que todos pudieran secar sus cosechas al sol, independientemente de los recursos individuales de cada familia.
 
@@ -465,6 +557,27 @@ Para compensar el esfuerzo y agradecer la ayuda mutua entre vecinos, la jornada 
 | **Folhas da espiga**                   | Las hojas que envuelven directamente la mazorca (retiradas en las _cascadas_).                                                                                                                                                                           |
 | **Carolo** _(estándar: sabugo)_        | El corazón o zuro de la mazorca una vez desgranada. En la región de Viseu se llama _carolo_ y se guardaba en sacos para encender el fuego en la chimenea o el horno.                                                                                     |
 | **Ir de troca**                        | Sistema tradicional de ayuda mutua agrícola basado en el intercambio de jornadas de trabajo entre vecinos.                                                                                                                                               |
+|                                        |                                                                                                                                                                                                                                                          |
+
+#### 7. **El heno de semilla: un producto de las tierras húmedas**
+(información complementaria)
+
+En las zonas más húmedas, sobre todo en las riberas de los ríos, los labradores practicaban una agricultura muy marcada por la fertilidad estacional del suelo.
+
+Tras la cosecha del maíz —y, muchas veces, incluso antes—, se sembraba hierba en estas parcelas. Dependiendo del estado del cultivo y de la calidad del suelo, existían dos formas de proceder:
+
+- **Con el maíz aún en la tierra:** Si el maíz todavía estaba muy verde y para no retrasar la siembra, se esparcía la semilla de hierba con la planta aún en pie. A continuación, se removía y ahuecaba la tierra con ganchos o rastrillos para voltear el suelo y permitir que las semillas penetraran.
+- **Tras la cosecha del maíz:** Si la siembra se realizaba después de recoger el maíz, se utilizaba una yunta de vacas tirando de una grada para remover la tierra y enterrar las semillas.
+
+Esta siembra permitía dos aprovechamientos distintos a lo largo del ciclo:
+
+- una primera cosecha de hierba fresca para alimentar al ganado;
+- y una segunda cosecha, conocida como corte o siega, destinada a la producción de heno de semilla.
+
+Este heno era muy diferente del heno de los prados naturales (_lameiros_): se trataba de un producto de monocultivo, más uniforme y con menor variedad de especies vegetales.
+
+
+
 [Top](#Top)
 
 ---
