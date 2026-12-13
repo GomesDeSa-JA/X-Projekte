@@ -27,35 +27,42 @@ tags:
 ### Índice / Inhaltsverzeichnis / Table of Contents / Índice
 #### Top
 
-1. 🇵🇹 [[#Português]]
-   - [[#1. A eira, as lajes e os métodos de secagem]]
-   - [[#2. Da malha tradicional às máquinas]]
-   - [[#3. As crutas do milho: um uso menos frequente, mas significativo]]
-   - [[#4. A paisagem agrícola, as sachas e o trabalho «de troca»]]
-   - [[#5. Memórias da malha, os cantares e a merenda comunitária]]
-   - [[#6. Glossário agrícola da Beira Alta (Viseu)]]
-2. 🇩🇪 [[#Deutsch]]
-   - [[#1. Die Dreschtenne (Eira), Granitplatten und Trocknungsmethoden]]
-   - [[#2. Vom traditionellen Dreschen zu den Maschinen]]
-   - [[#3. Die Crutas des Maises: Eine weniger bekannte, aber bedeutende Nutzung]]
-   - [[#4. Die Agrarlandschaft, das Hacken (Sachas) und das System «ir de troca»]]
-   - [[#5. Erinnerungen an das Dreschen, die Arbeitsgesänge und das Festmahl (Merenda)]]
-   - [[#6. Landwirtschaftliches Glossar aus der Region Viseu (Beira Alta)]]
-3. 🇬🇧 [[#English]]
-   - [[#1. The Threshing Floor (Eira), Granite Slabs, and Drying Methods]]
-   - [[#2. From Traditional Threshing to Machinery]]
-   - [[#3. Corn Tops (Crutas do Milho): A Less Frequent, Yet Meaningful Practice]]
-   - [[#4. Agricultural Landscape, Hoeing (Sachas), and Mutual Labor Exchange («ir de troca»)]]
-   - [[#5. Memories of Threshing, Work Songs, and the Communal Meal (Merenda)]]
-   - [[#6. Agricultural Glossary of Beira Alta (Viseu)]]
-4. 🇪🇸 [[#Español]]
-   - [[#1. La era, las losas de granito y los métodos de secado]]
-   - [[#2. De la trilla tradicional a las máquinas]]
-   - [[#3. Las crutas del maíz: un uso menos frecuente, pero significativo]]
-   - [[#4. El paisaje agrícola, las sachas y el trabajo «de troca»]]
-   - [[#5. Recuerdos de la trilla, los cantos y la merienda comunitaria]]
-   - [[#6. Glosario agrícola de la Beira Alta (Viseu)]]
+1. 🇵🇹 [Português  Português)
+   -  **1. A eira, as lajes e os métodos de secagem**
+   -  **2. Da malha tradicional às máquinas**
+   -  **3. As crutas do milho: um uso menos frequente, mas significativo**
+   -  **4. A paisagem agrícola, as sachas e o trabalho «de troca**
+   -  **5. Memórias da malha, os cantares e a merenda comunitária**
+   -  **6. Glossário agrícola da Beira Alta (Viseu)**
+---
 
+1. 🇩🇪  [ Deutsch](#Deutsch)
+   -  **1. Die Dreschtenne (Eira), Granitplatten und Trocknungsmethoden**
+   -  **2. Vom traditionellen Dreschen zu den Maschinen**
+   -  **3. Die Crutas des Maises: Eine weniger bekannte, aber bedeutende Nutzung**
+   -  **4. Die Agrarlandschaft, das Hacken (Sachas) und das System «ir de troca**
+   -  **5. Erinnerungen an das Dreschen, die Arbeitsgesänge und das Festmahl (Merenda**
+   -  **6. Landwirtschaftliches Glossar aus der Region Viseu (Beira Alta** 
+
+---
+
+1. 🇬🇧  [English](#English)
+   -  **1. The Threshing Floor (Eira), Granite Slabs, and Drying Methods**
+   -  **2. From Traditional Threshing to Machinery**
+   -  **3. Corn Tops (Crutas do Milho): A Less Frequent, Yet Meaningful Practice**
+   -  **4. Agricultural Landscape, Hoeing (Sachas), and Mutual Labor Exchange («ir de troca»)**
+   -  **5. Memories of Threshing, Work Songs, and the Communal Meal (Merenda)**
+   -  **6. Agricultural Glossary of Beira Alta (Viseu)**
+
+---
+
+1. 🇪🇸  [ Español](#Español)
+   -  **1. La era, las losas de granito y los métodos de secado**
+   -  **2. De la trilla tradicional a las máquinas**
+   -  **3. Las crutas del maíz: un uso menos frecuente, pero significativo**
+   -  **4. El paisaje agrícola, las sachas y el trabajo «de troca»**
+   -  **5. Recuerdos de la trilla, los cantos y la merienda comunitaria**
+   -  **6. Glosario agrícola de la Beira Alta (Viseu)** 
 ---
 
 ### Português
@@ -110,7 +117,7 @@ Na vida rural da Beira Alta, poucas palavras bastavam para descrever toda uma jo
 
 Quando na aldeia se falava de um determinado sítio, todos sabiam exatamente de que terrenos se tratava e que tipo de esforço exigiam, sem necessidade de grandes explicações:
 
-* **Os «Chões»:** Zona situada nas margens do Rio do Convento, um afluente do Rio Vouga. Por ser junto ao rio, tinha solos mais húmidos e pesados, muito férteis, mas onde as ervas daninhas cresciam com vigor (e onde o milho colhia mais humidade, exigindo maior secagem nas lajes — ver [[#2. Da malha tradicional às máquinas]]).
+* **Os «Chões»:** Zona situada nas margens do Rio do Convento, um afluente do Rio Vouga. Por ser junto ao rio, tinha solos mais húmidos e pesados, muito férteis, mas onde as ervas daninhas cresciam com vigor (e onde o milho colhia mais humidade, exigindo maior secagem nas lajes — ver  **2. Da malha tradicional às máquinas**.
 * **O «Soito»:** Terrenos com solos mais secos e arenosos, onde não cresciam tantas ervas daninhas, tornando o trabalho agrícola muito mais leve e rápido.
 * **A «Moita»:** Terrenos mais altos e inclinados, onde a água da chuva escorre rapidamente e o vento bate com mais força. O solo resseca com facilidade, favorecendo vegetação rasteira e resistente, como a **giesta**. Nos recantos mais húmidos da moita crescia erva que servia de pasto para cabras, ovelhas e vacas desde o final do inverno até ao final da primavera, além de servir de espaço aberto para espalhar e secar erva ou forragens.
 
@@ -154,7 +161,7 @@ Também nas malhas havia grandes contrastes: enquanto a malha do milho (no outon
 | **Folhas da espiga**               | As folhas que envolvem diretamente a espiga (retiradas nas _cascadas_).                                                                                                                                                |
 | **Carolo** _(padrão: sabugo)_      | O eixo central do milho depois de debulhado. Na região de Viseu diz-se _carolo_, guardado em sacos para acender o lume na lareira ou no forno.                                                                         |
 | **Ir de troca**                    | Sistema tradicional de entreajuda agrícola baseado na troca de jornadas de trabalho entre vizinhos.                                                                                                                    |
-[Top](#Top)
+[Top  Top)
 
 ---
 
@@ -210,7 +217,7 @@ Die lokale Geografie: «Chões», «Soito» und «Moita»
 
 Wenn im Dorf von einem bestimmten Flurnamen die Rede war, wusste jeder sofort, um welche Böden es sich handelte und welche körperliche Anstrengung dort wartete:
 
-- **Die «Chões»:** Ein Gebiet an den Ufern des Rio do Convento, einem Nebenfluss des Rio Vouga. Durch die Flussnähe waren die Böden feuchter und schwerer – zwar sehr fruchtbar, aber auch stark mit Unkraut bewachsen (und der dortige Mais benötigte intensivere Sonnentrocknung – siehe [[#2. Vom traditionellen Dreschen zu den Maschinen]]).
+- **Die «Chões»:** Ein Gebiet an den Ufern des Rio do Convento, einem Nebenfluss des Rio Vouga. Durch die Flussnähe waren die Böden feuchter und schwerer – zwar sehr fruchtbar, aber auch stark mit Unkraut bewachsen (und der dortige Mais benötigte intensivere Sonnentrocknung – siehe  **2. Vom traditionellen Dreschen zu den Maschinen**.
 - **Der «Soito»:** Felder mit trockeneren, sandigen Böden, auf denen deutlich weniger Unkraut wuchs, sodass die Feldarbeit dort leichter von der Hand ging.
 - **Die «Moita»:** Höher gelegene, windige Flächen, auf denen das Regenwasser schnell abfließt. Der Boden trocknet dort leicht aus und begünstigt widerstandsfähige, niedrige Sträucher wie den **Ginster (_giesta_)**. In den feuchteren Senken wuchs Gras, das vom Spätwinter bis zum späten Frühjahr als Weide für Ziegen, Schafe und Kühe diente. Zudem wurden diese trockenen Anhöhen genutzt, um frisch gemähtes Gras zum Trocknen auszubreiten.
 
@@ -227,7 +234,7 @@ Die Nachbarschaftshilfe – im Dorf **«à base de trocas»** oder **«ir de tro
 
 **Es waren dieselben Tätigkeiten, aber mit völlig unterschiedlichem Schwierigkeitsgrad – ein Umstand, den die Bauern bei der gegenseitigen Verrechnung ihrer Arbeitstage stets berücksichtigten.**
 
-Das Teilen der Granitplatten (_Lajes_) und Dreschtennen (_Eiras_)
+#### Das Teilen der Granitplatten (_Lajes_) und Dreschtennen (_Eiras_)
 
 Nicht jede Familie besaß eigene Granitplatten oder eine eigene Dreschtenne. Wer darüber verfügte, lieh sie den Nachbarn im Rahmen der dörflichen Solidarität aus. Diese gemeinschaftliche Nutzung stellte sicher, dass alle Familien ihre Ernte und ihr Viehfutter rechtzeitig in der Sonne trocknen konnten – unabhängig vom eigenen Besitz.
 
@@ -257,7 +264,7 @@ Als Dank für die unentgeltliche Nachbarschaftshilfe endete der Arbeitstag stets
 | **Carolo** _(Standard: sabugo)_     | Der entkörnte Strunk des Maiskolbens. In Viseu nennt man ihn _carolo_; er wurde in Säcken gesammelt und zum Anfeuern von Herd und Backofen verwendet.                                                                                                                                |
 | **Ir de troca**                     | Traditionelles System der Nachbarschaftshilfe, bei dem Arbeitstage zwischen den Bauern getauscht wurden.                                                                                                                                                                             |
 
-[Top](#Top)
+[Top  Top)
 
 ---
 ---
@@ -309,11 +316,11 @@ In the rural life of Beira Alta, a few words were enough to describe an entire d
 > 
 > _"I’m heading over to hoe the corn ('sachar o milho') because it’s already getting overrun with weeds."_
 
-Local Geography: «Chões», «Soito», and «Moita»
+#### Local Geography: «Chões», «Soito», and «Moita»
 
 Whenever villagers mentioned a specific local area, everyone immediately knew what the land was like and what kind of effort it required, without needing further explanation:
 
-- **«Chões»:** An area located along the banks of the Rio do Convento, a tributary of the Vouga River. Being close to the river, it had damper, heavier soils—very fertile, yet prone to heavy weed growth (and requiring more intensive sun-drying of corn on the slabs—see [[#2. From Traditional Threshing to Machinery]]).
+- **«Chões»:** An area located along the banks of the Rio do Convento, a tributary of the Vouga River. Being close to the river, it had damper, heavier soils—very fertile, yet prone to heavy weed growth (and requiring more intensive sun-drying of corn on the slabs—see  [    2. From Traditional Threshing to Machinery)).
 - **«Soito»:** Plots with drier, sandier soils where fewer weeds grew, making fieldwork much easier and faster.
 - **«Moita»:** Higher, sloped ground where rainwater drains quickly and the wind blows harder. The soil dries out easily, favoring hardy, low-growing shrubs such as **broom (_giesta_)**. In the damper hollows, grass grew that served as pasture for goats, sheep, and cows from late winter until late spring. Its dry, open ground was also used for spreading out cut grass to dry.
 
@@ -326,7 +333,7 @@ Cooperation among neighbors—known in the village as working **«à base de tro
 
 They were the exact same tasks, yet with vastly different levels of difficulty—something farmers always weighed when arranging labor exchanges.
 
-Sharing Granite Slabs (_Lajes_) and Threshing Floors (_Eiras_)
+#### Sharing Granite Slabs (_Lajes_) and Threshing Floors (_Eiras_)
 
 Not every family owned their own granite slabs or threshing floor. Farmers who had them lent them to others in a spirit of community solidarity. This shared cooperation ensured that every household could dry its crops and fodder in the sun, regardless of individual resources.
 
@@ -356,7 +363,7 @@ To reward the hard work and thank neighbors for their mutual aid, the day always
 |**Carolo** _(standard: sabugo)_|The bare corn cob after the kernels have been removed. In the Viseu region, it is called _carolo_ and was stored in sacks to be used as kindling for the hearth or oven.|
 |**Ir de troca**|Traditional system of mutual agricultural aid based on exchanging workdays among neighbors.|
 
-[Top](#Top)
+[Top  Top)
 
 ---
 ---
@@ -387,7 +394,7 @@ Una función menos común, aunque aún presente en algunas aldeas, era el secado
 
 Al igual que el heno de siembra y la _ferrã_, parte de las _crutas_ se extendía en las eras o losas para secarse al sol, evitando que se pudrieran y permitiendo almacenarlas para el invierno.
 
-Ventajas del corte de las crutas
+#### Ventajas del corte de las crutas
 
 - **Conservación de la humedad y calidad del grano:** Al retirar la parte superior de la caña, se evitaba que la planta evaporase demasiada agua, ya que la _cruta_ tenía una superficie foliar ancha y muy expuesta al sol. Si la caña perdía demasiada humedad en esa fase final, la maduración de la mazorca se veía comprometida y la calidad del maíz —siempre dependiente del tipo de suelo— resultaba inferior. Esta labor se realizaba cuando la mazorca ya estaba en su fase final de maduración, normalmente cuando la barba empezaba a secarse, señal de que la planta ya había transferido la mayor parte de los nutrientes al grano.
 - **Forraje fresco en verano:** La mitad de las _crutas_ recién cortadas servía de inmediato como alimento fresco para las vacas durante el verano, en una época en la que los pastos ya escaseaban.
@@ -413,7 +420,7 @@ La geografía local: los «Chões», el «Soito» y la «Moita»
 
 Cuando en la aldea se mencionaba un paraje concreto, todos sabían exactamente de qué tierras se trataba y qué tipo de esfuerzo exigían, sin necesidad de mayores explicaciones:
 
-- **Los «Chões»:** Zona situada a orillas del río do Convento, un afluente del río Vouga. Al estar junto al río, tenía suelos más húmedos y pesados, muy fértiles, pero donde las malas hierbas crecían con fuerza (y donde el maíz requería mayor secado al sol — ver [[#2. De la trilla tradicional a las máquinas]]).
+- **Los «Chões»:** Zona situada a orillas del río do Convento, un afluente del río Vouga. Al estar junto al río, tenía suelos más húmedos y pesados, muy fértiles, pero donde las malas hierbas crecían con fuerza (y donde el maíz requería mayor secado al sol — ver  **2. De la trilla tradicional a las máquinas**.
 - **El «Soito»:** Terrenos con suelos más secos y arenosos, donde no crecían tantas malas hierbas, lo que hacía que el trabajo agrícola fuese mucho más ligero y rápido.
 - **La «Moita»:** Terrenos más altos e inclinados, donde el agua de lluvia escurre rápido y el viento azota con más fuerza. El suelo se reseca con facilidad, favoreciendo una vegetación baja y resistente como la **retama o escoba (_giesta_)**. En los rincones más húmedos crecía hierba donde pastaban cabras, ovejas y vacas desde finales del invierno hasta finales de la primavera; además, sus zonas secas servían para extender y secar la hierba recién cortada.
 
@@ -458,7 +465,7 @@ Para compensar el esfuerzo y agradecer la ayuda mutua entre vecinos, la jornada 
 | **Folhas da espiga**                   | Las hojas que envuelven directamente la mazorca (retiradas en las _cascadas_).                                                                                                                                                                           |
 | **Carolo** _(estándar: sabugo)_        | El corazón o zuro de la mazorca una vez desgranada. En la región de Viseu se llama _carolo_ y se guardaba en sacos para encender el fuego en la chimenea o el horno.                                                                                     |
 | **Ir de troca**                        | Sistema tradicional de ayuda mutua agrícola basado en el intercambio de jornadas de trabajo entre vecinos.                                                                                                                                               |
-[Top](#Top)
+[Top  Top)
 
 ---
 
