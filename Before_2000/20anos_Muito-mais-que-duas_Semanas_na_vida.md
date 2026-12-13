@@ -71,7 +71,7 @@ Eu vivi este mundo e fui testemunha dele.
 
 Nas poucas conversas que tive com ele, contou-me muitas coisas sobre a vida na aldeia de antigamente. Contou-me também uma anedota sobre os mal-entendidos entre culturas, durante o tempo em que trabalhou em França.
 
-Depois do trabalho, uma cerveja fresquinha e, ao almoço ou ao jantar, um bom vinho francês da adega. Mas como é que se explica isto ao casal italiano em casa de quem ele fazia as refeições?
+Uma cerveja fresca depois do trabalho e um bom vinho francês da adega ao almoço ou ao jantar – mas como é que se explicaria isso ao casal italiano com os quais ele tomava as suas refeições?
 
 Um dia, depois de regressar do trabalho, mostraram-lhe uma garrafa de cerveja e outra de vinho. Como vinha de um dia de trabalho, fez um gesto com a mão para indicar que, naquele momento, o que realmente lhe apetecia era uma cervejinha fresca. A partir daí, passaram a servir-lhe exclusivamente cerveja em todas as ocasiões: depois do trabalho, ao almoço e ao jantar.
 
@@ -107,7 +107,7 @@ Viví aquel mundo y fui testigo de él.
 
 En las pocas conversaciones que mantuve con él, me contó muchas cosas sobre la vida de antaño en el pueblo. También me contó una anécdota sobre los malentendidos entre culturas durante la época en que trabajó en Francia.
 
-Después del trabajo, una cerveza bien fresquita y, para comer o cenar, un buen vino francés de la bodega. Pero ¿cómo se le explica esto al matrimonio italiano en cuya casa comía?
+Una cerveza fresquita después del trabajo y un buen vino francés de la bodega para comer o cenar… pero, ¿cómo se lo explicaría a la pareja italiana con la que solía comer?
 
 Un día, al regresar del trabajo, le mostraron una botella de cerveza y otra de vino. Como acababa de terminar su jornada laboral, hizo un gesto con la mano para indicar que, en aquel momento, lo que realmente le apetecía era una cerveza bien fría. A partir de entonces, empezaron a servirle exclusivamente cerveza en todas las ocasiones: después del trabajo, en la comida y en la cena.
 
@@ -137,14 +137,13 @@ Cuando mi padre regresó definitivamente a Portugal, estaba firmemente decidido 
 
 ---
 
-
 #### 🇬🇧 Electricity arrived before the tarmac
 
 I lived through that world and witnessed it firsthand.
 
 In the few conversations I had with him, he told me many things about village life in the old days. He also shared an anecdote about the misunderstandings between different cultures during the time he worked in France.
 
-A cold beer after work and a good French wine from the cellar with lunch or dinner. But how could he explain this to the Italian couple whose home he went to for his meals?
+A cold beer after work and a good French wine from the cellar with lunch or dinner – but how could he explain that to the Italian couple with whom he was having his meals?
 
 One day, after returning from work, they showed him a bottle of beer and a bottle of wine. Having just finished a day's work, he gestured with his hand to indicate that, at that moment, what he really fancied was a nice cold beer. From then on, they served him nothing but beer on every occasion: after work, at lunch and at dinner.
 
