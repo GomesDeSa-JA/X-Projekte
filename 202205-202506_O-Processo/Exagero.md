@@ -38,6 +38,7 @@ Uma pensão mensal de 3.000 euros é um sonho para a maioria das pessoas na Alem
 
 Depois, não fui para uma taberna contar aquela história. Afinal, esse é precisamente um dos comportamentos que observo repetidamente numa parte da sociedade portuguesa: alguém conta um número impressionante, muitas vezes sem o questionar, e, pouco tempo depois, uma afirmação isolada transforma-se numa suposta realidade.
 
+---
 #### Segunda situação – 4.000 euros
 
 #### Campo do Gerês
@@ -90,8 +91,9 @@ Naquele momento, instalou-se o silêncio.
 
 Fiz as minhas contas e concluí que três ou quatro meses de descanso no ar puro das montanhas do Gerês seriam provavelmente o tempo necessário para recuperar do stress provocado pelo confinamento numa pequena habitação em Paris-Saint-Denis durante a pandemia.
 
-Acabei de beber a minha cerveja e ainda dei um passeio. No entanto, já quase não conseguia apreciar o que me rodeava. Os meus pensamentos tinham ficado suspensos naquele lugar e naquele momento. Tentava compreender aquele comportamento.
+**Acabei de beber a minha cerveja e ainda dei um passeio. No entanto, já quase não conseguia apreciar o que me rodeava. Os meus pensamentos tinham ficado suspensos naquele lugar e naquele momento. Tentava compreender aquele comportamento.**
 
+---
 #### Terceira situação – Os rendimentos na Áustria
 
 Este encontro aconteceu em junho de 2022, nas Termas de São Pedro do Sul.
@@ -106,12 +108,14 @@ Respondi que aqueles valores me pareciam um pouco invulgares.
 
 Estava presente uma terceira pessoa que também já tinha trabalhado no estrangeiro e, por isso, tinha uma ideia dos rendimentos que realmente se podem obter noutros países. No entanto, essa pessoa não disse absolutamente nada e permaneceu em silêncio.
 
+---
 #### Quarta situação – 4.000 euros na Alemanha
 
 Em Vila Praia de Âncora, encontrei um jovem refugiado marroquino que, em outubro de 2022, me contou que tinha conhecidos na Alemanha que ganhavam 4.000 euros.
 
 Como trabalho na Alemanha há várias décadas e conheço a realidade salarial daquele país, sei que não é assim tão fácil conseguir um rendimento líquido mensal de 4.000 euros.
 
+---
 #### Quinta situação – O vizinho na Alemanha
 
 Noutra ocasião, conheci um brasileiro com ascendência italiana e portuguesa.
@@ -120,6 +124,7 @@ Entre outras coisas, contou-me que tinha um vizinho que ganhava 3.000 euros na A
 
 Respondi-lhe que já trabalhava na Alemanha há várias décadas e que um rendimento líquido mensal dessa dimensão continuava a ser, para mim, um sonho.
 
+---
 #### Sexta situação – Rendas entre 2.000 e 3.000 euros
 
 Esta situação não diz respeito ao valor de um salário, mas sim ao valor das rendas.
@@ -138,6 +143,7 @@ Mesmo na Alemanha, muitas vezes são necessárias duas pessoas com bons salário
 
 Também reparei que o jornalista parecia estar a tentar terminar a entrevista de uma forma discreta.
 
+---
 #### Sétima situação – Seguros de milhões
 
 Este comportamento também aparece frequentemente em conversas à volta de umas cervejitas – e, por vezes, até entre pessoas que apenas bebem água e estão perfeitamente sóbrias.
@@ -158,6 +164,7 @@ Depois de ouvir tantas afirmações que, na minha opinião, não faziam sentido,
 
 **Mas afinal, onde é que eu estou?**
 
+---
 #### Oitava situação – 4.000 francos na Suíça
 
 Este encontro foi particularmente especial. Aconteceu em março ou abril de 2021, em plena pandemia.

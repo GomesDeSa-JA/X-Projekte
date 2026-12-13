@@ -115,7 +115,7 @@ In diesem Moment kehrte Stille ein.
 
 Ich rechnete mir aus, dass drei bis vier Monate Erholung in der Bergluft des Gerês wahrscheinlich genau die Zeit waren, die man benötigte, um sich von dem Stress zu erholen, den die pandemiebedingte Enge einer kleinen Wohnung in Paris-Saint-Denis verursacht hatte.
 
-Ich trank mein Bier aus und machte noch einen Spaziergang. Doch ich nahm die Umgebung kaum noch wahr. Meine Gedanken waren an diesem Ort und in diesem Augenblick wie erstarrt. Ich versuchte, dieses Verhalten zu verstehen.
+**Ich trank mein Bier aus und machte noch einen Spaziergang. Doch ich nahm die Umgebung kaum noch wahr. Meine Gedanken waren an diesem Ort und in diesem Augenblick wie erstarrt. Ich versuchte, dieses Verhalten zu verstehen.**
 
 ---
 #### 3.   Der Verdienst in Österreich

@@ -118,6 +118,8 @@
 #### E
  [🔠](#Index) 
 
+-  [As Eiras e as lajes](Outros-Temas/O-Mundo-das-Eiras.md)
+- 
 -  [Erinnerungsfragmente](Outros-Temas/Erinnerungsfragmente.md)
 - 
 -  [Exageración](202205-202506_O-Processo/Exageración.md)
@@ -125,6 +127,7 @@
 -  [Exagero](202205-202506_O-Processo/Exagero.md)
 - 
 -  [Exaggeration](202205-202506_O-Processo/Exaggeration.md)
+
 
 
 ---
@@ -379,7 +382,7 @@
 - 
 -  [Vila Seca e a Crise do Bem-Estar](Outros-Temas/Vila-Seca_e_a-Crise-do-Bem-Estar.md)
 	-  [O roda pé e os efeitos psicológicos](O-roda-pe_e_os-efeitos-psicologicos.md)
-
+- 
 -  [Visuelle Theaterstück ](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/04_Camino-del-Norte_2018-X/Etappe-16_Serdio_Poo-de-Llanes.md)
 	-  Visual Theatre Piece
 	-  Peça de Teatro Visual

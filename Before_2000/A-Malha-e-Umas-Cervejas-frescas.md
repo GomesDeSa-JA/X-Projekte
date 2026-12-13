@@ -242,10 +242,10 @@ These are memories of a time when farm work was hard, but the strong sense of co
 > mangual
 
 **info:** 
--   AI is responsible for around 50 per cent of these texts
--   A IA é responsável por cerca de 50 por cento destes textos
--   La IA es responsable de aproximadamente el 50 por ciento de estos textos
--   Etwa 50 Prozent dieser Texte stammen von der KI
+-  **AI is responsible for around 50 per cent of these texts**
+-  **A IA é responsável por cerca de 50 por cento destes textos**
+-  **La IA es responsable de aproximadamente el 50 por ciento de estos textos**
+-  **Etwa 50 Prozent dieser Texte stammen von der KI**
 ### ➢
 
 ↪ [Index](../Index.md)
