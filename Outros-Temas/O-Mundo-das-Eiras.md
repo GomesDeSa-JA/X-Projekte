@@ -37,7 +37,7 @@ Foto aus dem Internet **↑**
 #### Top
 
 1. 🇵🇹 [Português](#Português)
-#### 🌾 **Funções esquecidas das eiras e das lajes
+#### 🌾 **Funções esquecidas das eiras e das lajes**
 
 Ao longo das últimas décadas, muitas das funções tradicionais das eiras e das lajes desapareceram ou tornaram‑se residuais. Estes espaços, outrora centrais na economia agrícola das aldeias, serviam não apenas para malhar o cereal ou secar o milho, mas também para tratar outros produtos essenciais ao ciclo agrícola anual. Entre essas práticas, hoje quase esquecidas, destacam‑se a secagem do feno de semente, do ferrã (ferrém) e das crutas do milho.
 
@@ -48,11 +48,12 @@ Ao longo das últimas décadas, muitas das funções tradicionais das eiras e da
    -  **5. Memórias da malha, os cantares e a merenda comunitária**
    -  **6. Glossário agrícola da Beira Alta (Viseu)**
    -  **7. O feno de semente: um produto das terras húmidas** (informações adicionais)
+
 ---
 
 1. 🇩🇪  [ Deutsch](#Deutsch)
 
-#### 🌾 **Vergessene Funktionen der Dreschplätze und Steinplatten
+#### 🌾 **Vergessene Funktionen der Dreschplätze und Steinplatten**
 
 Im Laufe der letzten Jahrzehnte sind viele der traditionellen Funktionen von Dreschplätzen (_eiras_) und felsigen Trockenflächen (_lajes_) verschwunden oder kaum noch von Bedeutung. Diese Orte, die einst das Zentrum der dörflichen Landwirtschaft bildeten, dienten nicht nur zum Dreschen von Getreide oder zum Trocknen von Mais, sondern auch zur Verarbeitung anderer Produkte, die für den landwirtschaftlichen Jahreszyklus unerlässlich waren. Zu diesen heute fast vergessenen Tätigkeiten gehört das Trocknen von Samenheu (_feno de semente_), Grünfuttergetreide (_ferrém_) und Maisstroh bzw. Maisblättern (_crutas do milho_).
 
@@ -68,7 +69,7 @@ Im Laufe der letzten Jahrzehnte sind viele der traditionellen Funktionen von Dre
 
 1. 🇬🇧  [English](#English)
 
-#### 🌾 **Forgotten Functions of Threshing Floors and Rock Slabs: Seed Hay**
+#### 🌾 **Forgotten Functions of Threshing Floors and Rock Slabs**
 
 Over the last few decades, many of the traditional functions of threshing floors (_eiras_) and flat rock outcrops (_lajes_) have disappeared or become marginal. Once central to the agricultural economy of rural villages, these spaces were used not only for threshing grain or drying corn, but also for processing other products essential to the annual farming cycle. Among these nearly forgotten practices are the drying of seed hay (_feno de semente_), green fodder grain (_ferrém_), and corn husks or stalks (_crutas do milho_).
 
@@ -84,7 +85,7 @@ Over the last few decades, many of the traditional functions of threshing floors
 
 1. 🇪🇸  [ Español](#Español)
 
-🌾 **Funciones olvidadas de las eras y las lajas**
+#### 🌾 **Funciones olvidadas de las eras y las lajas**
 
 A lo largo de las últimas décadas, muchas de las funciones tradicionales de las eras y las lajas han desaparecido o se han vuelto residuales. Estos espacios, antaño centrales en la economía agrícola de las aldeas, servían no solo para majar el cereal o secar el maíz, sino también para tratar otros productos esenciales del ciclo agrícola anual. Entre estas prácticas, hoy casi olvidadas, destacan el secado del heno de semilla (_feno de semente_), del alcacer (_ferrém_) y de las hojas o restos del maíz (_crutas do milho_).
 
