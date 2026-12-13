@@ -27,7 +27,7 @@ tags:
 ### Índice / Inhaltsverzeichnis / Table of Contents / Índice
 #### Top
 
-1. 🇵🇹 [Português  Português)
+1. 🇵🇹 [Português](#Português)
    -  **1. A eira, as lajes e os métodos de secagem**
    -  **2. Da malha tradicional às máquinas**
    -  **3. As crutas do milho: um uso menos frequente, mas significativo**
@@ -161,7 +161,7 @@ Também nas malhas havia grandes contrastes: enquanto a malha do milho (no outon
 | **Folhas da espiga**               | As folhas que envolvem diretamente a espiga (retiradas nas _cascadas_).                                                                                                                                                |
 | **Carolo** _(padrão: sabugo)_      | O eixo central do milho depois de debulhado. Na região de Viseu diz-se _carolo_, guardado em sacos para acender o lume na lareira ou no forno.                                                                         |
 | **Ir de troca**                    | Sistema tradicional de entreajuda agrícola baseado na troca de jornadas de trabalho entre vizinhos.                                                                                                                    |
-[Top  Top)
+[Top](#Top)
 
 ---
 
@@ -264,7 +264,7 @@ Als Dank für die unentgeltliche Nachbarschaftshilfe endete der Arbeitstag stets
 | **Carolo** _(Standard: sabugo)_     | Der entkörnte Strunk des Maiskolbens. In Viseu nennt man ihn _carolo_; er wurde in Säcken gesammelt und zum Anfeuern von Herd und Backofen verwendet.                                                                                                                                |
 | **Ir de troca**                     | Traditionelles System der Nachbarschaftshilfe, bei dem Arbeitstage zwischen den Bauern getauscht wurden.                                                                                                                                                                             |
 
-[Top  Top)
+[Top](#Top)
 
 ---
 ---
@@ -363,7 +363,7 @@ To reward the hard work and thank neighbors for their mutual aid, the day always
 |**Carolo** _(standard: sabugo)_|The bare corn cob after the kernels have been removed. In the Viseu region, it is called _carolo_ and was stored in sacks to be used as kindling for the hearth or oven.|
 |**Ir de troca**|Traditional system of mutual agricultural aid based on exchanging workdays among neighbors.|
 
-[Top  Top)
+[Top](#Top)
 
 ---
 ---
@@ -465,7 +465,7 @@ Para compensar el esfuerzo y agradecer la ayuda mutua entre vecinos, la jornada 
 | **Folhas da espiga**                   | Las hojas que envuelven directamente la mazorca (retiradas en las _cascadas_).                                                                                                                                                                           |
 | **Carolo** _(estándar: sabugo)_        | El corazón o zuro de la mazorca una vez desgranada. En la región de Viseu se llama _carolo_ y se guardaba en sacos para encender el fuego en la chimenea o el horno.                                                                                     |
 | **Ir de troca**                        | Sistema tradicional de ayuda mutua agrícola basado en el intercambio de jornadas de trabajo entre vecinos.                                                                                                                                               |
-[Top  Top)
+[Top](#Top)
 
 ---
 
