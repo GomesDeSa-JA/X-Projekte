@@ -2,7 +2,7 @@
  
 ### 📝 Diário de Link
 
-### 🇩🇪 Die „Homens Bons“ – Eine demokratische Entscheidung und die Diktatur der Tradition
+#### 🇩🇪 Die „Homens Bons“ – Eine demokratische Entscheidung und die Diktatur der Tradition
 
 Die Problematik der „Homens Bons“ ist keineswegs neu. Ich erinnere mich an ein Buch, das ich vor einigen Jahren gekauft habe: _Diário de Link_ von Francisco Duarte Mangas.
 
@@ -28,7 +28,7 @@ A questão que daqui resulta vai muito além de Vilarinho das Furnas: quem tem o
 
 ---
 
-### 🇪🇸 Los «Homens Bons» – Una decisión democrática y la dictadura de la tradición
+#### 🇪🇸 Los «Homens Bons» – Una decisión democrática y la dictadura de la tradición
 
 El problema de los «Homens Bons» no es, ni mucho menos, algo nuevo. Recuerdo un libro que compré hace muchos años: _Diário de Link_, de Francisco Duarte Mangas.
 

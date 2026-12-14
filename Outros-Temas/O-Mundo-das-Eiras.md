@@ -247,8 +247,6 @@ Este feno era muito diferente do feno dos lameiros: tratava‑se de um produto d
 
 </details>
 
-[Top](#Top)
-
 ---
 🇩🇪
 ### Deutsch
@@ -377,9 +375,9 @@ Dieses Heu unterschied sich deutlich vom klassischen Wiesenheu der Feuchtwiesen 
 
 </details>
 
+---
 [Top](#Top)
 
----
 ---
 🇬🇧
 ### English
@@ -505,8 +503,6 @@ This sowing allowed for two distinct harvests during the season:
 This hay was very different from traditional meadow hay (_feno dos lameiros_): it was a monoculture product, much more uniform and with less variety of plant species.
 
 </details>
-
-[Top](#Top)
 
 ---
 ---
@@ -637,10 +633,9 @@ Este heno era muy diferente del heno de los prados naturales (_lameiros_): se tr
 
 </details>
 
-[Top](#Top)
-
 ---
 
+[Top](#Top)
 ### ➢
 
 ↪ [Index](../Index.md)
