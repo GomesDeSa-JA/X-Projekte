@@ -31,8 +31,11 @@ Foto aus dem Internet **↑**
 -  **Laje:** eine große, mehr oder weniger ebene Granitfläche
 -  **Laje:** a large, more or less flat granite surface
 -  **Laje:** una gran superficie de granito más o menos plana.
----
 
+Laje **↓** a caminho do **"Convento da Fraga"**  2011
+![](Media01/20110612_Convento-da-Fraga-DSCF0412.webp)
+
+---
 ### Índice / Inhaltsverzeichnis / Table of Contents / Índice
 #### Top
 
@@ -161,7 +164,10 @@ Quando na aldeia se falava de um determinado sítio, todos sabiam exatamente de 
 * **O «Soito»:** Terrenos com solos mais secos e arenosos, onde não cresciam tantas ervas daninhas, tornando o trabalho agrícola muito mais leve e rápido.
 * **A «Moita»:** Terrenos mais altos e inclinados, onde a água da chuva escorre rapidamente e o vento bate com mais força. O solo resseca com facilidade, favorecendo vegetação rasteira e resistente, como a **giesta**. Nos recantos mais húmidos da moita crescia erva que servia de pasto para cabras, ovelhas e vacas desde o final do inverno até ao final da primavera, além de servir de espaço aberto para espalhar e secar erva ou forragens.
 
-> Correção complementar* **«A Moita»:** Tratava-se de uma área que, embora nem sempre se situasse numa elevação, não era adequada nem para a agricultura nem como pastagem no sentido estrito da palavra, e onde cresciam apenas arbustos e relva escassa, que, na maioria das vezes, secava no final da primavera. 
+> Correção complementar* **«A Moita»:** Tratava-se de uma área que, embora nem sempre se situasse numa elevação, não era adequada nem para a agricultura nem como pastagem no sentido estrito do termo, e na qual cresciam apenas arbustos ou um pequeno aglomerado de carvalhos silvestres, bem como outros arbustos altos e relva escassa, que na maioria das vezes murchava no final da primavera. A densidade dos arbustos dependia do cuidado com que os agricultores limpavam a área. 
+
+**morro:** ..., ... . 
+**cabeço:** ..., ... . 
 
 #### A entreajuda e o sistema de «ir de troca»
 
@@ -181,6 +187,18 @@ Nem todas as famílias possuíam eiras ou lajes de granito próprias. Os lavrado
 O trabalho no campo era duro, mas também marcado pelo convívio. Antigamente, durante as **sachas do milho**, as pessoas cantavam enquanto trabalhavam ao ritmo das sacholas — como o tio Manel da tia Sara, que cantava muito bem e animava os campos, uma tradição que hoje já quase não se vê.
 
 Também nas malhas havia grandes contrastes: enquanto a malha do milho (no outono, com tempo fresco e sem pó) era uma tarefa agradável e quase festiva, a malha do centeio era um verdadeiro suplício físico devido ao calor abrasador do verão, ao peso dos molhos de palha e à nuvem de pó e _praganas_ (pequenas farpas das espigas) que causavam comichão intensa na pele e na garganta.
+
+
+<details>
+<summary>©</summary>
+
+Ao contrário do milho — que tem grãos pesados, limpos e quase não faz pó —, a malha do centeio era um verdadeiro suplício físico:
+
+- **O pó e as praganas:** O centeio solta uma nuvem de poeira fina e as famosas _praganas_ (aquelas pequenas farpas das espigas) que se metem por dentro da roupa, no pescoço, nos olhos e na garganta, causando uma comichão terrível.
+- **O calor do verão:** Enquanto a malha do milho acontecia já no outono, com temperaturas mais frescas, o centeio malhava-se no pino do verão (julho ou agosto), debaixo de um sol abrasador em cima da laje ou da eira.
+- **O peso dos molhos:** Lidar com os feixes (_molhos_) de palha de centeio, atá-los e empalhar o palheiro depois de passar pela malhadeira deixava qualquer um exausto e cheio de arranhões.
+
+</details>
 
 - Para compensar o esforço e agradecer a entreajuda entre vizinhos, o dia terminava sempre com uma **merenda farta** na eira: broa de milho, presunto, chouriço, sardinhas assadas ou bacalhau, acompanhados por um bom vinho fresco da região do Dão. Nos anos 80, tornou-se também tradição servir um bom arroz com frango e cervejas frescas.
 
@@ -202,6 +220,13 @@ Também nas malhas havia grandes contrastes: enquanto a malha do milho (no outon
 | **Carolo** _(padrão: sabugo)_      | O eixo central do milho depois de debulhado. Na região de Viseu diz-se _carolo_, guardado em sacos para acender o lume na lareira ou no forno.                                                                         |
 | **Ir de troca**                    | Sistema tradicional de entreajuda agrícola baseado na troca de jornadas de trabalho entre vizinhos.                                                                                                                    |
 |                                    |                                                                                                                                                                                                                        |
+
+
+- **Eira / Laje** _(Dreschtenne / Felsplatte)_: Espaço plano de pedra ou terra batida ao ar livre, onde se secavam, malhavam e limpavam os cereais ao sol e ao vento.
+- **Mangual** _(Dreschflegel)_: Ferramenta manual tradicional do tempo dos avós, usada em ritmo coletivo sobre a eira antes da chegada das máquinas.
+- **Malhadeira** _(Dreschmaschine)_: Máquina acoplada ao trator que veio substituir o mangual, tornando a malha muito mais rápida, embora continuasse a exigir o trabalho de equipa de toda a aldeia.
+
+
 
 #### 7. **O feno de semente: um produto das terras húmidas**
 > (informações adicionais)
@@ -286,7 +311,10 @@ Wenn im Dorf von einem bestimmten Flurnamen die Rede war, wusste jeder sofort, u
 - **Der «Soito»:** Felder mit trockeneren, sandigen Böden, auf denen deutlich weniger Unkraut wuchs, sodass die Feldarbeit dort leichter von der Hand ging.
 - **Die «Moita»:** Höher gelegene, windige Flächen, auf denen das Regenwasser schnell abfließt. Der Boden trocknet dort leicht aus und begünstigt widerstandsfähige, niedrige Sträucher wie den **Ginster (_giesta_)**. In den feuchteren Senken wuchs Gras, das vom Spätwinter bis zum späten Frühjahr als Weide für Ziegen, Schafe und Kühe diente. Zudem wurden diese trockenen Anhöhen genutzt, um frisch gemähtes Gras zum Trocknen auszubreiten.
 
-> Ergänzende Korrektur* **„A Moita“:** Es handelte sich um ein Gebiet, das zwar nicht immer auf einer Anhöhe lag, aber weder für die Landwirtschaft noch als Weideland im engeren Sinne geeignet war und auf dem lediglich Sträucher und spärliches Gras wuchsen, das meist gegen Ende des Frühlings verdorrte. 
+> Ergänzende Korrektur* **„A Moita“:** Es handelte sich um ein Gebiet, das zwar nicht immer auf einer Anhöhe lag, aber weder für die Landwirtschaft noch als Weideland im engeren Sinne geeignet war und auf dem lediglich Sträucher oder eine kleine Ansammlung von Wild-Eichen sowie andere hohe Sträucher und spärliches Gras wuchsen, das meist gegen Ende des Frühlings verdorrte. Die Dichte der Sträucher hing davon ab, wie sorgfältig die Bauern das Gebiet säuberten. 
+
+**morro:** ..., ... . 
+**cabeço:** ..., ... . 
 
 ---
 #### Gegenseitige Hilfe und das System «ir de troca»
@@ -414,6 +442,11 @@ Whenever villagers mentioned a specific local area, everyone immediately knew wh
 - **«Soito»:** Plots with drier, sandier soils where fewer weeds grew, making fieldwork much easier and faster.
 - **«Moita»:** Higher, sloped ground where rainwater drains quickly and the wind blows harder. The soil dries out easily, favoring hardy, low-growing shrubs such as **broom (_giesta_)**. In the damper hollows, grass grew that served as pasture for goats, sheep, and cows from late winter until late spring. Its dry, open ground was also used for spreading out cut grass to dry.
 
+Additional correction* **‘A Moita’:** This was an area which, whilst not always situated on high ground, was unsuitable for agriculture or as pastureland in the strict sense, and on which only shrubs or a small cluster of wild oaks, as well as other tall shrubs and sparse grass, grew – grass that usually withered towards the end of spring. The density of the shrubs depended on how thoroughly the farmers cleared the area. 
+
+**morro:** ..., ... . 
+**cabeço:** ..., ... . 
+
 #### Mutual Aid and the «Ir de Troca» System
 
 Cooperation among neighbors—known in the village as working **«à base de trocas»** or **«ir de troca»** (exchanging labor)—was essential, and everyone knew how to gauge the difficulty of a task depending on the location:
@@ -539,7 +572,10 @@ Cuando en la aldea se mencionaba un paraje concreto, todos sabían exactamente d
 - **El «Soito»:** Terrenos con suelos más secos y arenosos, donde no crecían tantas malas hierbas, lo que hacía que el trabajo agrícola fuese mucho más ligero y rápido.
 - **La «Moita»:** Terrenos más altos e inclinados, donde el agua de lluvia escurre rápido y el viento azota con más fuerza. El suelo se reseca con facilidad, favoreciendo una vegetación baja y resistente como la **retama o escoba (_giesta_)**. En los rincones más húmedos crecía hierba donde pastaban cabras, ovejas y vacas desde finales del invierno hasta finales de la primavera; además, sus zonas secas servían para extender y secar la hierba recién cortada.
 
-> Corrección complementaria* **«A Moita»:** Se trataba de una zona que, aunque no siempre se encontraba en una elevación, no era apta ni para la agricultura ni como pastizal en el sentido estricto de la palabra, y en la que solo crecían arbustos y escasa hierba, que, en la mayoría de los casos, se secaba a finales de primavera. 
+> Corrección complementaria* **«A Moita»:** Se trataba de una zona que, aunque no siempre se encontraba en una elevación, no era apta ni para la agricultura ni como pastizal en sentido estricto, y en la que solo crecían matorrales o un pequeño grupo de robles silvestres, así como otros arbustos altos y hierba escasa, que solía marchitarse hacia finales de la primavera. La densidad de los matorrales dependía del esmero con el que los labradores limpiaran la zona. 
+
+**morro:** ..., ... . 
+**cabeço:** ..., ... . 
 
 ---
 #### La ayuda mutua y el sistema de «ir de troca»
