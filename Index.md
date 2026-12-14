@@ -224,7 +224,11 @@
 -  
 - 
 -  [Lima – Madrid](Outros-Temas/Lima-Madrid.md)
--  
+- 
+-  [Os bons velhos Lobos maus](Outros-Temas/Os-Bons-velhos-Lobos-maus.md)
+	-  Die guten alten bösen Wölfe
+	-  Los buenos y viejos Lobos malos
+	-  The Good Old Bad Wolves
 -  
 - 
 
