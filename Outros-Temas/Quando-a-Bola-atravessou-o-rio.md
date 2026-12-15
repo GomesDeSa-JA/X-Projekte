@@ -10,7 +10,7 @@ _Es war einmal ein Ball, der den Fluss Vouga überquerte. Von da an war nichts m
 #### Als Anfang 
 der 1970er-Jahre der „Bola“ den Fluss Vouga überquerte und in unserem Dorf ankam, veränderten sich das Leben nach der Schule und die sonntägliche Freizeitgestaltung grundlegend. Es war gewissermaßen das „Flower Power“ unseres Dorfes, das den Beginn einer neuen Ära markierte und sowohl die Freizeitgestaltung als auch die Sprache der Dorfbewohner nachhaltig revolutionierte.
 
-**Eine kleine Anmerkung vorweg:** Schon zuvor hatte es eine andere kulturelle Revolution gegeben: das Aufkommen der Akkordeonspieler und ihrer Akkordeons. Das war eine teuflische Angelegenheit! Bei den Dorffesten wurden Tanzveranstaltungen organisiert, und bei diesem „Dreh dich hierhin, dreh dich dorthin“ kamen sich Jungen und Mädchen manchmal etwas zu nahe. Daraus konnten wiederum teuflische Verführungen entstehen – sehr zum Leidwesen der katholischen Kirche, die all ihre Kräfte darauf verwendete, die Seelen zu retten, damit diese nach dem Tod das ewige Leben im Paradies erlangen konnten.
+**Eine kleine Anmerkung vorweg:** Schon zuvor hatte es eine andere kulturelle Revolution gegeben: das Aufkommen der Akkordeonspieler und ihrer Akkordeons. Das war eine teuflische Angelegenheit! Bei den Dorffesten wurden Tanzveranstaltungen organisiert, und bei diesem „Dreh dich hierhin, dreh dich dorthin“ kamen sich Jungen und Mädchen manchmal etwas zu nahe. Daraus konnten wiederum teuflische Verführungen entstehen – sehr zum Leidwesen der Gläubigsten und der katholischen Kirche, die all ihre Kräfte darauf verwendete, die Seelen zu retten, damit diese nach dem Tod das ewige Leben im Paradies erlangen konnten.
 
 Ende der 1970er-Jahre begannen sich kleine Fußballmannschaften mit fünf oder sechs Spielern zu bilden. Anfangs wurden die Spiele ohne Fußballschuhe, ohne Trikots und ohne Schiedsrichter ausgetragen.
 
@@ -30,63 +30,76 @@ Als sich der „Bola“ Anfang der 1980er-Jahre allmählich als fester Bestandte
 
 **Eine kleine historische Information:** Der Legende nach waren die beiden Heiligen – São Matias da Serra und São Matias de Vila Boa – Brüder. São Matias de Vila Boa war Landwirt, während São Matias da Serra als Holzfäller oder Zimmermann tätig war.
 
+![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF0910.webp)
+
+![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF1572.webp)
+
+![](Media01/20110612_sao-Matias-da-Serra_DSCF0633.webp)
+
 Die Kapelle von São Matias da Serra befindet sich an einem erhöhten, abgelegenen Ort mitten in der Serra und bietet einen fantastischen Panoramablick. Die Kapelle von São Matias de Vila Boa hingegen liegt ungefähr im Zentrum des Dorfes. Dort gibt es nichts, was den Blick ablenkt, sodass man sich ganz auf die Meditation konzentrieren kann.
+
+![](Media01/20110612_Sao-Matias-Googlemaps20261215.webp)
+**Google Maps-Foto ↑**
 
 Vom Ende der 1970er- bis zur Mitte der 1980er-Jahre gab es im Dorf genügend Jugendliche, um zwei Fußballmannschaften aufzustellen. Anfangs war das Wort „Futebol“ noch ein Fremdwort. Man sagte einfach „Bola“.
 
-Das veränderte auch die Sprache der Jugendlichen:
+- **Das veränderte auch die Sprache der Jugendlichen:**
 
-„Queres vir jogar bola?“ – „Willst du Fußball spielen?“
+> „Queres vir jogar bola?“ 
 
-„Quem é que tem uma bola, para irmos jogar?“ – „Wer hat einen Ball, damit wir spielen gehen können?“
+„Willst du Fußball spielen?“
 
-Die Älteren hatten dazu natürlich ihre eigenen Kommentare:
+>  „Quem é que tem uma bola, para irmos jogar?“ 
+  
+„Wer hat einen Ball, damit wir spielen gehen können?“
 
-„Olha para aquele, anda muito folgado, se viesse do trabalho não andava a correr assim.“
+- **Die Älteren hatten dazu natürlich ihre eigenen Kommentare:**
+
+>  „Olha para aquele, anda muito folgado, se viesse do trabalho não andava a correr assim.“
 
 „Schau dir den an, der hat es wohl nicht besonders eilig! Wenn er von der Arbeit käme, würde er nicht so herumlaufen.“
 
-„Para a bola estais sempre prontos, mas para o trabalho tenho que andar sempre atrás de vós.“
+> „Para a bola estais sempre prontos, mas para o trabalho tenho que andar sempre atrás de vós.“
 
 „Für den Fußball seid ihr immer bereit, aber bei der Arbeit muss ich euch ständig hinterherlaufen.“
 
-„Já vens da bola e o trabalho por fazer.“
+> „Já vens da bola e o trabalho por fazer.“
 
 „Da kommst du vom Fußball zurück, und die Arbeit ist immer noch nicht erledigt.“
 
-„Oh malandro, já vais outra vez p’ra bola.“
+> „Oh malandro, já vais outra vez p’ra bola.“
 
 „Du Nichtsnutz, willst du schon wieder zum Fußball?“
 
-„Antes de ires para a bola vais deitar comida aos animais.“
+> „Antes de ires para a bola vais deitar comida aos animais.“
 
 „Bevor du zum Fußball gehst, fütterst du erst die Tiere.“
 
-„Primeiro vamos regar o milho e depois vais para a bola.“
+> „Primeiro vamos regar o milho e depois vais para a bola.“
 
 „Zuerst bewässern wir den Mais, und danach kannst du zum Fußball gehen.“
 
-Und dann gab es noch diesen besonderen Kommentar:
+- **Und dann gab es noch diesen besonderen Kommentar:**
 
-„Hoje, a Bola é o Pai-Nosso dos jovens; em vez de irem à catequese, vão jogar bola.“
+>  „Hoje, a Bola é o Pai-Nosso dos jovens; em vez de irem à catequese, vão jogar bola.“
 
 „Heute ist der Fußball das Vaterunser der Jugend. Statt zur Katechese zu gehen, gehen sie Fußball spielen.“
 
-Dazu kamen die alltäglichen Klagen, die meistens mit einem Seufzer vorgetragen wurden:
+- **Dazu kamen die alltäglichen Klagen, die meistens mit einem Seufzer vorgetragen wurden:**
 
-„Não vos posso deixar por um momento sozinhos, mal dou meia volta ides logo para a bola.“
+> „Não vos posso deixar por um momento sozinhos, mal dou meia volta ides logo para a bola.“
 
 „Ich kann euch keine Minute allein lassen. Kaum drehe ich euch den Rücken zu, seid ihr schon wieder beim Fußball.“
 
-„Já vens da bola, para me dares cabo das botas, mas os trabalhos de casa ainda não fizeste. Depois vais com elas rotas para a escola, outras não te compro.“
+> „Já vens da bola, para me dares cabo das botas, mas os trabalhos de casa ainda não fizeste. Depois vais com elas rotas para a escola, outras não te compro.“
 
 „Da kommst du vom Fußball und hast mir schon wieder die Stiefel ruiniert, aber deine Hausaufgaben hast du noch nicht gemacht. Nachher gehst du mit kaputten Stiefeln zur Schule. Neue kaufe ich dir jedenfalls nicht!“
 
-Und dann konnte man vielleicht noch folgendes Gespräch hören:
+- **Und dann konnte man vielleicht noch folgendes Gespräch hören:**
 
-„Oh Maria, para onde vais?“
+>  „Oh Maria, para onde vais?“
 
-„Vou à feira comprar cebolo e umas couves para plantar e vou ter que comprar umas botas para o meu filho. Comprei-lhe umas há pouco tempo e ele já as estragou na Bola. Se soubesses o dinheiro que eu gasto!“
+>  „Vou à feira comprar cebolo e umas couves para plantar e vou ter que comprar umas botas para o meu filho. Comprei-lhe umas há pouco tempo e ele já as estragou na Bola. Se soubesses o dinheiro que eu gasto!“
 
 „Ach, Maria, wohin gehst du?“
 
@@ -98,7 +111,7 @@ Im August gab es Wettkämpfe zwischen den Ausgewanderten und den Daheimgeblieben
 
 Ab 1985 war Fußball ein fester Bestandteil der Freizeitgestaltung. Leider gab es inzwischen nicht mehr genügend Jugendliche, um zwei Mannschaften aufzustellen.
 
-Zum Glück bekamen die Kinder – die „rapazes“ oder „garotos“ – nicht mehr ganz so viele Sprüche und Sticheleien zu hören. Wenn man all die Bemerkungen, die man über einen Zeitraum von mehr als zehn Jahren zu hören bekam, zusammenfasst, könnte man meinen, die Kinder seien ständig gepiesackt worden. Doch verglichen mit dem heutigen Leben in den Großstädten hatten wir damals geradezu paradiesische Freiräume.
+Zum Glück bekamen die Kinder – die „rapazes“ oder „garotos“ – nicht mehr ganz so viele Sprüche und Sticheleien zu hören. Wenn man all die Bemerkungen, die man über einen Zeitraum von mehr als zehn Jahren zu hören bekam, zusammenfasst, könnte man meinen, die Kinder seien ständig gepiesackt worden. **Doch verglichen mit dem heutigen Leben in den Großstädten hatten wir damals geradezu paradiesische Freiräume.**
 
 #### Meine gedankliche Wahrnehmung
 
@@ -131,7 +144,7 @@ _Era uma vez uma bola que atravessou o rio Vouga. A partir daí, nada voltou a s
 #### Quando, 
 no início dos anos 70, a «Bola» atravessou o rio Vouga e chegou à nossa aldeia, começou a transformar profundamente a vida depois das aulas e a maneira como se ocupava os tempos livres aos domingos. Foi, por assim dizer, o «Flower Power» da aldeia, que marcou o início de uma nova era e revolucionou tanto a forma de passar os tempos livres como a própria linguagem dos habitantes.
 
-**Uma pequena nota antes de continuar:** Já anteriormente tinha acontecido outra revolução cultural: o aparecimento dos tocadores de concertina e das suas concertinas. Aquilo era uma coisa do diabo! Nas festas da aldeia organizavam-se bailes e, entre um «vira para aqui» e um «vira para ali», os rapazes e as raparigas acabavam por se aproximar demasiado. Daí podiam nascer tentações diabólicas, para grande desgosto da Igreja Católica, que empregava todos os seus esforços na salvação das almas, para que estas pudessem alcançar a vida eterna no Paraíso depois da morte.
+**Uma pequena nota antes de continuar:** Já anteriormente tinha acontecido outra revolução cultural: o aparecimento dos tocadores de concertina e das suas concertinas. Aquilo era uma coisa do diabo! Nas festas da aldeia organizavam-se bailes e, entre um «vira para aqui» e um «vira para ali», os rapazes e as raparigas acabavam por se aproximar demasiado. Daí podiam nascer tentações diabólicas, para grande desgosto dos mais devotos e da Igreja Católica, que empregava todos os seus esforços na salvação das almas, para que estas pudessem alcançar a vida eterna no Paraíso depois da morte.
 
 No final dos anos 70 começaram a formar-se pequenas equipas de futebol, com cinco ou seis jogadores. No início, os jogos realizavam-se sem chuteiras, sem camisolas e sem árbitro.
 
@@ -150,17 +163,26 @@ Quando, no início dos anos 80, a «Bola» começou a fazer parte da cultura da 
 
 **Uma pequena informação histórica:** Segundo a lenda, os dois santos – São Matias da Serra e São Matias de Vila Boa – eram irmãos. São Matias de Vila Boa era lavrador, enquanto São Matias da Serra era madeireiro ou carpinteiro.
 
+![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF0910.webp)
+
+![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF1572.webp)
+
+![](Media01/20110612_sao-Matias-da-Serra_DSCF0633.webp)
+
 A capela de São Matias da Serra situa-se num lugar elevado e isolado, no meio da serra, de onde se desfruta de uma vista panorâmica fantástica. Já a capela de São Matias de Vila Boa fica aproximadamente no centro da aldeia, num local onde nada distrai o olhar e onde se pode concentrar toda a atenção na meditação.
+
+![](Media01/20110612_Sao-Matias-Googlemaps20261215.webp)
+**Google Maps-Foto ↑**
 
 Entre o final dos anos 70 e meados dos anos 80 havia jovens suficientes na aldeia para formar duas equipas de futebol. No início, a palavra «Futebol» ainda era um estrangeirismo; dizia-se simplesmente «Bola».
 
-Isso também transformou a linguagem dos jovens:
+- **Isso também transformou a linguagem dos jovens:**
 
 «Queres vir jogar bola?»
 
 «Quem é que tem uma bola, para irmos jogar?»
 
-Os mais velhos tinham, naturalmente, os seus próprios comentários:
+- **Os mais velhos tinham, naturalmente, os seus próprios comentários:**
 
 «Olha para aquele, anda muito folgado, se viesse do trabalho não andava a correr assim.»
 
@@ -174,17 +196,17 @@ Os mais velhos tinham, naturalmente, os seus próprios comentários:
 
 «Primeiro vamos regar o milho e depois vais para a bola.»
 
-E havia ainda este comentário especial:
+- **E havia ainda este comentário especial:**
 
 «Hoje, a Bola é o Pai-Nosso dos jovens; em vez de irem à catequese, vão jogar bola.»
 
-Depois havia as queixas do dia a dia, geralmente acompanhadas de um suspiro:
+- **Depois havia as queixas do dia a dia, geralmente acompanhadas de um suspiro:**
 
 «Não vos posso deixar por um momento sozinhos, mal dou meia volta ides logo para a bola.»
 
 «Já vens da bola, para me dares cabo das botas, mas os trabalhos de casa ainda não fizeste. Depois vais com elas rotas para a escola, outras não te compro.»
 
-E talvez ainda se pudesse ouvir a seguinte conversa:
+- **E talvez ainda se pudesse ouvir a seguinte conversa:**
 
 «Oh Maria, para onde vais?»
 
@@ -196,7 +218,7 @@ Em agosto realizavam-se jogos entre os emigrantes e os que tinham ficado na terr
 
 A partir de 1985, o futebol tornou-se uma parte habitual dos tempos livres. Infelizmente, já não havia jovens suficientes para formar duas equipas.
 
-Felizmente, os miúdos – os «rapazes» ou «garotos» – deixaram de ouvir tantas bocas e provocações. Se juntarmos e resumirmos todos os comentários que se ouviam ao longo de mais de dez anos, poderíamos ficar com a impressão de que os miúdos eram constantemente atormentados. Mas, comparando com a vida atual nas grandes cidades, tínhamos então espaços de liberdade verdadeiramente paradisíacos.
+Felizmente, os miúdos – os «rapazes» ou «garotos» – deixaram de ouvir tantas bocas e provocações. Se juntarmos e resumirmos todos os comentários que se ouviam ao longo de mais de dez anos, poderíamos ficar com a impressão de que os miúdos eram constantemente atormentados. **Mas, comparando com a vida atual nas grandes cidades, tínhamos então espaços de liberdade verdadeiramente paradisíacos.**
 
 #### A minha perceção mental
 
@@ -229,7 +251,7 @@ _Érase una vez un balón que cruzó el río Vouga. A partir de entonces, nada v
 #### Cuando, 
 a principios de los años setenta, el «Bola» cruzó el río Vouga y llegó a nuestro pueblo, comenzó a transformar profundamente la vida después de las clases y la forma de disfrutar del tiempo libre los domingos. Fue, por así decirlo, el «Flower Power» del pueblo, que marcó el comienzo de una nueva era y revolucionó tanto la manera de ocupar el tiempo libre como el propio lenguaje de sus habitantes.
 
-**Una pequeña observación antes de continuar:** Ya había tenido lugar anteriormente otra revolución cultural: la aparición de los acordeonistas y sus acordeones. ¡Aquello era cosa del demonio! En las fiestas del pueblo se organizaban bailes y, entre un «gira para aquí» y un «gira para allá», los chicos y las chicas acababan acercándose demasiado. De ahí podían surgir tentaciones diabólicas, para gran disgusto de la Iglesia católica, que empleaba todos sus esfuerzos en salvar las almas para que, después de la muerte, pudieran alcanzar la vida eterna en el Paraíso.
+**Una pequeña observación antes de continuar:** Ya había tenido lugar anteriormente otra revolución cultural: la aparición de los acordeonistas y sus acordeones. ¡Aquello era cosa del demonio! En las fiestas del pueblo se organizaban bailes y, entre un «gira para aquí» y un «gira para allá», los chicos y las chicas acababan acercándose demasiado. De ahí podían surgir tentaciones diabólicas, para gran disgusto de los más creyentes  y de la Iglesia católica, que empleaba todos sus esfuerzos en salvar las almas para que, después de la muerte, pudieran alcanzar la vida eterna en el Paraíso.
 
 A finales de los años setenta comenzaron a formarse pequeños equipos de fútbol, con cinco o seis jugadores. Al principio, los partidos se organizaban sin botas de fútbol, sin camisetas y sin árbitro.
 
@@ -248,63 +270,76 @@ Cuando, a principios de los años ochenta, el «Bola» empezó a consolidarse co
 
 **Una pequeña información histórica:** Según la leyenda, los dos santos – São Matias da Serra y São Matias de Vila Boa – eran hermanos. São Matias de Vila Boa era agricultor, mientras que São Matias da Serra trabajaba como leñador o carpintero.
 
+![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF0910.webp)
+
+![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF1572.webp)
+
+![](Media01/20110612_sao-Matias-da-Serra_DSCF0633.webp)
+
 La capilla de São Matias da Serra se encuentra en un lugar elevado y apartado, en plena sierra, desde donde se disfruta de unas vistas panorámicas fantásticas. La capilla de São Matias de Vila Boa, en cambio, está aproximadamente en el centro del pueblo, en un lugar donde nada distrae la mirada y uno puede concentrarse plenamente en la meditación.
+
+![](Media01/20110612_Sao-Matias-Googlemaps20261215.webp)
+**Google Maps-Foto ↑**
 
 Desde finales de los años setenta hasta mediados de los ochenta había suficientes jóvenes en el pueblo para formar dos equipos de fútbol. Al principio, la palabra «Futebol» todavía era un extranjerismo; simplemente se decía «Bola».
 
-Esto también transformó el lenguaje de los jóvenes:
+- **Esto también transformó el lenguaje de los jóvenes:**
 
-«Queres vir jogar bola?» – «¿Quieres venir a jugar al fútbol?»
+> «Queres vir jogar bola?» – 
 
-«Quem é que tem uma bola, para irmos jogar?» – «¿Quién tiene un balón para que vayamos a jugar?»
+«¿Quieres venir a jugar al fútbol?»
 
-Los mayores, naturalmente, tenían sus propios comentarios:
+> «Quem é que tem uma bola, para irmos jogar?» 
+ 
+ «¿Quién tiene un balón para que vayamos a jugar?»
 
-«Olha para aquele, anda muito folgado, se viesse do trabalho não andava a correr assim.»
+- **Los mayores, naturalmente, tenían sus propios comentarios:**
+
+> «Olha para aquele, anda muito folgado, se viesse do trabalho não andava a correr assim.»
 
 «Mira a ese, ¡qué desocupado está! Si viniera de trabajar, no andaría corriendo así.»
 
-«Para a bola estais sempre prontos, mas para o trabalho tenho que andar sempre atrás de vós.»
+> «Para a bola estais sempre prontos, mas para o trabalho tenho que andar sempre atrás de vós.»
 
 «Para el fútbol siempre estáis dispuestos, pero para el trabajo tengo que andar siempre detrás de vosotros.»
 
-«Já vens da bola e o trabalho por fazer.»
+> «Já vens da bola e o trabalho por fazer.»
 
 «Ya vuelves del fútbol y el trabajo sigue sin hacer.»
 
-«Oh malandro, já vais outra vez p’ra bola.»
+> «Oh malandro, já vais outra vez p’ra bola.»
 
 «¡Vaya sinvergüenza! ¿Ya te vas otra vez a jugar al fútbol?»
 
-«Antes de ires para a bola vais deitar comida aos animais.»
+> «Antes de ires para a bola vais deitar comida aos animais.»
 
 «Antes de irte a jugar al fútbol, vas a dar de comer a los animales.»
 
-«Primeiro vamos regar o milho e depois vais para a bola.»
+> «Primeiro vamos regar o milho e depois vais para a bola.»
 
 «Primero vamos a regar el maíz y después podrás ir a jugar al fútbol.»
 
-Y todavía había este comentario especial:
+- **Y todavía había este comentario especial:**
 
-«Hoje, a Bola é o Pai-Nosso dos jovens; em vez de irem à catequese, vão jogar bola.»
+> «Hoje, a Bola é o Pai-Nosso dos jovens; em vez de irem à catequese, vão jogar bola.»
 
 «Hoy el fútbol es el padrenuestro de los jóvenes; en lugar de ir a catequesis, se van a jugar al fútbol.»
 
-A esto se añadían las quejas cotidianas, generalmente acompañadas de un suspiro:
+- **A esto se añadían las quejas cotidianas, generalmente acompañadas de un suspiro:**
 
-«Não vos posso deixar por um momento sozinhos, mal dou meia volta ides logo para a bola.»
+> «Não vos posso deixar por um momento sozinhos, mal dou meia volta ides logo para a bola.»
 
 «No os puedo dejar solos ni un momento. En cuanto me doy la vuelta, ya estáis otra vez jugando al fútbol.»
 
-«Já vens da bola, para me dares cabo das botas, mas os trabalhos de casa ainda não fizeste. Depois vais com elas rotas para a escola, outras não te compro.»
+> «Já vens da bola, para me dares cabo das botas, mas os trabalhos de casa ainda não fizeste. Depois vais com elas rotas para a escola, outras não te compro.»
 
 «Ya vuelves del fútbol y me has destrozado las botas otra vez, pero todavía no has hecho los deberes. Luego irás con ellas rotas a la escuela. ¡No te compro otras!»
 
-Y quizá también se podía escuchar esta conversación:
+- **Y quizá también se podía escuchar esta conversación:**
 
-«Oh Maria, para onde vais?»
+> «Oh Maria, para onde vais?»
 
-«Vou à feira comprar cebolo e umas couves para plantar e vou ter que comprar umas botas para o meu filho. Comprei-lhe umas há pouco tempo e ele já as estragou na Bola. Se soubesses o dinheiro que eu gasto!»
+> «Vou à feira comprar cebolo e umas couves para plantar e vou ter que comprar umas botas para o meu filho. Comprei-lhe umas há pouco tempo e ele já as estragou na Bola. Se soubesses o dinheiro que eu gasto!»
 
 «Oye, María, ¿adónde vas?»
 
@@ -316,13 +351,13 @@ En agosto se disputaban partidos entre los emigrantes y los que se habían queda
 
 A partir de 1985, el fútbol se convirtió en una parte habitual del tiempo libre. Por desgracia, ya no había suficientes jóvenes para formar dos equipos.
 
-Por suerte, los niños – los «rapazes» o «garotos» – dejaron de escuchar tantas pullas y provocaciones. Si reunimos y resumimos todos los comentarios que se escucharon durante más de diez años, podríamos llegar a pensar que los niños estaban siendo constantemente reprendidos. Sin embargo, comparado con la vida actual en las grandes ciudades, entonces disfrutábamos de unos espacios de libertad verdaderamente paradisíacos.
+Por suerte, los niños – los «rapazes» o «garotos» – dejaron de escuchar tantas pullas y provocaciones. Si reunimos y resumimos todos los comentarios que se escucharon durante más de diez años, podríamos llegar a pensar que los niños estaban siendo constantemente reprendidos. **Sin embargo, comparado con la vida actual en las grandes ciudades, entonces disfrutábamos de unos espacios de libertad verdaderamente paradisíacos.**
 
 #### Mi percepción mental
 
 Quiero explicar cómo interpretaban los hombres y las mujeres mayores de mi pueblo los partidos de fútbol.
 
-Para quienes no lo sepan: en un partido de fútbol, veinte hombres – a veces menos en el pueblo y, hoy en día, también mujeres – corren de un lado para otro, en zigzag, detrás de un balón. Por el camino se empujan unos a otros y, para conseguir que alguien se detenga de una vez, a veces hasta le ponen la zancadilla.
+**Para quienes no lo sepan:** en un partido de fútbol, veinte hombres – a veces menos en el pueblo y, hoy en día, también mujeres – corren de un lado para otro, en zigzag, detrás de un balón. Por el camino se empujan unos a otros y, para conseguir que alguien se detenga de una vez, a veces hasta le ponen la zancadilla.
 
 Otros dos hombres permanecen cada uno delante de una portería, en los extremos del campo, esperando ansiosamente que alguien les pase el balón a las manos. Sin embargo, muchas veces el balón acaba entrando en la portería que tienen detrás. Entonces protestan o se quedan completamente abatidos, porque algunos jugadores poco dotados e incapaces no han conseguido hacer algo que parecía tan sencillo: pasarles el balón con el pie directamente a las manos.
 
@@ -339,6 +374,7 @@ Aquel espectáculo nos convertía también a nosotros, los espectadores, en árb
 
 ---
 ---
+
 ### 🇬🇧 A Bola – Football
 
 _Once upon a time, a ball crossed the River Vouga. From that moment on, nothing was ever quite the same again._
@@ -349,7 +385,7 @@ _Once upon a time, a ball crossed the River Vouga. From that moment on, nothing 
 #### When “Bola” 
 crossed the River Vouga and arrived in our village in the early 1970s, it began to transform life after school and the way people spent their Sundays. In a way, it was the village's very own “Flower Power”, marking the beginning of a new era and revolutionising both leisure activities and the language spoken by the villagers.
 
-**A little side note before we continue:** There had already been another cultural revolution: the arrival of the accordion players and their accordions. That was the work of the devil! Dances were organised at village festivals, and with all that “turn this way, turn that way”, boys and girls sometimes ended up getting a little too close to one another. This could lead to all sorts of devilish temptations, much to the dismay of the Catholic Church, which devoted all its efforts to saving souls so that they might attain eternal life in Paradise after death.
+**A little side note before we continue:** There had already been another cultural revolution: the arrival of the accordion players and their accordions. That was the work of the devil! Dances were organised at village festivals, and with all that “turn this way, turn that way”, boys and girls sometimes ended up getting a little too close to one another. This could lead to all sorts of devilish temptations, much to the dismay of the most devout  and the Catholic Church, which devoted all its efforts to saving souls so that they might attain eternal life in Paradise after death.
 
 Towards the end of the 1970s, small football teams of five or six players began to form. At first, matches were played without football boots, without shirts and without referees.
 
@@ -368,63 +404,72 @@ As “Bola” gradually became an established part of village culture in the ear
 
 **A little historical information:** According to local legend, the two saints – São Matias da Serra and São Matias de Vila Boa – were brothers. São Matias de Vila Boa was a farmer, while São Matias da Serra was a lumberjack or carpenter.
 
+![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF0910.webp)
+
+![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF1572.webp)
+
+![](Media01/20110612_sao-Matias-da-Serra_DSCF0633.webp)
+
 The chapel of São Matias da Serra stands on a remote, elevated spot in the middle of the Serra, offering a fantastic panoramic view. The chapel of São Matias de Vila Boa, on the other hand, is situated roughly in the centre of the village, where nothing distracts the eye and one can concentrate fully on meditation.
+
+![](Media01/20110612_Sao-Matias-Googlemaps20261215.webp)
+**Google Maps-Foto ↑**
 
 From the late 1970s to the mid-1980s, there were enough young people in the village to form two football teams. At first, the word “Futebol” was still a foreign expression. We simply called it “Bola”.
 
-This also changed the language of the youngsters:
+- **This also changed the language of the youngsters:**
 
-“Queres vir jogar bola?” – “Do you want to come and play football?”
+>  “Queres vir jogar bola?” – “Do you want to come and play football?”
 
-“Quem é que tem uma bola, para irmos jogar?” – “Has anyone got a ball so we can go and play?”
+>  “Quem é que tem uma bola, para irmos jogar?” – “Has anyone got a ball so we can go and play?”
 
-The older generation, naturally, had its own comments:
+- **The older generation, naturally, had its own comments:**
 
-“Olha para aquele, anda muito folgado, se viesse do trabalho não andava a correr assim.”
+>  “Olha para aquele, anda muito folgado, se viesse do trabalho não andava a correr assim.”
 
 “Look at him, he's got far too much energy to spare! If he'd just come home from work, he wouldn't be running around like that.”
 
-“Para a bola estais sempre prontos, mas para o trabalho tenho que andar sempre atrás de vós.”
+>  “Para a bola estais sempre prontos, mas para o trabalho tenho que andar sempre atrás de vós.”
 
 “You're always ready to play football, but when it comes to work, I have to keep chasing after you.”
 
-“Já vens da bola e o trabalho por fazer.”
+>  “Já vens da bola e o trabalho por fazer.”
 
 “You're back from football, and the work still hasn't been done.”
 
-“Oh malandro, já vais outra vez p’ra bola.”
+>  “Oh malandro, já vais outra vez p’ra bola.”
 
 “You little rascal, off to play football again already?”
 
-“Antes de ires para a bola vais deitar comida aos animais.”
+>  “Antes de ires para a bola vais deitar comida aos animais.”
 
 “Before you go and play football, you can feed the animals.”
 
-“Primeiro vamos regar o milho e depois vais para a bola.”
+>  “Primeiro vamos regar o milho e depois vais para a bola.”
 
 “First we'll water the maize, and then you can go and play football.”
 
 And there was also this particular comment:
 
-“Hoje, a Bola é o Pai-Nosso dos jovens; em vez de irem à catequese, vão jogar bola.”
+>  “Hoje, a Bola é o Pai-Nosso dos jovens; em vez de irem à catequese, vão jogar bola.”
 
 “Nowadays, football is the young people's Lord's Prayer. Instead of going to catechism, they go off to play football.”
 
 Then there were the everyday complaints, usually delivered with a sigh:
 
-“Não vos posso deixar por um momento sozinhos, mal dou meia volta ides logo para a bola.”
+>  “Não vos posso deixar por um momento sozinhos, mal dou meia volta ides logo para a bola.”
 
 “I can't leave you on your own for a moment. The second I turn my back, you're off playing football again.”
 
-“Já vens da bola, para me dares cabo das botas, mas os trabalhos de casa ainda não fizeste. Depois vais com elas rotas para a escola, outras não te compro.”
+>  “Já vens da bola, para me dares cabo das botas, mas os trabalhos de casa ainda não fizeste. Depois vais com elas rotas para a escola, outras não te compro.”
 
 “You're back from football and you've ruined your boots again, yet you still haven't done your homework. You'll have to go to school in those worn-out boots. I'm not buying you another pair!”
 
 And perhaps you might also have overheard the following conversation:
 
-“Oh Maria, para onde vais?”
+>  “Oh Maria, para onde vais?”
 
-“Vou à feira comprar cebolo e umas couves para plantar e vou ter que comprar umas botas para o meu filho. Comprei-lhe umas há pouco tempo e ele já as estragou na Bola. Se soubesses o dinheiro que eu gasto!”
+>  “Vou à feira comprar cebolo e umas couves para plantar e vou ter que comprar umas botas para o meu filho. Comprei-lhe umas há pouco tempo e ele já as estragou na Bola. Se soubesses o dinheiro que eu gasto!”
 
 “Maria, where are you off to?”
 
@@ -436,7 +481,7 @@ In August, matches were held between the emigrants and those who had stayed behi
 
 From 1985 onwards, football had become a regular part of leisure time. Unfortunately, there were no longer enough youngsters to put together two teams.
 
-Fortunately, the children – the “rapazes” or “garotos” – no longer had to put up with quite so many remarks and taunts. If we condensed all the comments heard over a period of more than ten years into a single account, one might get the impression that the children were constantly being picked on. But compared with life in today's big cities, we enjoyed almost paradisiacal freedom back then.
+Fortunately, the children – the “rapazes” or “garotos” – no longer had to put up with quite so many remarks and taunts. If we condensed all the comments heard over a period of more than ten years into a single account, one might get the impression that the children were constantly being picked on. **But compared with life in today's big cities, we enjoyed almost paradisiacal freedom back then.**
 
 #### My mental picture
 
