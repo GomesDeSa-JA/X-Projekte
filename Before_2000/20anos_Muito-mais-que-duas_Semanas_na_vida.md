@@ -285,24 +285,15 @@ Partimos de manhã para visitar o Sr. Pinto — ou, melhor dizendo, para o procu
 [Top](#Top)
 ### 5.
 
-
-### **infos:**
-
-#### Münster (NRW)
-
-![](../Before_1980/media/Muenster-Roxeler-Strasse340-Oxfort-Kasern1.webp)
-
-- **🇵🇹  Naquela altura, a região de Münster (Renânia do Norte-Vestefália) era a zona de ocupação militar britânica**
-
-- **🇩🇪 Zu jener Zeit war die Region Münster (Nordrhein-Westfalen) Teil der britischen **
-„Britische Militärpräsenz“
-
+### **infos:** Münster (NRW)
 
 
 ![](../Before_1980/media/1972-1979-Penso-que-o-Sr-Pinto-esta-no-meio.webp)
 > **Penso** que o Senhor Pinto é o que está no meio.
 
 ---
+
+![](../Before_1980/media/Muenster-Roxeler-Strasse340-Oxfort-Kasern1.webp)
 
 #### 🇩🇪 Die „Britische Militärpräsenz“
 
