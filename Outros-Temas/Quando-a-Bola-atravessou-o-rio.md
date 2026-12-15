@@ -43,6 +43,10 @@ Die Kapelle von São Matias da Serra befindet sich an einem erhöhten, abgelegen
 
 Vom Ende der 1970er- bis zur Mitte der 1980er-Jahre gab es im Dorf genügend Jugendliche, um zwei Fußballmannschaften aufzustellen. Anfangs war das Wort „Futebol“ noch ein Fremdwort. Man sagte einfach „Bola“.
 
+**Weitere Informationen:**  *Ich glaube, dass einige Jugendliche aus dem Nachbardorf Veiga zu den Mannschaften gehörten.*
+
+---
+
 - **Das veränderte auch die Sprache der Jugendlichen:**
 
 > „Queres vir jogar bola?“ 
@@ -176,6 +180,10 @@ A capela de São Matias da Serra situa-se num lugar elevado e isolado, no meio d
 
 Entre o final dos anos 70 e meados dos anos 80 havia jovens suficientes na aldeia para formar duas equipas de futebol. No início, a palavra «Futebol» ainda era um estrangeirismo; dizia-se simplesmente «Bola».
 
+**Informações adicionais:**  *Creio que alguns jovens da aldeia vizinha de Veiga faziam parte das equipas.*
+
+---
+
 - **Isso também transformou a linguagem dos jovens:**
 
 «Queres vir jogar bola?»
@@ -282,6 +290,10 @@ La capilla de São Matias da Serra se encuentra en un lugar elevado y apartado, 
 **Google Maps-Foto ↑**
 
 Desde finales de los años setenta hasta mediados de los ochenta había suficientes jóvenes en el pueblo para formar dos equipos de fútbol. Al principio, la palabra «Futebol» todavía era un extranjerismo; simplemente se decía «Bola».
+
+**Información adicional:**  *Creo que algunos jóvenes del pueblo vecino de Veiga formaban parte de los equipos.*
+
+---
 
 - **Esto también transformó el lenguaje de los jóvenes:**
 
@@ -417,6 +429,10 @@ The chapel of São Matias da Serra stands on a remote, elevated spot in the midd
 
 From the late 1970s to the mid-1980s, there were enough young people in the village to form two football teams. At first, the word “Futebol” was still a foreign expression. We simply called it “Bola”.
 
+**Additional information:**  *I believe that some young people from the neighbouring village of Veiga were part of the teams.*
+
+---
+
 - **This also changed the language of the youngsters:**
 
 >  “Queres vir jogar bola?” – “Do you want to come and play football?”
@@ -500,7 +516,6 @@ Other players, meanwhile, have a go at the person who put the ball in the net, b
 This spectacle also turned us spectators into referees. We were the ones who decided whether a collision was actually a foul, whether it deserved a penalty or even a red card. And that, precisely, was how we too became part of the game.
 
 </details>
-
 
 ---
 

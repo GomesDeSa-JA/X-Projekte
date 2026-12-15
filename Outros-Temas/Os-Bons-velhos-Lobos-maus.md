@@ -12,7 +12,8 @@ _– als die Welt noch in Ordnung war und die Wälder noch Schauplatz schauriger
 <details>
 <summary>🐺</summary>
  
-Als ich klein war, erzählte man mir Geschichten über die bösen Wölfe. Eine davon handelte von einem jungen Mann aus Vila Boa, der nachts seine Freundin in Aldeia Nova besuchen wollte. Nicht weit vom alten Forsthaus entfernt, mitten in der „Serra“, wurde er von Wölfen umzingelt und suchte Zuflucht an einem großen Felsen (_Penedo_). Doch offenbar konnte er auch dort nicht entkommen.
+#### Als ich klein war, 
+erzählte man mir Geschichten über die bösen Wölfe. Eine davon handelte von einem jungen Mann aus Vila Boa, der nachts seine Freundin in Aldeia Nova besuchen wollte. Nicht weit vom alten Forsthaus entfernt, mitten in der „Serra“, wurde er von Wölfen umzingelt und suchte Zuflucht an einem großen Felsen (_Penedo_). Doch offenbar konnte er auch dort nicht entkommen.
 
 Ich erinnere mich nicht mehr genau daran, wie die Geschichte im Einzelnen weiterging. Wenn ich mich recht entsinne, läutete man die Glocken, als man das Verschwinden des jungen Mannes bemerkte. Doch als die Leute schließlich bei jenem Felsen eintrafen, war es bereits zu spät. Ich glaube, seit jener Zeit ist dieser Felsen als „Penedo do Sino“ bekannt.
 
@@ -56,7 +57,8 @@ Dieses Bild hat sich mir genauso tief ins Gedächtnis eingebrannt wie das der wo
 <details>
 <summary>🐺</summary>
 
-Quando era pequeno, contavam-me histórias sobre os lobos maus. Uma delas era sobre um rapaz de Vila Boa que, durante a noite, queria ir visitar a namorada à Aldeia Nova. Não muito longe da antiga casa do guarda-florestal, já no meio da «Serra», foi cercado por lobos e procurou refúgio junto a um penedo. Mas, aparentemente, nem ali conseguiu escapar.
+#### Quando era pequeno, 
+contavam-me histórias sobre os lobos maus. Uma delas era sobre um rapaz de Vila Boa que, durante a noite, queria ir visitar a namorada à Aldeia Nova. Não muito longe da antiga casa do guarda-florestal, já no meio da «Serra», foi cercado por lobos e procurou refúgio junto a um penedo. Mas, aparentemente, nem ali conseguiu escapar.
 
 Já não me lembro exatamente de como a história se desenrolava. Se bem me recordo, tocaram os sinos quando deram pela falta do rapaz. Mas, quando as pessoas chegaram junto daquele penedo, já era tarde demais. Creio que, desde então, aquele penedo passou a ser conhecido por «Penedo do Sino».
 
@@ -99,7 +101,8 @@ _– cuando el mundo aún estaba en orden y los bosques todavía eran escenario 
 <details>
 <summary>🐺</summary>
 
-Cuando era pequeño, me contaban historias sobre los lobos malos. Una de ellas trataba sobre un joven de Vila Boa que, durante la noche, quería ir a visitar a su novia a Aldeia Nova. No muy lejos de la antigua casa del guarda forestal, ya en medio de la «Serra», fue rodeado por lobos y buscó refugio junto a un peñasco (_penedo_). Pero, al parecer, ni siquiera allí logró escapar.
+#### Cuando era pequeño, 
+me contaban historias sobre los lobos malos. Una de ellas trataba sobre un joven de Vila Boa que, durante la noche, quería ir a visitar a su novia a Aldeia Nova. No muy lejos de la antigua casa del guarda forestal, ya en medio de la «Serra», fue rodeado por lobos y buscó refugio junto a un peñasco (_penedo_). Pero, al parecer, ni siquiera allí logró escapar.
 
 Ya no recuerdo exactamente cómo se desarrollaba la historia. Si mal no recuerdo, tocaron las campanas cuando echaron en falta al muchacho. Pero cuando la gente llegó junto a aquel peñasco, ya era demasiado tarde. Creo que, desde entonces, aquella roca pasó a conocerse como «Penedo do Sino».
 
@@ -143,7 +146,8 @@ _– when the world was still in order and the forests were still the setting fo
 <details>
 <summary>🐺</summary>
 
-When I was little, people used to tell me stories about the big bad wolves. One of them was about a young man from Vila Boa who wanted to visit his girlfriend in Aldeia Nova at night. Not far from the old forest ranger’s house, already deep in the “Serra,” he was surrounded by wolves and sought shelter beside a large boulder (_penedo_). Apparently, not even there was he able to escape.
+#### When I was little, 
+people used to tell me stories about the big bad wolves. One of them was about a young man from Vila Boa who wanted to visit his girlfriend in Aldeia Nova at night. Not far from the old forest ranger’s house, already deep in the “Serra,” he was surrounded by wolves and sought shelter beside a large boulder (_penedo_). Apparently, not even there was he able to escape.
 
 I no longer remember the exact details of how the story unfolded. If I recall correctly, they rang the church bells when they noticed the young man was missing. Yet when the villagers finally reached that boulder, it was already too late. I believe that ever since then, that rock has been known as “Penedo do Sino.”
 

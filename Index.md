@@ -81,8 +81,6 @@
 >- Links internos que não funcionam no GitHub
 >- Enlaces internos que no funcionan en GitHub
 
-
-
 ##### [Os Caminhos](Camino-del-Salvador/Os_Caminhos.md)
 
 - ↪ [A-Promessa-Herdada](A-Promessa-Herdada.md)

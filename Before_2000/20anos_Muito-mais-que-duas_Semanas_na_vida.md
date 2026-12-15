@@ -4,7 +4,20 @@
 
 > ⚠️ Viele Themen, die ich noch vervollständigen, neu strukturieren und unterteilen werde.
 
-## 🇵🇹 20 anos 
+#### Top
+
+1. [20 anos](#1.)
+2. ["Tio" Agostinho](#2.)
+3. [xxx](#3.)
+4. [xxx](#4.)
+5. [xxx](#5.)
+6. [xxx](#6.)
+7. [xxx](#7.)
+
+---
+
+### 1.
+#### 🇵🇹 20 anos 
 
 Durante cerca de 20 anos, falavam sempre em visitar Portugal, mas como não dominavam a língua e, nas aldeias rurais, praticamente não havia infraestruturas turísticas, o dia em que pudessem fazê-lo simplesmente nunca chegou.
 Um dia, elaborei um plano juntamente com eles e garanti que o levassem a cabo.
@@ -19,10 +32,13 @@ Etwa 20 Jahre lang sprachen sie immer davon, Portugal zu besuchen, aber da sie d
 
 Eines Tages habe ich gemeinsam mit ihnen einen Plan ausgearbeitet und dafür gesorgt, dass sie ihn auch umsetzten.
 
-###  O «Tio» Agostinho
+---
 
-<details>
-<summary>Eu vivi e fui testemunha deste mundo</summary>
+[Top](#Top)
+### 2.
+####  O «Tio» Agostinho
+
+Eu vivi e fui testemunha deste mundo
 
 **..., ... .**
 
@@ -64,7 +80,7 @@ Früher wurde im Portugiesischen auch der Begriff „alcatrão“ für Asphalt v
 Als mein Vater endgültig nach Portugal zurückkehrte, war er fest entschlossen, diese Tradition weiterzuführen. Schließlich gab er aber doch nach, denn mit einem Traktor war vieles bequemer.
 
 ---
-
+[Top](#Top)
 #### 🇵🇹 A eletricidade chegou antes do alcatrão
 
 Eu vivi este mundo e fui testemunha dele.
@@ -85,6 +101,8 @@ Chegou mesmo a fazer alguns fretes, transportando os postes de eletricidade no s
 
 Só quem conheceu, nos anos 80, a estrada que vai de Vila Boa a Fraga e que, daí, continua para Pinheiro ou Senhor dos Caminhos consegue imaginar como seria o caminho entre Decermilo e Vila Boa naquela época.
 
+
+
 Quem carregava os reboques "até ao topo, alto " até cima com pinheiros, lenha ou feno tinha de conduzir muito devagar, devido às inclinações e ao piso irregular. Os buracos, os sulcos e as poças de lama, provocados pela passagem dos tratores e dos carros de gado, tornavam os caminhos particularmente difíceis, sobretudo quando chovia.
 
 Nos anos 80, acontecia, de vez em quando, um ou outro reboque de trator, carregado até ao limite, tombar quando uma das rodas entrava num buraco ou num sulco formado pela chuva. Ora transportava feno, ora palha ou mato. Por vezes, também acontecia porque, depois de um dia de trabalho extenuante, havia vontade de chegar rapidamente a casa e não se tinha o cuidado de reduzir a velocidade a tempo.
@@ -101,6 +119,9 @@ Quando o meu pai regressou definitivamente a Portugal, estava firmemente decidid
 
 ----
 
+![](media01/20110618_DSCF1740.webp)
+
+[Top](#Top)
 #### 🇪🇸 La electricidad llegó antes que el asfalto
 
 Viví aquel mundo y fui testigo de él.
@@ -137,6 +158,9 @@ Cuando mi padre regresó definitivamente a Portugal, estaba firmemente decidido 
 
 ---
 
+![](media01/20110618_DSCF1387.webp)
+
+[Top](#Top)
 #### 🇬🇧 Electricity arrived before the tarmac
 
 I lived through that world and witnessed it firsthand.
@@ -181,16 +205,21 @@ Gerade der Gegensatz zwischen der Ankunft der Elektrizität und dem späteren As
 
 **..., ... .** 
 
-</details>
 
 ---
-### Expo98
+
+---
+[Top](#Top)
+### 3.
+#### Expo98
 
 **..., ... .**  
 
 **..., ... .**
 
 ---
+[Top](#Top)
+### 4.
 ### 🇵🇹 «Acidente ferroviário de Eschede»
 
 Quando?
@@ -239,6 +268,12 @@ Partimos de manhã para visitar o Sr. Pinto — ou, melhor dizendo, para o procu
 
 **..., ... .** 
 
+
+---
+[Top](#Top)
+### 5.
+
+
 ### **infos:**
 
 #### Münster (NRW)
@@ -253,6 +288,8 @@ Partimos de manhã para visitar o Sr. Pinto — ou, melhor dizendo, para o procu
 
 > **Penso** que o Senhor Pinto é o que está no meio.
 
+[Top](#Top)
+### 6.
 #### 🇵🇹 A Caserna de Oxford em Münster (NRW)
 
 ![](../Before_1980/media/Oxford-Kaserne3.webp)
@@ -278,6 +315,11 @@ O meu pai recebeu, de 1999 a dezembro de 2025, uma pensão da Alemanha no valor 
 Como dispunha de poupanças e possuía uma casa em Portugal, isso já era suficiente para cobrir as despesas de subsistência de duas pessoas (e, além disso, o apoio temporal das despesa basicas  de mais uma ou duas pessoas). A partir de 2007, as poupanças começaram a diminuir devido a doenças, mas, graças a duas pensões a partir de 2010, voltaram a ser suficientes para cobrir as despesas de subsistência.
 
 ---
+
+
+[Top](#Top)
+### 7.
+
 ### Razão porque é que eu em 2022  queria no inicio arrendar um canto para viver e depois comprar um palhal pequeno e renova-lo.
 
 #### **Informações sobre a(s) casa(s)**

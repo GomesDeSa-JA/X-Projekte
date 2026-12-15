@@ -187,7 +187,7 @@ A truly white and open city with good train and bus connections to Lisbon and Gu
 See: 
 - **Markina-Xemein – Elexalde Mendata:** A Day That Stayed With Me [the old days](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/04_Camino-del-Norte_2018-X/Etappe-05_Markina-Xemein_Elexalde-Mendata.md)
 or
-- **"Tio" Agostinho :**  [20 anos Muito mais que duas Semanas na vida](Before_2000/20anos_Muito-mais-que-duas_Semanas_na_vida.md)
+- **"Tio" Agostinho :**  [20 anos Muito mais que duas Semanas na vida](../Before_2000/20anos_Muito-mais-que-duas_Semanas_na_vida.md)
 
 ![](media-0/20220515-141723.webp)
 
