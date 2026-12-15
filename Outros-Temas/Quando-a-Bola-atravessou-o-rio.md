@@ -119,7 +119,7 @@ Ich möchte erklären, wie die älteren Frauen und Männer meines Dorfes die Fu�
 
 Für diejenigen, die es nicht wissen: Bei einem Fußballspiel rennen zwanzig Männer – im Dorf manchmal auch weniger, heute übrigens auch Frauen – kreuz und quer, im Zickzack, einem Ball hinterher. Dabei rempeln sie sich gegenseitig an, und damit endlich einer stehen bleibt, wird ihm gelegentlich auch ein Bein gestellt.
 
-Zwei weitere Männer stehen jeweils vor einem Kasten an einem Ende des Spielfeldes und warten sehnsüchtig darauf, dass ihnen jemand den Ball in die Hände spielt. Oft landet der Ball allerdings im Netz hinter ihnen. Dann beschweren sie sich oder sind völlig niedergeschlagen, weil es einige wenig begabte und unfähige Mitspieler nicht geschafft haben, ihnen den Ball mit dem Fuß direkt in die Hände zu spielen.
+Zwei weitere Männer stehen jeweils vor einem Kasten an einem Ende des Spielfeldes und warten sehnsüchtig darauf, dass ihnen jemand den Ball in die Hände spielt. Oft landet der Ball allerdings im Netz hinter ihnen. Dann beschweren sie sich oder sind völlig niedergeschlagen, weil es einige wenig begabte und unfähige Gegenspieler nicht geschafft haben, ihnen den Ball mit dem Fuß direkt in die Hände zu spielen.
 
 Andere Spieler wiederum schimpfen mit demjenigen, der den Ball im Netz versenkt hat, weil angeblich Abseits vorlag. Und so etwas macht man schließlich nicht!
 
@@ -226,7 +226,7 @@ Quero explicar como as mulheres e os homens mais velhos da minha aldeia observav
 
 Para quem não sabe: num jogo de futebol, vinte homens – por vezes menos, na aldeia, e hoje também mulheres – correm de um lado para o outro, em ziguezague, atrás de uma bola. Pelo caminho, empurram-se uns aos outros e, para que alguém finalmente pare, às vezes até lhe passam uma rasteira.
 
-Outros dois homens ficam, cada um, diante de uma baliza, numa das extremidades do campo, à espera, cheios de esperança, que alguém lhes passe a bola para as mãos. Muitas vezes, porém, a bola acaba por entrar na baliza atrás deles. Nessa altura, protestam ou ficam completamente desanimados, porque alguns jogadores pouco dotados e incapazes não conseguiram fazer aquilo que parecia tão simples: passar-lhes a bola com os pés diretamente para as mãos.
+Outros dois homens ficam, cada um, diante de uma baliza, numa das extremidades do campo, à espera, cheios de esperança, que alguém lhes passe a bola para as mãos. Muitas vezes, porém, a bola acaba por entrar na baliza atrás deles. Nessa altura, protestam ou ficam completamente desanimados, porque alguns Jogadores adversários pouco dotados e incapazes não conseguiram fazer aquilo que parecia tão simples: passar-lhes a bola com os pés diretamente para as mãos.
 
 Outros jogadores, por sua vez, ralham com aquele que meteu a bola na baliza, porque, alegadamente, estava fora de jogo. E isso não se faz!
 
@@ -359,7 +359,7 @@ Quiero explicar cómo interpretaban los hombres y las mujeres mayores de mi pueb
 
 **Para quienes no lo sepan:** en un partido de fútbol, veinte hombres – a veces menos en el pueblo y, hoy en día, también mujeres – corren de un lado para otro, en zigzag, detrás de un balón. Por el camino se empujan unos a otros y, para conseguir que alguien se detenga de una vez, a veces hasta le ponen la zancadilla.
 
-Otros dos hombres permanecen cada uno delante de una portería, en los extremos del campo, esperando ansiosamente que alguien les pase el balón a las manos. Sin embargo, muchas veces el balón acaba entrando en la portería que tienen detrás. Entonces protestan o se quedan completamente abatidos, porque algunos jugadores poco dotados e incapaces no han conseguido hacer algo que parecía tan sencillo: pasarles el balón con el pie directamente a las manos.
+Otros dos hombres permanecen cada uno delante de una portería, en los extremos del campo, esperando ansiosamente que alguien les pase el balón a las manos. Sin embargo, muchas veces el balón acaba entrando en la portería que tienen detrás. Entonces protestan o se quedan completamente abatidos, porque algunos Jugadores rivales poco dotados e incapaces no han conseguido hacer algo que parecía tan sencillo: pasarles el balón con el pie directamente a las manos.
 
 Otros jugadores, por su parte, riñen al que ha metido el balón en la red, porque supuestamente estaba en fuera de juego. ¡Y eso no se hace!
 
@@ -489,7 +489,7 @@ I would like to explain how the older men and women in my village viewed and int
 
 For those who may not know: in a football match, twenty men – sometimes fewer in the village, and nowadays women too – run back and forth, zigzagging after a ball. Along the way, they bump into one another, and occasionally someone even trips another player up just to make sure that somebody finally comes to a stop.
 
-Two more men stand in front of a goal at either end of the pitch, eagerly waiting for someone to pass the ball into their hands. More often than not, however, the ball ends up in the net behind them. At that point, they complain or look utterly dejected because some rather untalented and incapable players have failed to do something that ought to be quite simple: kick the ball straight into their hands.
+Two more men stand in front of a goal at either end of the pitch, eagerly waiting for someone to pass the ball into their hands. More often than not, however, the ball ends up in the net behind them. At that point, they complain or look utterly dejected because some rather untalented and incapable Opposing players have failed to do something that ought to be quite simple: kick the ball straight into their hands.
 
 Other players, meanwhile, have a go at the person who put the ball in the net, because apparently there was an offside. And that simply isn't allowed!
 
