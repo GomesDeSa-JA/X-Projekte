@@ -14,7 +14,7 @@
 	-  [🇬🇧 Electricity arrived before the tarmac](#GB)
 3. [Expo98](#3)
 4. [🇵🇹 «Acidente ferroviário de Eschede»](#4)
-5. [Münster (NRW)](#5)
+5. [🇬🇧  🇪🇸  🇵🇹  🇩🇪 Münster (NRW)](#5)
 6. [🇵🇹 A Caserna de Oxford em Münster (NRW)](#6)
 7. [🇵🇹 A casa à esquerda](#7)
 8. [🇵🇹 A casa à direita](#8)
