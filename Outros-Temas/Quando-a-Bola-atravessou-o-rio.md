@@ -7,17 +7,24 @@ _Es war einmal ein Ball, der den Fluss Vouga überquerte. Von da an war nichts m
 <details>
 <summary>©</summary>
 
-Als Anfang der 1970er-Jahre der „Bola“ den Fluss Vouga überquerte und in unserem Dorf ankam, veränderten sich das Leben nach der Schule und die sonntägliche Freizeitgestaltung grundlegend. Es war gewissermaßen das „Flower Power“ unseres Dorfes, das den Beginn einer neuen Ära markierte und sowohl die Freizeitgestaltung als auch die Sprache der Dorfbewohner nachhaltig revolutionierte.
+#### Als Anfang 
+der 1970er-Jahre der „Bola“ den Fluss Vouga überquerte und in unserem Dorf ankam, veränderten sich das Leben nach der Schule und die sonntägliche Freizeitgestaltung grundlegend. Es war gewissermaßen das „Flower Power“ unseres Dorfes, das den Beginn einer neuen Ära markierte und sowohl die Freizeitgestaltung als auch die Sprache der Dorfbewohner nachhaltig revolutionierte.
 
 **Eine kleine Anmerkung vorweg:** Schon zuvor hatte es eine andere kulturelle Revolution gegeben: das Aufkommen der Akkordeonspieler und ihrer Akkordeons. Das war eine teuflische Angelegenheit! Bei den Dorffesten wurden Tanzveranstaltungen organisiert, und bei diesem „Dreh dich hierhin, dreh dich dorthin“ kamen sich Jungen und Mädchen manchmal etwas zu nahe. Daraus konnten wiederum teuflische Verführungen entstehen – sehr zum Leidwesen der katholischen Kirche, die all ihre Kräfte darauf verwendete, die Seelen zu retten, damit diese nach dem Tod das ewige Leben im Paradies erlangen konnten.
 
 Ende der 1970er-Jahre begannen sich kleine Fußballmannschaften mit fünf oder sechs Spielern zu bilden. Anfangs wurden die Spiele ohne Fußballschuhe, ohne Trikots und ohne Schiedsrichter ausgetragen.
 
+![](Media01/20110524_Escola-de-Cima_DSCF2268.webp)
+
 Wir spielten zunächst auf den Pausenhöfen der beiden Schulen, der „Escola de Cima“ und der „Escola de Baixo“. Es waren relativ  große Flächen, umgeben von ein bis zwei Meter hohen Mauern. Für uns Jugendliche waren sie frei zugänglich, selbst wenn die Tore geschlossen waren. Wenn wir dort spielten und der Ball über die Mauer flog, benutzten wir nicht unbedingt den Eingang, sondern kletterten kurzerhand darüber, um ihn zurückzuholen.
+
+![](Media01/20110524_Escola-de-Baixo_DSCF2266.webp)
+> Das Gras hat sich, auch wenn es spärlich ist, ausgebreitet. Zu meiner Zeit wäre so etwas nicht passiert.
+
 
 Weitere Spielplätze waren der Lameiro hinter der Kapelle von São Matias oder eine brachliegende Wiese. Letzteres geschah nicht immer zur Freude der Bauern, denn obwohl das Land eher karg war, wollten sie es im Frühjahr schließlich doch als Weidefläche für ihre Tiere nutzen.
 
-Auch das führte zu Konflikten: Das Grundstück hinter der Kapelle von São Matias wurde nämlich jedes Jahr als Weideland verpachtet, und die Einnahmen daraus standen der Kapelle zu.
+**Auch das führte zu Konflikten:** Das Grundstück hinter der Kapelle von São Matias wurde nämlich jedes Jahr als Weideland verpachtet, und die Einnahmen daraus standen der Kapelle zu.
 
 Als sich der „Bola“ Anfang der 1980er-Jahre allmählich als fester Bestandteil der Dorfkultur etablierte, begann die Diskussion darüber, wo ein richtiges Fußballfeld angelegt werden sollte. Schließlich wurde es am Dorfrand errichtet, mit Blick auf São Matias da Serra, das zur Nachbargemeinde Veiga gehört.
 
@@ -103,7 +110,7 @@ Zwei weitere Männer stehen jeweils vor einem Kasten an einem Ende des Spielfeld
 
 Andere Spieler wiederum schimpfen mit demjenigen, der den Ball im Netz versenkt hat, weil angeblich Abseits vorlag. Und so etwas macht man schließlich nicht!
 
-Genau dieses chaotische Treiben war es, was die Urgroßmütter und Urgroßväter nicht verstehen konnten.
+**Genau dieses chaotische Treiben war es, was die Urgroßmütter und Urgroßväter nicht verstehen konnten.**
 
 **Mein Kommentar:** Ihnen wollte sich auch nicht erschließen, dass das Verhaken der Beine, das Stoßen und das Gerangel beinahe einem heiligen Ritual glichen – einem unverzichtbaren Sakrament des Spiels.
 
@@ -112,6 +119,8 @@ Dieses Schauspiel verwandelte uns Zuschauer gleichzeitig in Schiedsrichter. Wir 
 </details>
 
 ---
+---
+
 ###  🇵🇹  A Bola – O Futebol
 
 _Era uma vez uma bola que atravessou o rio Vouga. A partir daí, nada voltou a ser como dantes._
@@ -126,7 +135,12 @@ no início dos anos 70, a «Bola» atravessou o rio Vouga e chegou à nossa alde
 
 No final dos anos 70 começaram a formar-se pequenas equipas de futebol, com cinco ou seis jogadores. No início, os jogos realizavam-se sem chuteiras, sem camisolas e sem árbitro.
 
+![](Media01/20110524_Escola-de-Cima_DSCF2268.webp)
+
 Começámos por jogar nos recreios das duas escolas, a «Escola de Cima» e a «Escola de Baixo». Eram espaços relativamente grandes, rodeados por muros com um ou dois metros de altura. Para nós, jovens, estavam praticamente sempre acessíveis, mesmo quando os portões se encontravam fechados. Quando a bola saía do recinto, nem sempre nos dávamos ao trabalho de procurar a entrada: saltávamos simplesmente o muro para a ir buscar.
+
+![](Media01/20110524_Escola-de-Baixo_DSCF2266.webp)
+> A erva, embora escassa, espalhou-se. No meu tempo, algo assim não teria acontecido.
 
 Outros locais de jogo eram o lameiro atrás da capela de São Matias ou um terreno abandonado. Este último local nem sempre agradava aos agricultores, pois, apesar de a terra ser bastante pobre, na primavera ainda pretendiam aproveitá-la como pastagem para os animais.
 
@@ -194,7 +208,7 @@ Outros dois homens ficam, cada um, diante de uma baliza, numa das extremidades d
 
 Outros jogadores, por sua vez, ralham com aquele que meteu a bola na baliza, porque, alegadamente, estava fora de jogo. E isso não se faz!
 
-Era precisamente este espetáculo caótico que as bisavós e os bisavôs não conseguiam compreender.
+**Era precisamente este espetáculo caótico que as bisavós e os bisavôs não conseguiam compreender.**
 
 **O meu comentário:** Também não lhes entrava na cabeça que o entrelaçar das pernas, os empurrões e os encontrões constituíam quase um ritual sagrado – um sacramento indispensável do jogo.
 
@@ -203,6 +217,8 @@ Este espetáculo transformava-nos também, a nós, espectadores, em árbitros. �
 </details>
 
 ---
+---
+
 ### 🇪🇸 A Bola – El fútbol
 
 _Érase una vez un balón que cruzó el río Vouga. A partir de entonces, nada volvió a ser como antes._
@@ -217,7 +233,12 @@ a principios de los años setenta, el «Bola» cruzó el río Vouga y llegó a n
 
 A finales de los años setenta comenzaron a formarse pequeños equipos de fútbol, con cinco o seis jugadores. Al principio, los partidos se organizaban sin botas de fútbol, sin camisetas y sin árbitro.
 
+![](Media01/20110524_Escola-de-Cima_DSCF2268.webp)
+
 Empezamos jugando en los patios de recreo de las dos escuelas, la «Escola de Cima» y la «Escola de Baixo». Eran espacios relativamente amplios, rodeados de muros de entre uno y dos metros de altura. Para nosotros, los jóvenes, estaban prácticamente siempre abiertos, incluso cuando las puertas estaban cerradas. Cuando jugábamos allí y el balón salía fuera, no siempre nos molestábamos en buscar la entrada: sencillamente, saltábamos el muro para recuperarlo.
+
+![](Media01/20110524_Escola-de-Baixo_DSCF2266.webp)
+> La hierba, aunque sea escasa, se ha extendido. En mi época, algo así no habría ocurrido.
 
 Otros lugares de juego eran el prado situado detrás de la capilla de São Matias o un terreno abandonado. Esto último no siempre era del agrado de los agricultores, porque, aunque la tierra era bastante pobre, en primavera todavía querían aprovecharla como pasto para sus animales.
 
@@ -307,7 +328,7 @@ Otros dos hombres permanecen cada uno delante de una portería, en los extremos 
 
 Otros jugadores, por su parte, riñen al que ha metido el balón en la red, porque supuestamente estaba en fuera de juego. ¡Y eso no se hace!
 
-Precisamente ese espectáculo caótico era lo que las bisabuelas y los bisabuelos no conseguían comprender.
+**Precisamente ese espectáculo caótico era lo que las bisabuelas y los bisabuelos no conseguían comprender.**
 
 **Mi comentario:** Tampoco llegaban a entender que los enredos de piernas, los empujones y los forcejeos constituían casi un ritual sagrado, un sacramento imprescindible del juego.
 
@@ -332,7 +353,12 @@ crossed the River Vouga and arrived in our village in the early 1970s, it began 
 
 Towards the end of the 1970s, small football teams of five or six players began to form. At first, matches were played without football boots, without shirts and without referees.
 
+![](Media01/20110524_Escola-de-Cima_DSCF2268.webp)
+
 We initially played in the playgrounds of the two schools, the “Escola de Cima” and the “Escola de Baixo”. They were relatively large areas, surrounded by walls between one and two metres high. For us youngsters, they were practically always accessible, even when the gates were closed. If we were playing there and the ball went out of bounds, we did not always bother to find the entrance. We simply climbed over the wall to retrieve it.
+
+![](Media01/20110524_Escola-de-Baixo_DSCF2266.webp)
+> The grass has spread, even if it is sparse. In my day, something like that would never have happened.
 
 Other places where we played included the meadow behind the São Matias chapel and an unused patch of land. The latter was not always appreciated by the farmers. Although the soil was rather poor, they still wanted to use it as grazing land for their animals in spring.
 
@@ -422,7 +448,7 @@ Two more men stand in front of a goal at either end of the pitch, eagerly waitin
 
 Other players, meanwhile, have a go at the person who put the ball in the net, because apparently there was an offside. And that simply isn't allowed!
 
-It was precisely this chaotic spectacle that the great-grandmothers and great-grandfathers could never understand.
+**It was precisely this chaotic spectacle that the great-grandmothers and great-grandfathers could never understand.**
 
 **My comment:** They also failed to appreciate that tangled legs, pushing and jostling were almost a sacred ritual – an indispensable sacrament of the game.
 
