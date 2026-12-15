@@ -13,6 +13,14 @@
 5. [xxx](#5)
 6. [xxx](#6)
 7. [xxx](#7)
+8. [xxx](#8)
+9. [xxx](#9)
+10. [xxx](#10)
+11. [xxx](#11)
+12. [xxx](#12)
+13. [xxx](#13)
+14. [xxx](#14)
+15. [xxx](#15)
 
 ---
 
@@ -207,8 +215,6 @@ Gerade der Gegensatz zwischen der Ankunft der Elektrizität und dem späteren As
 
 
 ---
-
----
 [Top](#Top)
 ### 3.
 #### Expo98
@@ -333,13 +339,12 @@ Como dispunha de poupanças e possuía uma casa em Portugal, isso já era sufici
 ---
 ![](media01/19980603-00000_Casas-de-meus-pais-por-compor_casa-habitave-50000-100000%20Euros_1999-06-30-fui-a-Roxel.webp)
 
+
+[Top](#Top)
+### 8.
 ### A casa à direita
 
-<details>
-<summary>Casa à direita?</summary>
-
-<details>
-<summary>Desde 1983 não foi feito nada</summary>
+##### Desde 1983 não foi feito nada
 
 Gostaria apenas de obter um orçamento geral, sem detalhes precisos, para tornar habitável a casa com a disposição indicada abaixo
 
@@ -392,10 +397,10 @@ Se quiser afinar um pouco esta estimativa, diga-me:
 - Qual é o estado atual do **telhado** (precisa de ser substituído ou está em boas condições?)
 - Se pretende **acabamentos económicos** (para arrendamento/uso simples) ou de **gama média/alta** (habitação própria)
 
-</details>
-
-<details>
-<summary>A casa situa-se no distrito de Viseu</summary>
+---
+[Top](#Top)
+### 9.
+#### A casa situa-se no distrito de Viseu
 
 A casa situa-se no distrito de Viseu, em Sátão; o telhado necessita de uma renovação completa, de preferência com materiais de gama média.
 
@@ -425,12 +430,13 @@ Notas Importantes para a Região de Sátão
 - **Benefício fiscal (ARU Sátão).** Verifique junto da Câmara Municipal de Sátão se o imóvel se encontra dentro de uma **Área de Reabilitação Urbana (ARU)**. Caso esteja, pode obter uma redução do IVA da empreitada de **23 % para 6 %**, além de isenções de IMI após a conclusão da obra.
 - **Mão de obra local.** Na zona de Sátão e Viseu existem várias empresas de construção civil e serralharias locais com preços mais acessíveis do que empresas deslocadas de cidades maiores, mas os prazos de espera costumam rondar os 3 a 6 meses.
 
-</details>
 
 ---
 
-<details>
-<summary>Um-buraco-sem-fim</summary>
+[Top](#Top)
+### 10.
+
+#### Um-buraco-sem-fim
 
 Quem ficar com a casas terá de assumir, para além do pagamento das tornas (as partes dos restantes cinco herdeiros), um investimento elevado em obras antes de o imóvel ter valor de mercado ou habitabilidade. Na prática, esse custo de reabilitação deve ser descontado do valor teórico que a casa teria se estivesse pronta a habitar em Sátão.
 
@@ -515,7 +521,9 @@ Argumento-Chave para a Reunião de Herdeiros
 
 ---
 
-<details>
+[Top](#Top)
+### 11.
+
 
 ### A casa à esquerda
 
@@ -547,26 +555,17 @@ Da ich als KI kein rechtsverbindliches Handwerkerangebot ausstellen kann, erreic
 
 - **Online-Handwerkerportale.** Über Plattformen wie Fixando oder kannst du eine kostenlose Anfrage für deine Region einstellen und erhältst innerhalb weniger Tage mehrere Vergleichsangebote lokaler Fachfirmen.
 - **Baumärkte mit Montageservice.** Große Ketten wie bieten ein Aufmaß und einen detaillierten Kostenvoranschlag (_orçamento_) vor Ort an (oft gegen eine Pauschale von ca. 30 €, die bei Auftragserteilung verrechnet wird).
-- 
-</details>
-</details>
-
-</details>
 
 ---
+[Top](#Top)
+### 12.
 
-### 🇩🇪 Die Oxford-Kaserne in Münster (NRW)
+#### 🇩🇪 Die Oxford-Kaserne in Münster (NRW)
 
 ![](../Before_1980/media/Oxford-Kaserne3.webp)
 Foto da internet
 
-<details>
-<summary>Die Oxford-Kaserne</summary>
-
 Die drei Personen auf dem Foto und viele andere portugiesische, deutsche und ausländische Zivilisten arbeiteten auf den britischen Militärstützpunkten. Viele von ihnen wohnten in den Kasernen und kehrten später in ihre Heimatländer zurück, nachdem die deutsche Regierung ihnen angeboten hatte, alle Rentenbezüge als Einmalzahlung auszuzahlen; allerdings verloren sie dadurch ihren Anspruch auf eine deutsche Altersrente.
-
-<details>
-<summary>Damals wenig, aber verlockend; danach nichts</summary>
 
 #### Damals wenig, aber verlockend; danach nichts
 
@@ -580,9 +579,7 @@ Damals, in den 80er Jahren, mitten in der Wirtschaftskrise, erhielten diejenigen
 
 > So haben die Leute damals gerechnet, und wer in den 90er Jahren seine gesamte Rente bei einer Bank in Portugal angelegt hatte, begann, seine frühere Kaufkraft zu verlieren.
 
-</details>
 
-</details>
 
 🇵🇹 Entrei aqui duas vezes entre outubro e dezembro de 1985, mas naquela altura éramos controlados pelos militares à entrada, embora fosse um controle pouco rigoroso.
 
@@ -593,11 +590,10 @@ Damals, in den 80er Jahren, mitten in der Wirtschaftskrise, erhielten diejenigen
 Quem tinha procurado outro lugar para viver continuava a vir aqui para visitar o cabeleireiro da  terra natal. Um corte de cabelo fora destes muros custava cerca de 10 a 14 marcos – em 1992, paguei 16 marcos por um corte de cabelo –, mas dentro destes muros no cabeleireiro da terra natal, um corte de cabelo custava cerca de 5 marcos. Eu ganhava 3,5 marcos – 1,75 euros – na agricultura. Ou seja, tinha de trabalhar uns 90 minutos para poder pagar um corte de cabelo de 20 minutos. Se tivesse ido cortar o cabelo fora destes muros, teria de trabalhar pelo menos 200 minutos para poder pagar um corte de cabelo de 20 minutos.
 
 ---
+[Top](#Top)
+### 14.
 
-<details>
-<summary>Infos</summary>
-
-## Infos
+#### Infos
 
 #### 🇵🇹 **DM em escudos.**
 
@@ -687,9 +683,6 @@ Resumo:
 
 Investiram dinheiro numa máquina de cortar cabelo e depois perguntam ao cliente se este quer um corte com tesoura, sem saberem manejá-la, e depois queixam-se de que um corte de cabelo em Munique é caro e custa «30 euros»; quando lhe disse que o meu último corte de cabelo na Alemanha tinha custado 14 euros, a tesoura ficou tímida e o corte deixou muito a desejar.
 
-<details>
-<summary>DM in Escudos</summary>
-
 #### **DM in Escudos**
 
 - Im Mittelwert des Jahres ***1985*** erhielt man für **1 D-Mark** etwa **57,92 Escudos**
@@ -745,11 +738,11 @@ Zusammenfassung:
 
 Sie haben Geld in eine Haarschneidemaschine investiert und fragen den Kunden dann, ob er einen Schnitt mit der Schere möchte, ohne mit dieser umgehen zu können, und beschweren sich anschließend, dass ein Haarschnitt in München teuer sei und „30 Euro“ koste; als ich ihm sagte, dass mein letzter Haarschnitt in Deutschland 14 Euro gekostet habe, wurde die Schere schüchtern und die Schnittführung ließ zu wünschen übrig.
 
-</details>
-
-</details>
 
 ---
+
+[Top](#Top)
+### 14.
 #### 🇵🇹 **O Alojamento**
 
 O que não sei é se os trabalhadores tinham um quarto individual ou um quarto partilhado.
@@ -839,6 +832,8 @@ Da es einen Streik gab und ich …, … .
 
 > Ich habe über diese Woche bereits ausführlicher darüber geschrieben, ich muss mal nachsehen, wo sich diese Notizen befinden.
 
+
+[Top](#Top)
 
 ---
 ### ➢
