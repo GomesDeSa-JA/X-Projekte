@@ -8,20 +8,21 @@
 
 1. [20 anos](#1)
 2. ["Tio" Agostinho](#2)
-3. [xxx](#3)
-4. [xxx](#4)
-5. [xxx](#5)
-6. [xxx](#6)
-7. [xxx](#7)
-8. [xxx](#8)
-9. [xxx](#9)
-10. [xxx](#10)
-11. [xxx](#11)
-12. [xxx](#12)
+	-  [🇩🇪](#🇩🇪)
+3. [Expo98](#3)
+4. [🇵🇹 «Acidente ferroviário de Eschede»](#4)
+5. [Münster (NRW)](#5)
+6. [🇵🇹 A Caserna de Oxford em Münster (NRW)](#6)
+7. [🇵🇹 A casa à esquerda](#7)
+8. [🇵🇹 A casa à direita](#8)
+9. [🇵🇹 A casa situa-se no distrito de Viseu](#9)
+10. [🇵🇹 Um-buraco-sem-fim](#10)
+11. [🇩🇪 A casa à esquerda](#11)
+12. [🇩🇪 Die Oxford-Kaserne in Münster (NRW)](#12)
 13. [xxx](#13)
-14. [xxx](#14)
-15. [xxx](#15)
-
+14. [🇵🇹🇩🇪 **DM em escudos.**](#14)
+15. [🇵🇹 **O Alojamento**](#15)
+#### A casa situa-se no distrito de Viseu
 ---
 
 ### 1.
@@ -52,7 +53,7 @@ Eu vivi e fui testemunha deste mundo
 
 ![](media01/20260702215456_Anni-Hubert_com_Tio-Agostinho.webp)
 
-
+#### 🇩🇪
 #### 🇩🇪 Der Strom kam früher als der Asphalt
 
 Ich habe diese Welt selbst erlebt und war ihr Zeuge.
@@ -590,6 +591,16 @@ Damals, in den 80er Jahren, mitten in der Wirtschaftskrise, erhielten diejenigen
 Quem tinha procurado outro lugar para viver continuava a vir aqui para visitar o cabeleireiro da  terra natal. Um corte de cabelo fora destes muros custava cerca de 10 a 14 marcos – em 1992, paguei 16 marcos por um corte de cabelo –, mas dentro destes muros no cabeleireiro da terra natal, um corte de cabelo custava cerca de 5 marcos. Eu ganhava 3,5 marcos – 1,75 euros – na agricultura. Ou seja, tinha de trabalhar uns 90 minutos para poder pagar um corte de cabelo de 20 minutos. Se tivesse ido cortar o cabelo fora destes muros, teria de trabalhar pelo menos 200 minutos para poder pagar um corte de cabelo de 20 minutos.
 
 ---
+
+
+[Top](#Top)
+### 13.
+
+
+
+
+---
+
 [Top](#Top)
 ### 14.
 
