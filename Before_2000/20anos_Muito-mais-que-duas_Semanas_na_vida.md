@@ -92,6 +92,9 @@ Früher wurde im Portugiesischen auch der Begriff „alcatrão“ für Asphalt v
 Als mein Vater endgültig nach Portugal zurückkehrte, war er fest entschlossen, diese Tradition weiterzuführen. Schließlich gab er aber doch nach, denn mit einem Traktor war vieles bequemer.
 
 ---
+
+![](media01/20110618_DSCF1740.webp)
+
 [Top](#Top)
 ### PT
 #### 🇵🇹 A eletricidade chegou antes do alcatrão
@@ -114,8 +117,6 @@ Chegou mesmo a fazer alguns fretes, transportando os postes de eletricidade no s
 
 Só quem conheceu, nos anos 80, a estrada que vai de Vila Boa a Fraga e que, daí, continua para Pinheiro ou Senhor dos Caminhos consegue imaginar como seria o caminho entre Decermilo e Vila Boa naquela época.
 
-
-
 Quem carregava os reboques "até ao topo, alto " até cima com pinheiros, lenha ou feno tinha de conduzir muito devagar, devido às inclinações e ao piso irregular. Os buracos, os sulcos e as poças de lama, provocados pela passagem dos tratores e dos carros de gado, tornavam os caminhos particularmente difíceis, sobretudo quando chovia.
 
 Nos anos 80, acontecia, de vez em quando, um ou outro reboque de trator, carregado até ao limite, tombar quando uma das rodas entrava num buraco ou num sulco formado pela chuva. Ora transportava feno, ora palha ou mato. Por vezes, também acontecia porque, depois de um dia de trabalho extenuante, havia vontade de chegar rapidamente a casa e não se tinha o cuidado de reduzir a velocidade a tempo.
@@ -131,8 +132,6 @@ Antigamente, também se utilizava a palavra «alcatrão» para designar o asfalt
 Quando o meu pai regressou definitivamente a Portugal, estava firmemente decidido a dar continuidade a esta tradição. Acabou, porém, por ceder, porque o trator era mais cómodo.
 
 ----
-
-![](media01/20110618_DSCF1740.webp)
 
 [Top](#Top)
 ### ES
@@ -295,11 +294,118 @@ Partimos de manhã para visitar o Sr. Pinto — ou, melhor dizendo, para o procu
 
 - **🇵🇹  Naquela altura, a região de Münster (Renânia do Norte-Vestefália) era a zona de ocupação militar britânica**
 
-- **🇩🇪 Zu jener Zeit war die Region Münster (Nordrhein-Westfalen) Teil der britischen Militärbesatzungszone**
+- **🇩🇪 Zu jener Zeit war die Region Münster (Nordrhein-Westfalen) Teil der britischen **
+„Britische Militärpräsenz“
+
+
 
 ![](../Before_1980/media/1972-1979-Penso-que-o-Sr-Pinto-esta-no-meio.webp)
-
 > **Penso** que o Senhor Pinto é o que está no meio.
+
+---
+
+#### 🇩🇪 Die „Britische Militärpräsenz“
+
+Nach dem Ende des Zweiten Weltkriegs 1945 gehörte Nordrhein-Westfalen zur britischen Besatzungszone. Die britischen Streitkräfte übernahmen zahlreiche vorhandene Kasernen und militärische Einrichtungen und nutzten sie zur Unterbringung ihrer Soldaten und zur Organisation ihrer militärischen Infrastruktur.
+
+Obwohl die eigentliche Besatzungszeit 1955 endete, blieben die britischen Streitkräfte im Rahmen der NATO weiterhin in Deutschland stationiert. Münster entwickelte sich dabei zu einer der bedeutendsten britischen Garnisonsstädte.
+
+Neben den Soldaten waren auch zahlreiche zivile Arbeitskräfte auf den Militärstützpunkten beschäftigt. In den 1970er-Jahren fanden dort auch viele Portugiesen Arbeit. Einige von ihnen, darunter mein Vater, lebten in den Kasernen, beispielsweise in der Oxford-Kaserne in Münster.
+
+Mein Vater arbeitete zunächst in Teilzeit für einen Landwirt, von dem er später ein kleines Studio mietete. Daraufhin verließ er die Oxford-Kaserne in Münster, arbeitete aber weiterhin für die **Engländer** und half nebenbei beim Landwirt aus – das ganze Jahr über vor allem an den Wochenenden und von Mitte Frühling bis Oktober auch nach Feierabend. Es war ganz normal, dass sein Arbeitstag um 5 Uhr morgens begann und erst gegen 22 Uhr endete. 1984 und 1985 habe ich einige Monate lang ebenfalls in diesem Rhythmus gearbeitet, und bis in die 1990er-Jahre hinein tat ich das auch in den Schulferien.
+
+
+---
+#### 🇵🇹 A presença militar britânica na Renânia do Norte-Vestefália
+
+Após o fim da Segunda Guerra Mundial, em 1945, a Renânia do Norte-Vestefália passou a fazer parte da zona de ocupação britânica. As forças armadas britânicas ocuparam numerosos quartéis e instalações militares já existentes, utilizando-os para alojar os seus soldados e organizar a sua infraestrutura militar.
+
+Embora o período de ocupação tenha terminado em 1955, as forças armadas britânicas permaneceram na Alemanha no âmbito da NATO. Münster tornou-se uma das mais importantes cidades de guarnição britânica.
+
+Para além dos militares, também trabalhavam nas bases militares numerosos funcionários civis. Na década de 1970, muitos portugueses encontraram ali trabalho. Alguns deles, entre os quais o meu pai, viviam nos próprios quartéis, como acontecia, por exemplo, no quartel Oxford, em Münster.
+
+O meu pai começou por trabalhar a tempo parcial para um agricultor, a quem mais tarde arrendou um pequeno estúdio. Por causa disso, deixou o quartel Oxford em Münster, embora continuasse a trabalhar para os ingleses e mantivesse a atividade a tempo parcial na quinta — sobretudo aos fins de semana durante todo o ano e, de meados da primavera até outubro, também depois do horário de trabalho. Era perfeitamente normal o seu dia começar às 5 da manhã e terminar por volta das 22 horas. Em 1984 e 1985, também trabalhei nesse ritmo durante alguns meses e, até à década de 1990, continuei a fazê-lo nas férias escolares.
+
+---
+#### 🇪🇸 La presencia militar británica en Renania del Norte-Westfalia
+
+Tras el final de la Segunda Guerra Mundial, en 1945, Renania del Norte-Westfalia pasó a formar parte de la zona de ocupación británica. Las fuerzas armadas británicas ocuparon numerosos cuarteles e instalaciones militares existentes, que utilizaron para alojar a sus soldados y organizar su infraestructura militar.
+
+Aunque el período de ocupación terminó en 1955, las fuerzas armadas británicas permanecieron en Alemania en el marco de la OTAN. Münster se convirtió en una de las ciudades de guarnición británica más importantes.
+
+Además de los militares, numerosas personas trabajaban como empleados civiles en las bases militares. Durante la década de 1970, muchos portugueses encontraron allí trabajo. Algunos de ellos, entre los que se encontraba mi padre, vivían en los propios cuarteles, como por ejemplo en el cuartel Oxford de Münster.
+
+Mi padre trabajó al principio a tiempo parcial para un agricultor, al que más tarde le alquiló un pequeño estudio. A raíz de ello, dejó el cuartel Oxford de Münster, aunque siguió trabajando para los ingleses y continuó colaborando a tiempo parcial con el agricultor: sobre todo los fines de semana durante todo el año y, desde mediados de primavera hasta octubre, también después de su jornada laboral. Era completamente normal que su día empezara a las 5 de la mañana y terminara alrededor de las 10 de la noche. En 1984 y 1985 yo también trabajé a ese mismo ritmo durante varios meses, y seguí haciéndolo en las vacaciones escolares hasta bien entrados los años noventa.
+
+---
+### 🇬🇧 The British Military Presence in North Rhine-Westphalia
+
+After the end of the Second World War in 1945, North Rhine-Westphalia became part of the British occupation zone. The British armed forces took over numerous existing barracks and military facilities, using them to accommodate their soldiers and establish their military infrastructure.
+
+Although the occupation period officially ended in 1955, British forces remained stationed in Germany as part of NATO. Münster developed into one of the most important British garrison towns.
+
+In addition to military personnel, numerous civilian employees also worked at the military bases. During the 1970s, many Portuguese people found employment there. Some of them, including my father, lived in the barracks themselves, for example at Oxford Barracks in Münster.
+
+My father initially worked part-time for a farmer, from whom he later rented a small studio. As a result, he left the Oxford Barracks in Münster, though he continued working for the British while still helping the farmer part-time—mainly on weekends year-round, and also after his regular shift from mid-spring until October. It was completely normal for his workday to start at 5 a.m. and end around 10 p.m. In 1984 and 1985, I worked to that same schedule for a few months as well, and I kept doing so during the school holidays well into the 1990s.
+
+
+<details>
+<summary>©</summary>
+
+Du sprichst einen wichtigen Zusammenhang der deutschen Nachkriegsgeschichte an. Allerdings gibt es dabei eine historische und verfassungsrechtliche Feinheit: **Deutschland hat das Grundgesetz nicht erst nach dem Golfkrieg oder dem Jugoslawienkonflikt geändert, um Auslandseinsätze der Bundeswehr zu ermöglichen.** Entscheidend war vielmehr eine Auslegung des bereits bestehenden Grundgesetzes durch das Bundesverfassungsgericht im Jahr 1994.
+
+Man muss dabei drei Entwicklungen auseinanderhalten: die militärischen Beschränkungen nach 1945, die Wiedererlangung der deutschen Souveränität und die spätere Beteiligung der Bundeswehr an internationalen Militäreinsätzen.
+
+## **1. Die militärischen Beschränkungen nach 1945**
+
+Nach dem Zweiten Weltkrieg wurde Deutschland in vier Besatzungszonen aufgeteilt. Die USA, Großbritannien, Frankreich und die Sowjetunion bestimmten zunächst die politische und militärische Entwicklung Deutschlands.
+
+Mit der Gründung der Bundesrepublik 1949 und dem Ende des Besatzungsstatuts 1955 erhielt Westdeutschland weitgehend seine staatliche Handlungsfreiheit zurück. Die Bundeswehr wurde 1955 gegründet und in die NATO integriert.
+
+Allerdings behielten die vier Siegermächte besondere Rechte und Verantwortlichkeiten für Berlin und Deutschland als Ganzes. Diese bestanden bis zur deutschen Wiedervereinigung und wurden erst durch den Zwei-plus-Vier-Vertrag endgültig beendet.
+
+Federal Foreign Office+1
+
+## **2. Der Golfkrieg und der Jugoslawienkonflikt**
+
+Der Golfkrieg 1990/91 löste in Deutschland eine intensive Diskussion darüber aus, ob und unter welchen Bedingungen die Bundeswehr außerhalb des NATO-Vertragsgebiets eingesetzt werden durfte.
+
+Mit den Konflikten im ehemaligen Jugoslawien Anfang der 1990er-Jahre wurde diese Frage noch dringlicher.
+
+Am 12. Juli 1994 entschied das Bundesverfassungsgericht, dass Auslandseinsätze der Bundeswehr im Rahmen kollektiver Sicherheitssysteme, beispielsweise der NATO oder der Vereinten Nationen, mit dem Grundgesetz vereinbar sind. Voraussetzung ist grundsätzlich die vorherige Zustimmung des Bundestages.
+
+bpb.de+1
+
+Das war keine Änderung des Grundgesetzes, sondern eine grundlegende verfassungsgerichtliche Auslegung seiner bestehenden Bestimmungen. 2005 wurde die parlamentarische Beteiligung zusätzlich durch ein eigenes Gesetz geregelt.
+
+Bundesarchiv+1
+
+## **3. Die entscheidenden Jahreszahlen**
+
+|Jahr|Historisches Ereignis|
+|---|---|
+|1945|Aufteilung Deutschlands in vier Besatzungszonen|
+|1949|Gründung der Bundesrepublik Deutschland|
+|1955|Ende des Besatzungsstatuts, Gründung der Bundeswehr und NATO-Beitritt|
+|1990|Golfkrieg und deutsche Wiedervereinigung|
+|1991|Inkrafttreten des Zwei-plus-Vier-Vertrags|
+|1994|Grundsatzurteil des Bundesverfassungsgerichts zu Auslandseinsätzen|
+|1999|Deutscher Kampfeinsatz im Kosovo-Konflikt|
+|2005|Inkrafttreten des Parlamentsbeteiligungsgesetzes|
+
+bpb.de+2
+
+## **4. Was bedeutet das für deine historische Einordnung?**
+
+Ich würde deine ursprüngliche Aussage etwas präzisieren:
+
+Die vier Besatzungsmächte waren nach 1945 die bestimmenden äußeren Kräfte in Deutschland. Auch nachdem die Bundesrepublik 1955 weitgehend ihre Souveränität zurückerlangt hatte, blieben bestimmte Vorbehaltsrechte der vier Mächte bestehen. Erst 1990/91 endete diese besondere Nachkriegsordnung endgültig.
+
+Die militärische Zurückhaltung der Bundesrepublik hatte allerdings zwei unterschiedliche Ursachen: einerseits die Erfahrungen des Zweiten Weltkriegs und die bewusst defensiv ausgerichtete Verfassungsordnung, andererseits die Einbindung in das westliche Bündnissystem.
+
+**Für deine Geschichte über deinen Vater und die Oxford-Kaserne ist besonders interessant:** Als er in den 1970er-Jahren dort arbeitete und lebte, war die britische Militärpräsenz noch ein sichtbarer Bestandteil der deutschen Nachkriegsordnung. Die eigentliche Besatzungszeit war zwar vorbei, aber ihre baulichen, gesellschaftlichen und militärischen Spuren waren weiterhin im Alltag präsent.
+
+</details>
 
 [Top](#Top)
 ### 6.
