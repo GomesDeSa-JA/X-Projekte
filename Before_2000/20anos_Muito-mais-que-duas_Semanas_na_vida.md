@@ -8,7 +8,10 @@
 
 1. [20 anos](#1)
 2. ["Tio" Agostinho](#2)
-	-  [🇩🇪](#🇩🇪)
+	-  [🇩🇪 Der Strom kam früher als der Asphalt](#DE)
+	-  [🇵🇹 A eletricidade chegou antes do alcatrão](#PT)
+	-  [🇪🇸 La electricidad llegó antes que el asfalt](#ES)
+	-  [🇬🇧 Electricity arrived before the tarmac](#GB)
 3. [Expo98](#3)
 4. [🇵🇹 «Acidente ferroviário de Eschede»](#4)
 5. [Münster (NRW)](#5)
@@ -53,7 +56,7 @@ Eu vivi e fui testemunha deste mundo
 
 ![](media01/20260702215456_Anni-Hubert_com_Tio-Agostinho.webp)
 
-#### 🇩🇪
+### DE
 #### 🇩🇪 Der Strom kam früher als der Asphalt
 
 Ich habe diese Welt selbst erlebt und war ihr Zeuge.
@@ -90,6 +93,7 @@ Als mein Vater endgültig nach Portugal zurückkehrte, war er fest entschlossen,
 
 ---
 [Top](#Top)
+### PT
 #### 🇵🇹 A eletricidade chegou antes do alcatrão
 
 Eu vivi este mundo e fui testemunha dele.
@@ -131,6 +135,7 @@ Quando o meu pai regressou definitivamente a Portugal, estava firmemente decidid
 ![](media01/20110618_DSCF1740.webp)
 
 [Top](#Top)
+### ES
 #### 🇪🇸 La electricidad llegó antes que el asfalto
 
 Viví aquel mundo y fui testigo de él.
@@ -170,6 +175,7 @@ Cuando mi padre regresó definitivamente a Portugal, estaba firmemente decidido 
 ![](media01/20110618_DSCF1387.webp)
 
 [Top](#Top)
+### GB
 #### 🇬🇧 Electricity arrived before the tarmac
 
 I lived through that world and witnessed it firsthand.
