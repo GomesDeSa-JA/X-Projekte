@@ -11,7 +11,7 @@ _– als die Welt noch in Ordnung war und die Wälder noch Schauplatz schauriger
 
 <details>
 <summary>🐺</summary>
-
+ 
 Als ich klein war, erzählte man mir Geschichten über die bösen Wölfe. Eine davon handelte von einem jungen Mann aus Vila Boa, der nachts seine Freundin in Aldeia Nova besuchen wollte. Nicht weit vom alten Forsthaus entfernt, mitten in der „Serra“, wurde er von Wölfen umzingelt und suchte Zuflucht an einem großen Felsen (_Penedo_). Doch offenbar konnte er auch dort nicht entkommen.
 
 Ich erinnere mich nicht mehr genau daran, wie die Geschichte im Einzelnen weiterging. Wenn ich mich recht entsinne, läutete man die Glocken, als man das Verschwinden des jungen Mannes bemerkte. Doch als die Leute schließlich bei jenem Felsen eintrafen, war es bereits zu spät. Ich glaube, seit jener Zeit ist dieser Felsen als „Penedo do Sino“ bekannt.
@@ -215,8 +215,6 @@ Die Landschaft in dieser Region der Beira Alta ist genau durch diese Merkmale ge
 - **Buschland:** Außerhalb der fruchtbaren kleinen Täler mit ihren Feldern und Kastanienhainen dominiert genau jene widerstandsfähige Vegetation aus Kiefern (_pinheiros_), Ginster (_giestas_), Stechginster (_tojo_) und Heidekraut (_urze_), die das portugiesische Wort _serra_ dort so treffend beschreibt.
 
 Stilistisch klingt **„felsiges, zerklüftetes und hügeliges Buschland“** im Deutschen sehr bildhaft, präzise und atmosphärisch.
-
-Möchtest du daraus einen **zusammenhängenden Beschreibungstext** (z. B. für einen Reisebericht, eine Geschichte oder einen Artikel) formulieren oder brauchst du noch passende **Formulierungen für die Kultur und Atmosphäre** dieser Region?
 
 </details>
 

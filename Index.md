@@ -43,6 +43,10 @@
 - 
 -  [BMI – Body Mass Index ](Outros-Temas/Body-Mass-Index_BMI.md)
 - 
+-  [A Bola – Der Fußball](Outros-Temas/Quando-a-Bola-atravessou-o-rio.md)
+	-  _Once upon a time, a ball crossed the River Vouga. From that moment on, nothing was ever quite the same again._
+	-  _Érase una vez un balón que cruzó el río Vouga. A partir de entonces, nada volvió a ser como antes._
+- 
 -  [Braga](202205-202506_O-Processo/20220504-07_Haan_Porto_Braga.md)
 - 
 
