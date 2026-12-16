@@ -10,7 +10,12 @@ _Es war einmal ein Ball, der den Fluss Vouga überquerte. Von da an war nichts m
 #### Als Anfang 
 der 1970er-Jahre der „Bola“ den Fluss Vouga überquerte und in unserem Dorf ankam, veränderten sich das Leben nach der Schule und die sonntägliche Freizeitgestaltung grundlegend. Es war gewissermaßen das „Flower Power“ unseres Dorfes, das den Beginn einer neuen Ära markierte und sowohl die Freizeitgestaltung als auch die Sprache der Dorfbewohner nachhaltig revolutionierte.
 
-**Eine kleine Anmerkung vorweg:** Schon zuvor hatte es eine andere kulturelle Revolution gegeben: das Aufkommen der Akkordeonspieler und ihrer Akkordeons. Das war eine teuflische Angelegenheit! Bei den Dorffesten wurden Tanzveranstaltungen organisiert, und bei diesem „Dreh dich hierhin, dreh dich dorthin“ kamen sich Jungen und Mädchen manchmal etwas zu nahe. Daraus konnten wiederum teuflische Verführungen entstehen – sehr zum Leidwesen der Gläubigsten und der katholischen Kirche, die all ihre Kräfte darauf verwendete, die Seelen zu retten, damit diese nach dem Tod das ewige Leben im Paradies erlangen konnten.
+<details>
+<summary>✥</summary>
+
+#### **Eine kleine Anmerkung vorweg:** 
+Schon zuvor hatte es eine andere kulturelle Revolution gegeben: das Aufkommen der Akkordeonspieler und ihrer Akkordeons. Das war eine teuflische Angelegenheit! Bei den Dorffesten wurden Tanzveranstaltungen organisiert, und bei diesem „Dreh dich hierhin, dreh dich dorthin“ kamen sich Jungen und Mädchen manchmal etwas zu nahe. Daraus konnten wiederum teuflische Verführungen entstehen – sehr zum Leidwesen der Gläubigsten und der katholischen Kirche, die all ihre Kräfte darauf verwendete, die Seelen zu retten, damit diese nach dem Tod das ewige Leben im Paradies erlangen konnten.
+</details>
 
 Ende der 1970er-Jahre begannen sich kleine Fußballmannschaften mit fünf oder sechs Spielern zu bilden. Anfangs wurden die Spiele ohne Fußballschuhe, ohne Trikots und ohne Schiedsrichter ausgetragen.
 
@@ -28,7 +33,12 @@ Weitere Spielplätze waren der Lameiro hinter der Kapelle von São Matias oder e
 
 Als sich der „Bola“ Anfang der 1980er-Jahre allmählich als fester Bestandteil der Dorfkultur etablierte, begann die Diskussion darüber, wo ein richtiges Fußballfeld angelegt werden sollte. Schließlich wurde es am Dorfrand errichtet, mit Blick auf São Matias da Serra, das zur Nachbargemeinde Veiga gehört.
 
-**Eine kleine historische Information:** Der Legende nach waren die beiden Heiligen – São Matias da Serra und São Matias de Vila Boa – Brüder. São Matias de Vila Boa war Landwirt, während São Matias da Serra als Holzfäller oder Zimmermann tätig war.
+
+<details>
+<summary>🌿</summary>
+
+#### **Eine kleine historische Information:** 
+Der Legende nach waren die beiden Heiligen – São Matias da Serra und São Matias de Vila Boa – Brüder. São Matias de Vila Boa war Landwirt, während São Matias da Serra als Holzfäller oder Zimmermann tätig war.
 
 ![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF0910.webp)
 
@@ -40,6 +50,7 @@ Die Kapelle von São Matias da Serra befindet sich an einem erhöhten, abgelegen
 
 ![](Media01/20110612_Sao-Matias-Googlemaps20261215.webp)
 **Google Maps-Foto ↑**
+</details>
 
 Vom Ende der 1970er- bis zur Mitte der 1980er-Jahre gab es im Dorf genügend Jugendliche, um zwei Fußballmannschaften aufzustellen. Anfangs war das Wort „Futebol“ noch ein Fremdwort. Man sagte einfach „Bola“.
 
@@ -148,7 +159,12 @@ _Era uma vez uma bola que atravessou o rio Vouga. A partir daí, nada voltou a s
 #### Quando, 
 no início dos anos 70, a «Bola» atravessou o rio Vouga e chegou à nossa aldeia, começou a transformar profundamente a vida depois das aulas e a maneira como se ocupava os tempos livres aos domingos. Foi, por assim dizer, o «Flower Power» da aldeia, que marcou o início de uma nova era e revolucionou tanto a forma de passar os tempos livres como a própria linguagem dos habitantes.
 
-**Uma pequena nota antes de continuar:** Já anteriormente tinha acontecido outra revolução cultural: o aparecimento dos tocadores de concertina e das suas concertinas. Aquilo era uma coisa do diabo! Nas festas da aldeia organizavam-se bailes e, entre um «vira para aqui» e um «vira para ali», os rapazes e as raparigas acabavam por se aproximar demasiado. Daí podiam nascer tentações diabólicas, para grande desgosto dos mais devotos e da Igreja Católica, que empregava todos os seus esforços na salvação das almas, para que estas pudessem alcançar a vida eterna no Paraíso depois da morte.
+<details>
+<summary>✥</summary>
+
+#### **Uma pequena nota antes de continuar:** 
+Já anteriormente tinha acontecido outra revolução cultural: o aparecimento dos tocadores de concertina e das suas concertinas. Aquilo era uma coisa do diabo! Nas festas da aldeia organizavam-se bailes e, entre um «vira para aqui» e um «vira para ali», os rapazes e as raparigas acabavam por se aproximar demasiado. Daí podiam nascer tentações diabólicas, para grande desgosto dos mais devotos e da Igreja Católica, que empregava todos os seus esforços na salvação das almas, para que estas pudessem alcançar a vida eterna no Paraíso depois da morte.
+</details>
 
 No final dos anos 70 começaram a formar-se pequenas equipas de futebol, com cinco ou seis jogadores. No início, os jogos realizavam-se sem chuteiras, sem camisolas e sem árbitro.
 
@@ -165,7 +181,12 @@ Também daí surgiam conflitos, porque o terreno atrás da capela de São Matias
 
 Quando, no início dos anos 80, a «Bola» começou a fazer parte da cultura da aldeia, surgiu a discussão sobre o local onde deveria ser construído um verdadeiro campo de futebol. Acabou por ser construído nos arredores da aldeia, com vista para São Matias da Serra, que pertence à aldeia vizinha de Veiga.
 
-**Uma pequena informação histórica:** Segundo a lenda, os dois santos – São Matias da Serra e São Matias de Vila Boa – eram irmãos. São Matias de Vila Boa era lavrador, enquanto São Matias da Serra era madeireiro ou carpinteiro.
+<details>
+<summary>🌿</summary>
+
+#### **Uma pequena informação histórica:** 
+
+Segundo a lenda, os dois santos – São Matias da Serra e São Matias de Vila Boa – eram irmãos. São Matias de Vila Boa era lavrador, enquanto São Matias da Serra era madeireiro ou carpinteiro.
 
 ![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF0910.webp)
 
@@ -177,6 +198,8 @@ A capela de São Matias da Serra situa-se num lugar elevado e isolado, no meio d
 
 ![](Media01/20110612_Sao-Matias-Googlemaps20261215.webp)
 **Google Maps-Foto ↑**
+
+</details>
 
 Entre o final dos anos 70 e meados dos anos 80 havia jovens suficientes na aldeia para formar duas equipas de futebol. No início, a palavra «Futebol» ainda era um estrangeirismo; dizia-se simplesmente «Bola».
 
@@ -259,7 +282,12 @@ _Érase una vez un balón que cruzó el río Vouga. A partir de entonces, nada v
 #### Cuando, 
 a principios de los años setenta, el «Bola» cruzó el río Vouga y llegó a nuestro pueblo, comenzó a transformar profundamente la vida después de las clases y la forma de disfrutar del tiempo libre los domingos. Fue, por así decirlo, el «Flower Power» del pueblo, que marcó el comienzo de una nueva era y revolucionó tanto la manera de ocupar el tiempo libre como el propio lenguaje de sus habitantes.
 
+<details>
+<summary>✥</summary>
+
 **Una pequeña observación antes de continuar:** Ya había tenido lugar anteriormente otra revolución cultural: la aparición de los acordeonistas y sus acordeones. ¡Aquello era cosa del demonio! En las fiestas del pueblo se organizaban bailes y, entre un «gira para aquí» y un «gira para allá», los chicos y las chicas acababan acercándose demasiado. De ahí podían surgir tentaciones diabólicas, para gran disgusto de los más creyentes  y de la Iglesia católica, que empleaba todos sus esfuerzos en salvar las almas para que, después de la muerte, pudieran alcanzar la vida eterna en el Paraíso.
+
+</details>
 
 A finales de los años setenta comenzaron a formarse pequeños equipos de fútbol, con cinco o seis jugadores. Al principio, los partidos se organizaban sin botas de fútbol, sin camisetas y sin árbitro.
 
@@ -276,6 +304,9 @@ También surgían conflictos por este motivo, ya que el terreno situado detrás 
 
 Cuando, a principios de los años ochenta, el «Bola» empezó a consolidarse como parte de la cultura del pueblo, surgió el debate sobre dónde debía construirse un verdadero campo de fútbol. Finalmente, se construyó a las afueras del pueblo, con vistas a São Matias da Serra, que pertenece a la localidad vecina de Veiga.
 
+<details>
+<summary>🌿</summary>
+
 **Una pequeña información histórica:** Según la leyenda, los dos santos – São Matias da Serra y São Matias de Vila Boa – eran hermanos. São Matias de Vila Boa era agricultor, mientras que São Matias da Serra trabajaba como leñador o carpintero.
 
 ![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF0910.webp)
@@ -288,6 +319,8 @@ La capilla de São Matias da Serra se encuentra en un lugar elevado y apartado, 
 
 ![](Media01/20110612_Sao-Matias-Googlemaps20261215.webp)
 **Google Maps-Foto ↑**
+
+</details>
 
 Desde finales de los años setenta hasta mediados de los ochenta había suficientes jóvenes en el pueblo para formar dos equipos de fútbol. Al principio, la palabra «Futebol» todavía era un extranjerismo; simplemente se decía «Bola».
 
@@ -381,7 +414,6 @@ Otros jugadores, por su parte, riñen al que ha metido el balón en la red, porq
 
 Aquel espectáculo nos convertía también a nosotros, los espectadores, en árbitros. Éramos nosotros quienes decidíamos si un encontronazo había sido realmente una falta, si merecía un penalti o incluso una tarjeta roja. Y precisamente por eso también nosotros acabábamos formando parte del juego.
 
-
 </details>
 
 ---
@@ -397,7 +429,13 @@ _Once upon a time, a ball crossed the River Vouga. From that moment on, nothing 
 #### When “Bola” 
 crossed the River Vouga and arrived in our village in the early 1970s, it began to transform life after school and the way people spent their Sundays. In a way, it was the village's very own “Flower Power”, marking the beginning of a new era and revolutionising both leisure activities and the language spoken by the villagers.
 
-**A little side note before we continue:** There had already been another cultural revolution: the arrival of the accordion players and their accordions. That was the work of the devil! Dances were organised at village festivals, and with all that “turn this way, turn that way”, boys and girls sometimes ended up getting a little too close to one another. This could lead to all sorts of devilish temptations, much to the dismay of the most devout  and the Catholic Church, which devoted all its efforts to saving souls so that they might attain eternal life in Paradise after death.
+<details>
+<summary>✥</summary>
+
+#### **A little side note before we continue:** 
+There had already been another cultural revolution: the arrival of the accordion players and their accordions. That was the work of the devil! Dances were organised at village festivals, and with all that “turn this way, turn that way”, boys and girls sometimes ended up getting a little too close to one another. This could lead to all sorts of devilish temptations, much to the dismay of the most devout  and the Catholic Church, which devoted all its efforts to saving souls so that they might attain eternal life in Paradise after death.
+
+</details>
 
 Towards the end of the 1970s, small football teams of five or six players began to form. At first, matches were played without football boots, without shirts and without referees.
 
@@ -414,6 +452,10 @@ This also led to disputes, because the land behind the São Matias chapel was le
 
 As “Bola” gradually became an established part of village culture in the early 1980s, discussions began about where a proper football pitch should be built. In the end, it was constructed on the outskirts of the village, overlooking São Matias da Serra, which belongs to the neighbouring village of Veiga.
 
+
+<details>
+<summary>🌿</summary>
+
 **A little historical information:** According to local legend, the two saints – São Matias da Serra and São Matias de Vila Boa – were brothers. São Matias de Vila Boa was a farmer, while São Matias da Serra was a lumberjack or carpenter.
 
 ![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF0910.webp)
@@ -426,6 +468,8 @@ The chapel of São Matias da Serra stands on a remote, elevated spot in the midd
 
 ![](Media01/20110612_Sao-Matias-Googlemaps20261215.webp)
 **Google Maps-Foto ↑**
+
+</details>
 
 From the late 1970s to the mid-1980s, there were enough young people in the village to form two football teams. At first, the word “Futebol” was still a foreign expression. We simply called it “Bola”.
 

@@ -44,8 +44,10 @@
 -  [BMI – Body Mass Index ](Outros-Temas/Body-Mass-Index_BMI.md)
 - 
 -  [A Bola – Der Fußball](Outros-Temas/Quando-a-Bola-atravessou-o-rio.md)
-	-  _Once upon a time, a ball crossed the River Vouga. From that moment on, nothing was ever quite the same again._
-	-  _Érase una vez un balón que cruzó el río Vouga. A partir de entonces, nada volvió a ser como antes._
+	-  _Once upon a time,_ 
+	-  _Érase una vez un balón_
+	-  _Era uma vez uma bola_
+	-  _Es war einmal ein Ball,_
 - 
 -  [Braga](202205-202506_O-Processo/20220504-07_Haan_Porto_Braga.md)
 - 
@@ -326,10 +328,10 @@
 -   [Readme_Rents_and-affordable-prices](Readme_Rents_and-affordable-prices.md)
 - 
 -   [O roda pé e os efeitos psicológicos](Outros-Temas/O-roda-pe_e_os-efeitos-psicologicos.md)
-	-  Um café expresso sem informações – e também dispenso o cheirinho.
-	-  Espresso ohne Informationen – und auf den Duft verzichte ich auch.
-	-  Un espresso sin información… y tampoco quiero que huela.
-	-  Espresso without any information – and I’ll do without the smell too.
+	-  Um café expresso sem informações 
+	-  Espresso ohne Informationen
+	-  Un espresso sin información
+	-  Espresso without any information 
 - 
 
 
