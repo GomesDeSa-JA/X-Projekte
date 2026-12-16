@@ -56,7 +56,7 @@ Eu vivi e fui testemunha deste mundo
 
 ![](media01/20260702215456_Anni-Hubert_com_Tio-Agostinho.webp)
 
-### DE
+##### DE
 #### 🇩🇪 Der Strom kam früher als der Asphalt
 
 Ich habe diese Welt selbst erlebt und war ihr Zeuge.
@@ -96,7 +96,7 @@ Als mein Vater endgültig nach Portugal zurückkehrte, war er fest entschlossen,
 ![](media01/20110618_DSCF1740.webp)
 
 [Top](#Top)
-### PT
+##### PT
 #### 🇵🇹 A eletricidade chegou antes do alcatrão
 
 Eu vivi este mundo e fui testemunha dele.
@@ -134,7 +134,7 @@ Quando o meu pai regressou definitivamente a Portugal, estava firmemente decidid
 ----
 
 [Top](#Top)
-### ES
+##### ES
 #### 🇪🇸 La electricidad llegó antes que el asfalto
 
 Viví aquel mundo y fui testigo de él.
@@ -174,7 +174,7 @@ Cuando mi padre regresó definitivamente a Portugal, estaba firmemente decidido 
 ![](media01/20110618_DSCF1387.webp)
 
 [Top](#Top)
-### GB
+##### GB
 #### 🇬🇧 Electricity arrived before the tarmac
 
 I lived through that world and witnessed it firsthand.
@@ -288,11 +288,6 @@ Partimos de manhã para visitar o Sr. Pinto — ou, melhor dizendo, para o procu
 ### **infos:** Münster (NRW)
 
 
-![](../Before_1980/media/1972-1979-Penso-que-o-Sr-Pinto-esta-no-meio.webp)
-> **Penso** que o Senhor Pinto é o que está no meio.
-
----
-
 ![](../Before_1980/media/Muenster-Roxeler-Strasse340-Oxfort-Kasern1.webp)
 
 #### 🇩🇪 Die „Britische Militärpräsenz“
@@ -401,6 +396,9 @@ Die militärische Zurückhaltung der Bundesrepublik hatte allerdings zwei unters
 [Top](#Top)
 ### 6.
 #### 🇵🇹 A Caserna de Oxford em Münster (NRW)
+
+![](../Before_1980/media/1972-1979-Penso-que-o-Sr-Pinto-esta-no-meio.webp)
+> **Penso** que o Senhor Pinto é o que está no meio.
 
 ![](../Before_1980/media/Oxford-Kaserne3.webp)
 
