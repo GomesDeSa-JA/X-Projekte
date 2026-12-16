@@ -33,7 +33,6 @@ Weitere Spielplätze waren der Lameiro hinter der Kapelle von São Matias oder e
 
 Als sich der „Bola“ Anfang der 1980er-Jahre allmählich als fester Bestandteil der Dorfkultur etablierte, begann die Diskussion darüber, wo ein richtiges Fußballfeld angelegt werden sollte. Schließlich wurde es am Dorfrand errichtet, mit Blick auf São Matias da Serra, das zur Nachbargemeinde Veiga gehört.
 
-
 <details>
 <summary>🌿</summary>
 
@@ -72,7 +71,7 @@ Vom Ende der 1970er- bis zur Mitte der 1980er-Jahre gab es im Dorf genügend Jug
 
 >  „Olha para aquele, anda muito folgado, se viesse do trabalho não andava a correr assim.“
 
-„Schau dir den an, der hat es wohl nicht besonders eilig! Wenn er von der Arbeit käme, würde er nicht so herumlaufen.“
+„Schau dir den da an, der ist ganz locker unterwegs – wenn er von der Arbeit käme, würde er nicht so rennen.“
 
 > „Para a bola estais sempre prontos, mas para o trabalho tenho que andar sempre atrás de vós.“
 
