@@ -39,6 +39,11 @@ Ich habe angerufen, um einen Termin zu vereinbaren, und wir haben uns vor dem Ho
 ---
 ### ➢
 
+-  [Die Pandemie des Denkens](Before_2024/Die_Pandemie-des_Denkens.md)
+	-   A pandemia do pensamento
+	-   La pandemia del pensamiento
+	-   The Pandemic of Thinking
+
 ↪ 
 
 ↪ [Index](../Index.md)

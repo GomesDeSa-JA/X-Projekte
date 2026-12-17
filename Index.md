@@ -14,7 +14,7 @@
 ---
 #### Advogada(s)
 
--  [Vila Praia de Ancora → Nelas](202205-202506_O-Processo/20221007_Vila-Praia-de-Ancora_Nelas.md)
+-  [Vila Praia de Ancora → Nelas](20221007-000000_Vila-Praia-de-Ancora_Nelas.md)
 - 
 -  [Rechnung ohne Rechtsberatung](202205-202506_O-Processo/20230203_Rechnung-ohne-Rechtsberatung.md)
 - 
@@ -36,7 +36,7 @@
 	-  Verhalten und Vertrauen
 	-  Comportamento e confiança
 	-  Comportamiento y confianza
-- 
+-  
 -  [Bernoulli-Effekt](Outros-Temas/Bernoulli-Effekt.md)
 - 
 -  [Os Bisavós](Before_1950/Meine_Urgroßeltern.md)
@@ -277,9 +277,15 @@
 #### P
  [🔠](#Index) 
 
+-  [Die Pandemie des Denkens](Before_2024/Die_Pandemie-des_Denkens.md)
+	-   A pandemia do pensamento
+	-   La pandemia del pensamiento
+	-   The Pandemic of Thinking
+- 
 -  [Praia Ancora –Termin– ver Quarto ](202205-202506_O-Processo/20220904-150000_Praia-Ancora_Termin_ver-um-Quarto.md)
 - 
 -  [Perdido em Seixas](202205-202506_O-Processo/20220901-130000_Perdido-em-Seixas_Minho.md)
+-  
 - 
 ---
 #### Processo Judicial

@@ -15,6 +15,9 @@ der 1970er-Jahre der „Bola“ den Fluss Vouga überquerte und in unserem Dorf 
 
 #### **Eine kleine Anmerkung vorweg:** 
 Schon zuvor hatte es eine andere kulturelle Revolution gegeben: das Aufkommen der Akkordeonspieler und ihrer Akkordeons. Das war eine teuflische Angelegenheit! Bei den Dorffesten wurden Tanzveranstaltungen organisiert, und bei diesem „Dreh dich hierhin, dreh dich dorthin“ kamen sich Jungen und Mädchen manchmal etwas zu nahe. Daraus konnten wiederum teuflische Verführungen entstehen – sehr zum Leidwesen der Gläubigsten und der katholischen Kirche, die all ihre Kräfte darauf verwendete, die Seelen zu retten, damit diese nach dem Tod das ewige Leben im Paradies erlangen konnten.
+
+---
+
 </details>
 
 Ende der 1970er-Jahre begannen sich kleine Fußballmannschaften mit fünf oder sechs Spielern zu bilden. Anfangs wurden die Spiele ohne Fußballschuhe, ohne Trikots und ohne Schiedsrichter ausgetragen.
@@ -49,6 +52,9 @@ Die Kapelle von São Matias da Serra befindet sich an einem erhöhten, abgelegen
 
 ![](Media01/20110612_Sao-Matias-Googlemaps20261215.webp)
 **Google Maps-Foto ↑**
+
+---
+
 </details>
 
 Vom Ende der 1970er- bis zur Mitte der 1980er-Jahre gab es im Dorf genügend Jugendliche, um zwei Fußballmannschaften aufzustellen. Anfangs war das Wort „Futebol“ noch ein Fremdwort. Man sagte einfach „Bola“.
@@ -163,6 +169,8 @@ no início dos anos 70, a «Bola» atravessou o rio Vouga e chegou à nossa alde
 
 #### **Uma pequena nota antes de continuar:** 
 Já anteriormente tinha acontecido outra revolução cultural: o aparecimento dos tocadores de concertina e das suas concertinas. Aquilo era uma coisa do diabo! Nas festas da aldeia organizavam-se bailes e, entre um «vira para aqui» e um «vira para ali», os rapazes e as raparigas acabavam por se aproximar demasiado. Daí podiam nascer tentações diabólicas, para grande desgosto dos mais devotos e da Igreja Católica, que empregava todos os seus esforços na salvação das almas, para que estas pudessem alcançar a vida eterna no Paraíso depois da morte.
+
+---
 </details>
 
 No final dos anos 70 começaram a formar-se pequenas equipas de futebol, com cinco ou seis jogadores. No início, os jogos realizavam-se sem chuteiras, sem camisolas e sem árbitro.
@@ -198,6 +206,7 @@ A capela de São Matias da Serra situa-se num lugar elevado e isolado, no meio d
 ![](Media01/20110612_Sao-Matias-Googlemaps20261215.webp)
 **Google Maps-Foto ↑**
 
+---
 </details>
 
 Entre o final dos anos 70 e meados dos anos 80 havia jovens suficientes na aldeia para formar duas equipas de futebol. No início, a palavra «Futebol» ainda era um estrangeirismo; dizia-se simplesmente «Bola».
@@ -286,6 +295,7 @@ a principios de los años setenta, el «Bola» cruzó el río Vouga y llegó a n
 
 **Una pequeña observación antes de continuar:** Ya había tenido lugar anteriormente otra revolución cultural: la aparición de los acordeonistas y sus acordeones. ¡Aquello era cosa del demonio! En las fiestas del pueblo se organizaban bailes y, entre un «gira para aquí» y un «gira para allá», los chicos y las chicas acababan acercándose demasiado. De ahí podían surgir tentaciones diabólicas, para gran disgusto de los más creyentes  y de la Iglesia católica, que empleaba todos sus esfuerzos en salvar las almas para que, después de la muerte, pudieran alcanzar la vida eterna en el Paraíso.
 
+---
 </details>
 
 A finales de los años setenta comenzaron a formarse pequeños equipos de fútbol, con cinco o seis jugadores. Al principio, los partidos se organizaban sin botas de fútbol, sin camisetas y sin árbitro.
@@ -319,6 +329,7 @@ La capilla de São Matias da Serra se encuentra en un lugar elevado y apartado, 
 ![](Media01/20110612_Sao-Matias-Googlemaps20261215.webp)
 **Google Maps-Foto ↑**
 
+---
 </details>
 
 Desde finales de los años setenta hasta mediados de los ochenta había suficientes jóvenes en el pueblo para formar dos equipos de fútbol. Al principio, la palabra «Futebol» todavía era un extranjerismo; simplemente se decía «Bola».

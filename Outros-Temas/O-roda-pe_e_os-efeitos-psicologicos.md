@@ -73,7 +73,7 @@ Und wenn ich diese Zahlen hörte und sie mit den Nachrichten im Laufband verglic
 
 **Info:**
 
-- Die Geschichte ist ausschließlich auf Portugiesisch verfügbar.
+- Die Geschichte ist ausschließlich auf Portugiesisch verfügbar.  **"Vila-Seca e a Crise do Bem-Estar"**
     
 - _Banner_ = Nachrichtenlaufband am unteren Bildschirmrand (portugiesisch: _faixa de informações na parte inferior do ecrã_).
 
@@ -157,7 +157,7 @@ E, quando ouvia esses valores e os comparava com as notícias que passavam no ro
 
 **Informação:**
 
-- A história está disponível exclusivamente em português.
+- A história está disponível exclusivamente em português. **"Vila-Seca e a Crise do Bem-Estar"**
     
 - _Banner_ = faixa de informações na parte inferior do ecrã (rodapé informativo).
 
@@ -240,7 +240,7 @@ Y cuando oía aquellas cantidades y las comparaba con las noticias que aparecía
 
 **Información:**
 
-- La historia está disponible exclusivamente en portugués.
+- La historia está disponible exclusivamente en portugués.  **"Vila-Seca e a Crise do Bem-Estar"**
     
 - _Banner_ = banda informativa o faldón de noticias en la parte inferior de la pantalla.
 
@@ -323,7 +323,7 @@ And whenever I heard these figures and compared them with the news scrolling alo
 
 **Information:**
 
-- The story is available in Portuguese only.
+- The story is available in Portuguese only. **"Vila-Seca e a Crise do Bem-Estar"**
     
 - _Banner_ = information ticker or news ticker running along the bottom of the screen.
 

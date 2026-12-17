@@ -436,17 +436,16 @@ Como dispunha de poupanças e possuía uma casa em Portugal, isso já era sufici
 
 **A casa á esquerda**  onde vivem tem 15 m x 10 m. 
 
-**Notas:** Nos últimos anos, não foram feitos investimentos na casa e muitas obras ficaram por concluir. Quem herdar a casa  tem, portanto, de investir, pelo menos, 50 000 euros; e para a tornar verdadeiramente confortável, terão que adissionar mais alguns  euros.
+**Notas:** Nos últimos anos, não foram feitos investimentos na casa e muitas obras ficaram por concluir. **Quem herdar a casa  tem, portanto, de investir, pelo menos, 50 000 euros;** e para a tornar verdadeiramente confortável, terão que adissionar mais alguns  euros.
 
----
+
 ![](media01/19980603-00000_Casas-de-meus-pais-por-compor_casa-habitave-50000-100000%20Euros_1999-06-30-fui-a-Roxel.webp)
-
 
 [Top](#Top)
 ### 8.
 ### A casa à direita
 
-##### Desde 1983 não foi feito nada
+##### Desde 1983-85 não foi feito nada
 
 Gostaria apenas de obter um orçamento geral, sem detalhes precisos, para tornar habitável a casa com a disposição indicada abaixo
 
