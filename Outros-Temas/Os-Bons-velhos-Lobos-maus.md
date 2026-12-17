@@ -15,7 +15,7 @@ _– als die Welt noch in Ordnung war und die Wälder noch Schauplatz schauriger
 #### Als ich klein war, 
 erzählte man mir Geschichten über die bösen Wölfe. Eine davon handelte von einem jungen Mann aus Vila Boa, der nachts seine Freundin in Aldeia Nova besuchen wollte. Nicht weit vom alten Forsthaus entfernt, mitten in der „Serra“, wurde er von Wölfen umzingelt und suchte Zuflucht an einem großen Felsen (_Penedo_). Doch offenbar konnte er auch dort nicht entkommen.
 
-Ich erinnere mich nicht mehr genau daran, wie die Geschichte im Einzelnen weiterging. Wenn ich mich recht entsinne, läutete man die Glocken, als man das Verschwinden des jungen Mannes bemerkte. Doch als die Leute schließlich bei jenem Felsen eintrafen, war es bereits zu spät. Ich glaube, seit jener Zeit ist dieser Felsen als „Penedo do Sino“ bekannt.
+Ich erinnere mich nicht mehr genau daran, wie die Geschichte im Einzelnen weiterging. Wenn ich mich recht entsinne, läutete man die Glocken, als man das Verschwinden des jungen Mannes bemerkte. Doch als die  Dorfbewohner schließlich bei jenem Felsen eintrafen, war es bereits zu spät. Ich glaube, seit jener Zeit ist dieser Felsen als „Penedo do Sino“ bekannt.
 
 - **Penedo:** Fels, Felsen
 - **Sino:** Glocke
@@ -27,6 +27,10 @@ Eine andere Begebenheit, die diesmal eher Mitgefühl mit den Wölfen weckte, ere
 Mein Vater hielt an. Auch ein Herr, der mit dem Auto vorbeikam, stoppte, und gemeinsam liefen wir zu dem Tier, um es aus der Nähe zu betrachten. Als ich den Wolf sah, fiel mir sofort auf, wie abgemagert er war. Hätte ich vorher gewusst, dass ich ihn in diesem Zustand antreffen würde, wäre ich noch beim Metzger vorbeigefahren, um ihm ein paar Knochen zu besorgen. Es war wirklich traurig, ein Tier in einer so erbärmlichen Verfassung zu sehen.
 
 Dieses Bild hat sich mir genauso tief ins Gedächtnis eingebrannt wie das der wohlgenährten Füchse mit glänzendem Fell, denen ich rund 15 Jahre später beim Pilzesuchen begegnete. Wahrscheinlich hatten sich die Füchse nachts in einen Hühnerstall geschlichen und sich an dem gütlich getan, was sie dort fanden. Der Wolf hingegen fand damals offenbar keine Schafherden mehr, mit denen er seinen Hunger hätte stillen können.
+
+
+ - Islares "Playa Arenillas: 
+[**In der „Bar“ nebenan**](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/04_Camino-del-Norte_2018-X/Etappe-09_Pube%C3%B1a_Islares-Playa-Arenillas.md)
 
 <details>
 <summary></summary>
@@ -60,7 +64,7 @@ Dieses Bild hat sich mir genauso tief ins Gedächtnis eingebrannt wie das der wo
 #### Quando era pequeno, 
 contavam-me histórias sobre os lobos maus. Uma delas era sobre um rapaz de Vila Boa que, durante a noite, queria ir visitar a namorada à Aldeia Nova. Não muito longe da antiga casa do guarda-florestal, já no meio da «Serra», foi cercado por lobos e procurou refúgio junto a um penedo. Mas, aparentemente, nem ali conseguiu escapar.
 
-Já não me lembro exatamente de como a história se desenrolava. Se bem me recordo, tocaram os sinos quando deram pela falta do rapaz. Mas, quando as pessoas chegaram junto daquele penedo, já era tarde demais. Creio que, desde então, aquele penedo passou a ser conhecido por «Penedo do Sino».
+Já não me lembro exatamente de como a história se desenrolava. Se bem me recordo, tocaram os sinos quando deram pela falta do rapaz. Mas, quando os habitantes da aldeia chegaram junto daquele penedo, já era tarde demais. Creio que, desde então, aquele penedo passou a ser conhecido por «Penedo do Sino».
 
 - **Penedo:** Fels (DE), Roca (ES), Rock (EN)
 - **Sino:** Glocke (DE), Campana (ES), Bell (EN)
@@ -72,6 +76,10 @@ Outro episódio, desta vez daqueles que despertavam mais compaixão pelos lobos,
 O meu pai parou. Também um senhor que passava de carro parou, e juntos corremos até ao animal para o observarmos mais de perto. Quando o vi, reparei imediatamente como estava magro. Se soubesse de antemão que o ia encontrar naquele estado, ainda teria passado pelo talho para lhe arranjar uns ossos. Era realmente triste ver um animal numa condição tão deplorável.
 
 Esta imagem ficou-me tão profundamente gravada na memória como a dos raposos bem alimentados, de pelo brilhante, que encontrei cerca de 15 anos mais tarde, quando andava à procura de cogumelos. Provavelmente, os raposos tinham-se esgueirado durante a noite para dentro de um galinheiro e tinham-se regalado com o que lá encontraram. Já o lobo, naquela altura, aparentemente, deixara de encontrar rebanhos de ovelhas que lhe matassem a fome.
+
+ - Islares "Playa Arenillas: 
+[**No «bar» ao lado**](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/04_Camino-del-Norte_2018-X/Etappe-09_Pube%C3%B1a_Islares-Playa-Arenillas.md)
+
 
 ----
 
@@ -104,7 +112,7 @@ _– cuando el mundo aún estaba en orden y los bosques todavía eran escenario 
 #### Cuando era pequeño, 
 me contaban historias sobre los lobos malos. Una de ellas trataba sobre un joven de Vila Boa que, durante la noche, quería ir a visitar a su novia a Aldeia Nova. No muy lejos de la antigua casa del guarda forestal, ya en medio de la «Serra», fue rodeado por lobos y buscó refugio junto a un peñasco (_penedo_). Pero, al parecer, ni siquiera allí logró escapar.
 
-Ya no recuerdo exactamente cómo se desarrollaba la historia. Si mal no recuerdo, tocaron las campanas cuando echaron en falta al muchacho. Pero cuando la gente llegó junto a aquel peñasco, ya era demasiado tarde. Creo que, desde entonces, aquella roca pasó a conocerse como «Penedo do Sino».
+Ya no recuerdo exactamente cómo se desarrollaba la historia. Si mal no recuerdo, tocaron las campanas cuando echaron en falta al muchacho. Pero cuando los habitantes del pueblo llegó junto a aquel peñasco, ya era demasiado tarde. Creo que, desde entonces, aquella roca pasó a conocerse como «Penedo do Sino».
 
 - **Penedo:** Peñasco, roca
 - **Sino:** Campana
@@ -116,6 +124,9 @@ Otro episodio, esta vez de los que despertaban más compasión por los lobos, oc
 Mi padre se detuvo. También paró un señor que pasaba en coche, y juntos corrimos hacia el animal para observarlo más de cerca. Cuando lo vi, me di cuenta de inmediato de lo delgado que estaba. Si hubiera sabido de antemano que iba a encontrarlo en aquel estado, habría pasado antes por la carnicería para conseguirle unos huesos. Era realmente triste ver a un animal en una condición tan deplorable.
 
 Esta imagen se me quedó tan profundamente grabada en la memoria como la de los zorros bien alimentados y de pelaje brillante que encontré unos 15 años más tarde, cuando iba buscando setas. Probablemente, los zorros se habían colado durante la noche en algún gallinero y se habían dado un festín con lo que encontraron allí. El lobo, en cambio, por aquel entonces aparentemente ya no encontraba rebaños de ovejas con los que saciar su hambre.
+
+- Islares "Playa Arenillas: 
+[**En el «bar» de al lado**](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/04_Camino-del-Norte_2018-X/Etappe-09_Pube%C3%B1a_Islares-Playa-Arenillas.md)
 
 ---
 
@@ -161,6 +172,9 @@ Another episode—this time one that evoked deep compassion for wolves—happene
 My father pulled over. A gentleman passing by in a car stopped as well, and together we ran toward the animal to get a closer look. As soon as I saw the wolf, I noticed how emaciated he was. Had I known beforehand that I would find him in that state, I would have stopped by the butcher’s to get him some bones. It was truly heartbreaking to see an animal in such a pitiful condition.
 
 That image stayed as deeply etched in my memory as that of the well-fed, glossy-coated foxes I came across about 15 years later while foraging for mushrooms. The foxes had probably sneaked into a chicken coop during the night and feasted on whatever they found inside. The wolf, on the other hand, had apparently long since stopped finding flocks of sheep to satisfy his hunger.
+
+ - Islares "Playa Arenillas: 
+[**In the ‘bar’ next door**](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/04_Camino-del-Norte_2018-X/Etappe-09_Pube%C3%B1a_Islares-Playa-Arenillas.md)
 
 ---
 

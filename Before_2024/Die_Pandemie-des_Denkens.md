@@ -55,8 +55,8 @@ Depois de muito procurar um quarto, pensei que finalmente tinha encontrado aloja
 
 <details>
 <summary>©</summary>
-#### O sobrinho
 
+#### O sobrinho
 Ao fim da tarde de um dia, entrei no pequeno e bonito pátio interior, com jardim, mesas, terraços e bancos onde nos podíamos sentar. No entanto, todo aquele espaço estava equipado com câmaras de videovigilância – algo de que até àquele dia não tinha conhecimento e sobre o qual também não me tinham informado quando ali me instalei.
 
 Nesse dia conheci um hóspede neerlandês que, segundo me contou, tinha alugado um quarto apenas por uma noite, tal como eu. A senhoria e o sobrinho também estavam presentes.
