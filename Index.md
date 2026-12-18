@@ -1,7 +1,7 @@
 🔁 [ Os Caminhos](https://github.com/GomesDeSa-JA/Camino-del-Salvador_2023-2025/blob/main/Os_Caminhos.md)
 ### Index 
 #### 🔠 [ A ](#A) · [ B ](#B) · [ C ](#C) · [ D ](#D) · [ E ](#E) · [ F ](#F) · [ G ](#G) · [ H ](#H) · [ I ](#I) · [ J ](#J) · [ K ](#K) · [ L ](#L) · [ M ](#M) · [ N ](#N) · [ O ](#O) · [ P ](#P) · [ Q ](#Q) · [ R ](#R) · [ S ](#S) · [ T ](#T) · [ U ](#U) · [ V ](#V) · [ W ](#W) · [ X ](#X) · [ Y ](#Y) · [ Z ](#Z)
-### A – F
+#### A – F
 ---
 #### A
 [🔠](#Index) 
@@ -14,7 +14,7 @@
 ---
 #### Advogada(s)
 
--  [Vila Praia de Ancora → Nelas](20221007-000000_Vila-Praia-de-Ancora_Nelas.md)
+-  [Vila Praia de Ancora → Nelas](202205-202506_O-Processo/20221007-000000_Vila-Praia-de-Ancora_Nelas.md)
 - 
 -  [Rechnung ohne Rechtsberatung](202205-202506_O-Processo/20230203_Rechnung-ohne-Rechtsberatung.md)
 - 
@@ -37,7 +37,7 @@
 	-  Comportamento e confiança
 	-  Comportamiento y confianza
 - 
--  [20220516-17_Belmonte](202205-202506_O-Processo/20220516-17_Belmonte.md)
+-  [Belmonte](202205-202506_O-Processo/20220516-17_Belmonte.md)
 - 
 -  [Bernoulli-Effekt](Outros-Temas/Bernoulli-Effekt.md)
 - 

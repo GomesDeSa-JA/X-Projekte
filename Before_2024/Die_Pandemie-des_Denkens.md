@@ -40,7 +40,7 @@ Im Radio wurde diese für portugiesische Verhältnisse ungewöhnliche Wetterlage
 
 Einer dieser Anrufer war ein Lkw-Fahrer, der gerade aus Nordeuropa zurückgekommen war. Er beschwerte sich darüber, dass Portugal offenbar nicht einmal bei vergleichsweise geringen Schneemengen in der Lage sei, die Straßen befahrbar zu halten, während die nordeuropäischen Länder selbst mit wesentlich extremeren Wetterbedingungen problemlos zurechtkämen.
 
-Meine Frage dazu lautet: Sollte Portugal vielleicht ebenfalls einen Eisbrecher anschaffen, so wie Finnland – für den Fall, dass der Atlantik auch in unseren Breitengraden einmal zufriert?
+**Meine Frage dazu lautet:** Sollte Portugal vielleicht ebenfalls einen Eisbrecher anschaffen, so wie Finnland – für den Fall, dass der Atlantik auch in unseren Breitengraden einmal zufriert?
 
 [Top](#Top)
 </details>
@@ -85,7 +85,7 @@ Esta situação meteorológica, invulgar para a realidade portuguesa, foi amplam
 
 Um desses ouvintes foi um camionista que acabara de regressar do Norte da Europa. Manifestou a sua indignação pelo facto de Portugal aparentemente não ser capaz de manter as estradas transitáveis nem sequer com quantidades relativamente pequenas de neve, enquanto os países do Norte da Europa conseguiam fazê-lo sem problemas, mesmo perante condições meteorológicas muito mais extremas.
 
-A minha pergunta é a seguinte: Será que Portugal também deveria adquirir um quebra-gelos, tal como a Finlândia, para o caso de o Atlântico também congelar nas nossas latitudes?
+**A minha pergunta é a seguinte:** Será que Portugal também deveria adquirir um quebra-gelos, tal como a Finlândia, para o caso de o Atlântico também congelar nas nossas latitudes?
 
 [Top](#Top)
 </details>
@@ -170,7 +170,7 @@ The weather conditions, which were rather unusual by Portuguese standards, were 
 
 One of the callers was a lorry driver who had just returned from Northern Europe. He complained that Portugal apparently could not keep its roads passable even when there was relatively little snow, whereas the countries of Northern Europe managed to do so without difficulty, even under far more extreme weather conditions.
 
-My question is this: Should Portugal perhaps acquire an icebreaker too, just like Finland, in case the Atlantic freezes over at our latitudes as well?
+**My question is this:** Should Portugal perhaps acquire an icebreaker too, just like Finland, in case the Atlantic freezes over at our latitudes as well?
 
 [Top](#Top)
 

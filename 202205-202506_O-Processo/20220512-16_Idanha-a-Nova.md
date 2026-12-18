@@ -1,9 +1,9 @@
  - [Index](../Index.md)
+###### Top
 ### Idanha-a-Nova
 - **12 a 16 de Maio de 2022,** Idanha-A-Nova
 
 ![](20220512-180000_20220429-210000.webp)
-
 #### 🇩🇪 Die Suche
 
 In der Region Beira-Baixa waren die Mieten niedriger als im Rest des Landes. Covilhã und Portalegre habe ich außer Acht gelassen, da ich dort bereits im Dezember 2021 gewesen war. Die Gegend um Marão hat mir gefallen.
@@ -24,6 +24,7 @@ Eine wirklich weiße und offene Stadt mit guten Zug- und Busverbindungen nach Li
 
 > **Im Mai 2022 habe ich in der Jugendherberge von Idanha-a-Nova übernachtet, aber heute, am 09.12.2026 um 20:57 Uhr, würde ich in der Jugendherberge von Castelo Branco buchen, da ich nicht weiß, ob man dort nach dem Umbau zum Studentenwohnheim noch Gäste aufnehmen würde, die bereits fast 60 sind.**
 
+[Top](#Top)
 
 <details>
 <summary>This photo isn't fake.</summary>
@@ -111,6 +112,8 @@ Uma cidade verdadeiramente branca e aberta, com boas ligações de comboio e aut
 
 > **Em maio de 2022, fiquei alojado no albergue da juventude de Idanha-a-Nova, mas hoje, a 9 de dezembro de 2026, às 20h57, reservaria no albergue da juventude de Castelo Branco, pois não sei se, após a remodelação para residência de estudantes, ainda aceitariam hóspedes com quase 60 anos.**
 
+[Top](#Top)
+
 ![](media-0/20220512-204006.webp)
 
 <details>
@@ -159,6 +162,7 @@ Una ciudad realmente blanca y abierta, con buenas conexiones de tren y autobús 
 
 > **En mayo de 2022 me alojé en el albergue juvenil de Idanha-a-Nova, pero hoy, 9 de diciembre de 2026 a las 20:57, reservaría en el albergue juvenil de Castelo Branco, ya que no sé si, tras la reforma para convertirlo en residencia de estudiantes, seguirían admitiendo allí a huéspedes que ya tienen casi 60 años.**
 
+[Top](#Top)
 ![](media-0/20220514-094826.webp)
 
 ![](media-0/20220514-094920.webp)
@@ -180,6 +184,8 @@ A truly white and open city with good train and bus connections to Lisbon and Gu
 >**5 August 2024, 12:57 The Idanha-a-Nova local council is to renovate the former youth hostel and convert it into a student hall of residence – with an investment of over 1.2 million euros.**
 
 > **In May 2022, I stayed at the youth hostel in Idanha-a-Nova, but today, on 9 December 2026 at 8.57 pm, I would book a room at the youth hostel in Castelo Branco, as I don’t know whether, once it has been converted into student accommodation, they would still accept guests who are already nearly 60.**
+
+[Top](#Top)
 
 ![](media-0/20220514-095057.webp)
 **Foto do  Museu  ... de Idanha-a-Nova ↑** 
@@ -218,6 +224,7 @@ or
 ![](media-0/20220515-201624.webp)
 
 ---
+[Top](#Top)
 ### ➢
 
 ↪ [20220516-17_Belmonte](20220516-17_Belmonte.md)

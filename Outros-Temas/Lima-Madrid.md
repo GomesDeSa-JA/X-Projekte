@@ -1,5 +1,4 @@
  - [Index](../Index.md)
- - 
 #### 🇩🇪  Ein krasser Gegensatz
 
 Ein krasser Gegensatz zwischen der **streng regulierten Bürokratie der Deutschen Bahn** und dem **völligen Mangel an Kontrolle bei Carris** in Lissabon, wo einfach nicht zertifizierte Kabel verlegt wurden. Ein weiterer Aspekt für einen **vergleichenden Kommentar*
