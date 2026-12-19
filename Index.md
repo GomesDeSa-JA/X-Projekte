@@ -38,6 +38,10 @@
 	-  Comportamiento y confianza
 - 
 -  [Belmonte](202205-202506_O-Processo/20220516-17_Belmonte.md)
+	-  Ein Weizenbier im Angebot und eine „Quinta“ zu verkaufen
+	-  Uma cerveja de trigo em promoção e uma quinta à venda
+	-  Una cerveza de trigo de oferta y una «quinta» en venta
+	-  A Wheat Beer on Special Offer and a Quinta for Sale
 - 
 -  [Bernoulli-Effekt](Outros-Temas/Bernoulli-Effekt.md)
 - 
