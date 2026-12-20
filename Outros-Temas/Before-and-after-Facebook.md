@@ -56,11 +56,11 @@ Den mit dem lahmen Esel.
 
 Ach ja, jetzt weiß ich! Der Ärmste musste die Mehlsäcke schleppen.
 
-Wann ist er gestorben?
+**Wann ist er gestorben?**
 
-Der Esel?
+**Der Esel?**
 
-Nein, die Comadre.
+**Nein, die Comadre.**
 
 Ich muss sehen, ob ich mich noch erinnere. Also, sie starb, als ich noch nicht mit der Ziegenherde in die Berge ging. Damals gab es in unserem Dorf keine Schule. Schon als kleine Kinder mussten wir das Vieh hüten. Und selbst wenn es eine Schule gegeben hätte, wäre kein Geld für Papier und Tinte da gewesen. Außerdem mussten wir bei der Feldarbeit helfen und konnten nicht die ganze Nacht bei einer Petroleumlampe lernen. Das ging nicht, _davon wurden einem die Augen kaputt_, und Petroleum war teuer.
 
@@ -68,6 +68,14 @@ Gott möge ihr im Himmel ein kleines beleuchtetes Plätzchen geben, denn wir hie
 
 Sie sind gestorben, bevor sie erleuchtet werden konnten.
 
+----
+> **Info:**  *Die Pointe entsteht dadurch, dass die Frage „Quando é que nasceu?“ beziehungsweise „Quando é que morreu?“ offen lässt, auf wen sie sich bezieht.*
+>*Im Deutschen ist das schwieriger, weil man normalerweise fragen würde:*
+>- *Wann ist er gestorben?*
+> - *Wann ist sie gestorben?*
+
+>*Damit wäre das Geschlecht bereits festgelegt und das Missverständnis verschwunden.*
+> Im Portugiesischen und Spanischen funktioniert.
 ---
 
 Wenn ich mich an die Geschichten erinnere, die in den Kneipen oder auf Volksfesten erzählt wurden, fällt mir auf, wie wenig es damals brauchte, um ein Gespräch in Gang zu bringen. Jemand erzählte, woher er kam, und schon stellte sich heraus, dass einer der Anwesenden jemanden aus dem betreffenden Dorf kannte. Das genügte, um Geschichten über familiäre Verbindungen, tragische Ereignisse, Hochzeiten und sogar über Menschen auszutauschen, die man selbst überhaupt nicht kannte, die aber irgendwann in Brasilien, Afrika oder Indien gewesen waren.
@@ -388,17 +396,28 @@ The one with the lame donkey.
 
 Oh yes, now I remember! Poor thing, it had to carry the sacks of flour.
 
-When did it die?
+**When did it die?**
 
-The donkey?
+**The donkey?**
 
-No, the Comadre.
+**No, the Comadre.**
 
 Let me see if I can remember. Well, she died when I was still too young to take the goat herd up into the hills. In those days, there was no school in our village. From a very young age, we had to look after the livestock. And even if there had been a school, there would have been no money for paper and ink. Besides, we had to help with the farm work. Studying all night by the light of a paraffin lamp was out of the question too. _It would ruin your eyesight_, and paraffin was expensive.
 
 May God grant her a little illuminated corner in Heaven, because down here, in the light of the darkness of night, we are left blind.
 
 **They died before they could be enlightened.**
+
+---
+
+> **Note:**  *The punchline arises from the fact that the questions “Quando é que nasceu?” and “Quando é que morreu?” leave it open as to whom they refer.*
+
+ “Quando é que morreu?” can mean: 
+*When did he die?* 
+*When did she die?*
+**When did it die?**
+
+>*This would already specify the gender and clear up any misunderstanding.*
 
 ---
 
