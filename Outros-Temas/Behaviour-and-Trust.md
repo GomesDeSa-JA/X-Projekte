@@ -43,6 +43,8 @@ Ob eine Pilgerherberge die Küche sperrt oder eine Firma pleitegeht – der Koll
 
 **Fazit: *Es braucht überraschend wenig Sand im Getriebe, um eine Maschine zu stoppen. Oft reichen 10 % rücksichtsloses Verhalten, um die restlichen 90 % einer Gruppe zu lähmen oder zu zwingen, sich radikal anzupassen.***
 
+[🇩🇪 Visuelle Theaterstück](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/04_Camino-del-Norte_2018-X/Etappe-16_Serdio_Poo-de-Llanes.md)
+
 ----
 
 ### 🇵🇹 Comportamento e confiança
@@ -75,6 +77,8 @@ No entanto, a investigação científica aponta para limiares surpreendentemente
 </details>
 
 **Conclusão: *basta surpreendentemente pouca areia nos engrenagens para parar uma máquina. Muitas vezes, bastam 10 % de comportamento irresponsável para paralisar os restantes 90 % de um grupo ou forçá-los a adaptar-se radicalmente.*** 
+
+[🇵🇹 Peça de Teatro Visual](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/04_Camino-del-Norte_2018-X/Etappe-16_Serdio_Poo-de-Llanes.md)
 
 ---
 
@@ -109,6 +113,8 @@ Sin embargo, las investigaciones científicas revelan umbrales sorprendentemente
 
 **Conclusión: *basta con muy poca arena en los engranajes para detener una máquina. A menudo, basta con un 10 % de comportamiento desconsiderado para paralizar al 90 % restante de un grupo u obligarlo a adaptarse radicalmente.***
 
+[🇪🇸 Obra de Teatro Visual](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/04_Camino-del-Norte_2018-X/Etappe-16_Serdio_Poo-de-Llanes.md)
+
 ---
 ### 🇬🇧 Behaviour and Trust
 
@@ -141,9 +147,13 @@ However, research points to surprisingly precise thresholds across various conte
 
 **Conclusion: *It takes surprisingly little sand in the works to bring a machine to a halt. Often, just 10 per cent of reckless behaviour is enough to paralyse the remaining 90 per cent of a group or force them to adapt radically.***
 
+[🇬🇧 Visual Theatre Piece](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/04_Camino-del-Norte_2018-X/Etappe-16_Serdio_Poo-de-Llanes.md)
+
 ---
 
 ### ➢
+
+
 
 **↪** [Index](../Index.md)
 
