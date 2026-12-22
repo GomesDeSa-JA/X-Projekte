@@ -292,7 +292,11 @@
 - 
 -  [Perdido em Seixas](202205-202506_O-Processo/20220901-130000_Perdido-em-Seixas_Minho.md)
 -  
-- 
+- [Preparations for the Return](202205-202506_O-Processo/202109-20220505_Preparations_for_the_Return.md)
+	-  Vorbereitungen für die Rückkehr
+	-  **Preparações para o regresso**
+	-  Preparativos para el regreso
+	
 ---
 #### Processo Judicial
 
@@ -329,7 +333,7 @@
 - 
 -  [O Regresso –Readme– ](202205-202506_O-Processo/Readme_O-Regresso.md)
 - 
--   [202205_O-Retorno-Index](202205-202506_O-Processo/202205_O-Retorno-Index.md)
+-   [202109-202205_O-Retorno-Index](202109-202205_O-Retorno-Index.md)
 -  
 -   [Readme_As-rendas_e-os-preços-acessíveis](Readme_As-rendas_e-os-preços-acessíveis.md)
 - 
