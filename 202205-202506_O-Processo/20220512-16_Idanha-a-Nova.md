@@ -26,6 +26,10 @@ Eine wirklich weiße und offene Stadt mit guten Zug- und Busverbindungen nach Li
 
 [Top](#Top)
 
+- **Dieses Foto ist keine Täuschung.**
+- **Esta fotografia não é uma ilusão.**
+- **Esta foto no es un engaño.**
+
 <details>
 <summary>This photo isn't fake.</summary>
 
@@ -39,11 +43,6 @@ Eine wirklich weiße und offene Stadt mit guten Zug- und Busverbindungen nach Li
 </details>
 
 ---
-
-- **Dieses Foto ist keine Täuschung.**
-- **This photo isn't fake.**
-- **Esta fotografia não é uma ilusão.**
-- **Esta foto no es un engaño.**
 
 ![](media-0/20220512-170025-.webp)
 

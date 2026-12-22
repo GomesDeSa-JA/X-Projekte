@@ -17,7 +17,7 @@
 
 Diese Prepaid-Kreditkarte beantragte ich im Rahmen meiner Vorbereitungen auf meine Rückkehr. Bis zu diesem Zeitpunkt hatte ich noch keine Bankkarte der BCP.
 
-Der maximale Kontostand dieser Prepaid-Kreditkarte belief sich zwischen dem 14. September 2021 und August 2025 auf „0,00 Euro“. Das genaue Datum, an dem die Karte endgültig aufgelöst wurde, muss ich noch überprüfen.
+Der maximale Kontostand dieser Prepaid-Kreditkarte belief sich zwischen dem 14. September 2021 und August 2025 auf **„0,00 Euro“**. Das genaue Datum, an dem die Karte endgültig aufgelöst wurde, muss ich noch überprüfen.
 
 Der Grund, weshalb ich diese Karte in einem derart bedauernswerten Zustand zurückgelassen habe, war meine Entscheidung, mich darum zu kümmern, sobald ich endgültig nach Portugal zurückgekehrt wäre.
 
@@ -33,7 +33,7 @@ Dabei sind zwei Groschen in einer löchrigen Hosentasche, mitten im Dschungel, w
 
 Solicitei este cartão de crédito pré-pago no âmbito dos preparativos para o meu regresso. Até àquela data, ainda não tinha nenhum cartão bancário do BCP.
 
-O saldo máximo deste cartão de crédito pré-pago manteve-se nos «0,00 euros» entre 14 de setembro de 2021 e agosto de 2025. Ainda terei de confirmar a data exata em que o cartão foi definitivamente cancelado.
+O saldo máximo deste cartão de crédito pré-pago manteve-se nos **«0,00 euros»** entre 14 de setembro de 2021 e agosto de 2025. Ainda terei de confirmar a data exata em que o cartão foi definitivamente cancelado.
 
 A razão pela qual deixei este cartão num estado tão lamentável foi ter decidido tratar do assunto assim que regressasse definitivamente a Portugal.
 
@@ -48,7 +48,7 @@ No entanto, dois tostões no bolso de umas calças esburacadas, no meio da selva
 
 Solicité esta tarjeta de crédito prepago como parte de los preparativos para mi regreso. Hasta esa fecha, todavía no tenía ninguna tarjeta bancaria del BCP.
 
-El saldo máximo de esta tarjeta de crédito prepago se mantuvo en «0,00 euros» entre el 14 de septiembre de 2021 y agosto de 2025. Todavía tengo que comprobar la fecha exacta en la que se canceló definitivamente la tarjeta.
+El saldo máximo de esta tarjeta de crédito prepago se mantuvo en **«0,00 euros»** entre el 14 de septiembre de 2021 y agosto de 2025. Todavía tengo que comprobar la fecha exacta en la que se canceló definitivamente la tarjeta.
 
 La razón por la que dejé esta tarjeta en un estado tan lamentable fue que había decidido ocuparme del asunto en cuanto regresara definitivamente a Portugal.
 
@@ -64,7 +64,7 @@ Pero dos monedas en el bolsillo agujereado de unos pantalones, en medio de la se
 
 I applied for this prepaid credit card as part of my preparations for returning to Portugal. Until then, I did not have a bank card issued by BCP.
 
-The balance on this prepaid credit card remained at “€0.00” from 14 September 2021 until August 2025. I still need to check the exact date on which the card was finally cancelled.
+The balance on this prepaid credit card remained at **“€0.00”** from 14 September 2021 until August 2025. I still need to check the exact date on which the card was finally cancelled.
 
 The reason I left this card in such a sorry state was that I had decided to deal with the matter once I had returned to Portugal for good.
 
