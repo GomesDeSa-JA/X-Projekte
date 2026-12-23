@@ -153,6 +153,11 @@
 	-  Facebook – Antes de hoje
 	-  Facebook – davor
 - 
+- [Die Franzosen und die Ausländer ](Outros-Temas/Os_Franceses.md)
+	- The French and the foreigners 
+	- Os franceses e os estrangeiros 
+	- Los franceses y los extranjeros 
+
 -  [Fumadinha](202205-202506_O-Processo/20220521-19h00_Fumadinha.md)
 - 
 ---

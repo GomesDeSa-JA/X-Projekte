@@ -462,7 +462,6 @@ This also led to disputes, because the land behind the São Matias chapel was le
 
 As “Bola” gradually became an established part of village culture in the early 1980s, discussions began about where a proper football pitch should be built. In the end, it was constructed on the outskirts of the village, overlooking São Matias da Serra, which belongs to the neighbouring village of Veiga.
 
-
 <details>
 <summary>🌿</summary>
 
@@ -552,6 +551,8 @@ In August, matches were held between the emigrants and those who had stayed behi
 From 1985 onwards, football had become a regular part of leisure time. Unfortunately, there were no longer enough youngsters to put together two teams.
 
 Fortunately, the children – the “rapazes” or “garotos” – no longer had to put up with quite so many remarks and taunts. If we condensed all the comments heard over a period of more than ten years into a single account, one might get the impression that the children were constantly being picked on. **But compared with life in today's big cities, we enjoyed almost paradisiacal freedom back then.**
+
+[[Os_Franceses]]
 
 #### My mental picture
 

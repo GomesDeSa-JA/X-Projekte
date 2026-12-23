@@ -92,9 +92,11 @@ Organizar uma viagem até lá de autocarro é uma verdadeira aventura.
 Organising a trip there by bus is a real adventure.
 
 - 🇪🇸 Fui a Vila Nova de Paiva
+
 Organizar un viaje para ir allí en autobús es toda una aventura.
 
 - 🇩🇪 Ich bin nach Vila Nova de Paiva gefahren
+
 Eine Busfahrt dorthin zu organisieren, ist ein echtes Abenteuer.
 
 ![](media_0/20210914-102400_BCP_Cartao-Prepago2.webp)
