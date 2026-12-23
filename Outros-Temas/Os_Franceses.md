@@ -53,10 +53,10 @@ Genau in diesem Moment kam Boaventura vom Feld zurück. Als er das Auto sah, des
 
 ---
 
+#### **Hintergrund**
+
 <details>
 <summary>📍</summary>
-
-#### **Hintergrund**
 
 „Der Franzose“ oder auch die „Avecs“ war eine Bezeichnung, die die Portugiesen in den achtziger und frühen neunziger Jahren für ihre Landsleute verwendeten, die nach Frankreich ausgewandert waren.
 
@@ -83,7 +83,7 @@ Wenn er dagegen nicht anhielt, um Hallo zu sagen, und auch keine Getränke spend
 <details>
 <summary>🌿</summary>
 
-##### Wir befinden uns
+#### Wir befinden uns
 in den 80er Jahren, einer Zeit, in der ein „Ausländer“ – so nannte man damals diejenigen, die ausgewandert waren – den Eindruck erwecken konnte, man könne im Ausland schnell reich werden. Es genügte, mit einem Auto und einem Haus zurückzukehren, das auf einem geerbten Grundstück errichtet worden war und dessen Entwurf ein Architekt einfach mit Bleistift auf einem Blatt Papier im A3-Format mit Hilfe eines Lineals gezeichnet hatte.
 
 Tatsächlich arbeiteten viele Portugiesen bis zu zwölf Stunden am Tag, auch an den Wochenenden. Viele waren mit der Absicht aufgebrochen, später zurückzukehren. Bevor sie ihre reguläre Arbeit aufnahmen, fanden sie noch Wege, etwas Geld dazuzuverdienen, indem sie Büros oder Arztpraxen putzten, in der Landwirtschaft oder im Baugewerbe arbeiteten. Wenn ich mich recht erinnere, nannte man diese Jobs „biscates“.**
@@ -114,7 +114,7 @@ Es gab jedoch auch Fälle, in denen diese jungen Frauen von portugiesischen Arbe
 
 - **Einer der Gründe, warum solche Ausbeutungssituationen relativ selten vorkamen, lag darin, dass sich alle kannten und letztendlich alles ans Licht kam. Hätte sich die Situation in einem anonymeren Umfeld ereignet, hätte es wahrscheinlich viel mehr Missbräuche gegeben.**
 
-> > **„Der Franzose“**, **„Der Schweizer“** , **„der Brasilianer“** , **„der Deutsche“**, **„die Ausländer“** oder **„die Auswanderer“** *waren geläufige Bezeichnungen im Dorf für diejenigen, die in andere Länder ausgewandert waren. Unabhängig davon, in welches Land sie gegangen waren, gab es jedoch eine Bezeichnung, die für alle galt:* **„Der Auswanderer“**.
+>  **„Der Franzose“**, **„der Schweizer“** , **„der Brasilianer“** , **„der Deutsche“**, **„die Ausländer“** oder **„die Auswanderer“** *waren geläufige Bezeichnungen im Dorf für diejenigen, die in andere Länder ausgewandert waren. Unabhängig davon, in welches Land sie gegangen waren, gab es jedoch eine Bezeichnung, die für alle galt:* **„Der Auswanderer“**.
 
 </details>
 
@@ -174,7 +174,7 @@ Foi precisamente nesse momento que Boaventura regressava do campo. Ao ver o auto
 <details>
 <summary>📍</summary>
 
-##### «O Francês» ou os «Avecs» 
+#### «O Francês» ou os «Avecs» 
 eram expressões utilizadas pelos portugueses, durante os anos 80 e o início dos anos 90, para designar os emigrantes portugueses que tinham ido viver e trabalhar para França.
 
 **Alguns desses emigrantes**, quando regressavam com os seus automóveis, faziam questão de ostentar um estilo de vida que, na realidade, nem sequer tinham. Por vezes, o seu comportamento era um pouco arrogante e gostavam de mostrar uma prosperidade que supostamente tinham alcançado no estrangeiro.
@@ -200,7 +200,7 @@ Se, pelo contrário, o francês não parava para cumprimentar ninguém nem pagav
 <details>
 <summary>🌿</summary>
 
-##### Estamos nos anos 80, uma época em que um «estrangeiro»
+#### Estamos nos anos 80, uma época em que um «estrangeiro»
 
 – era assim que se chamavam aqueles que tinham emigrado – conseguia criar a ilusão de que era possível enriquecer rapidamente no estrangeiro. Bastava regressar com um automóvel e uma casa construída num terreno herdado, cujo projeto um arquiteto tinha desenhado simplesmente a lápis, numa folha de papel de formato A3, com a ajuda de uma régua.
 
@@ -232,7 +232,7 @@ Contudo, também havia casos em que essas jovens eram exploradas por patrões po
 
 - **Uma das razões pelas quais estas situações de exploração eram relativamente pouco frequentes residia no facto de todos se conhecerem e de tudo acabar por se tornar público. Se a situação tivesse ocorrido num contexto mais anónimo, provavelmente teria havido muito mais abusos.**
 
-> >  **«O Francês»**, **«O Suíço»** , **«O Brasileiro»**, **«O Alemão»**, **«Os Estrangeiros»** ou **«Os Emigrantes»** *eram designações correntes utilizadas na aldeia para identificar aqueles que tinham emigrado para outros países. No entanto, independentemente do país para onde tinham partido, havia uma designação que servia para todos:* **«O Emigrante».**
+>  **«O Francês»**, **«O Suíço»** , **«O Brasileiro»**, **«O Alemão»**, **«Os Estrangeiros»** ou **«Os Emigrantes»** *eram designações correntes utilizadas na aldeia para identificar aqueles que tinham emigrado para outros países. No entanto, independentemente do país para onde tinham partido, havia uma designação que servia para todos:* **«O Emigrante».**
 
 </details>
 
@@ -246,7 +246,7 @@ Contudo, também havia casos em que essas jovens eram exploradas por patrões po
 <details>
 <summary>©</summary>
 
-##### Antes de llegar al pueblo,
+#### Antes de llegar al pueblo,
 se detuvo para saludar a Boaventura, que se había quedado en la tierra y se dirigía al campo con su «carro de vacas». Apenas empezó a saludarlo, ya estaba desahogándose:
 
 «Aquí, por las carreteras de Portugal, hay que llevar una llave de ruedas a mano y, durante el viaje, abrir la puerta del coche para apretar los tornillos de las ruedas. Es que, con estas carreteras asfaltadas, irregulares y llenas de baches, los tornillos se aflojan continuamente.
@@ -295,7 +295,7 @@ Justo en ese momento, Boaventura regresaba del campo. Al ver el coche con la par
 #### «El francés» o los «Avecs» 
 eran expresiones que los portugueses utilizaban durante los años ochenta y principios de los noventa para referirse a los emigrantes portugueses que se habían marchado a Francia.
 
-Algunos de estos emigrantes, cuando regresaban con sus coches, presumían de un estilo de vida que en realidad ni siquiera tenían. A veces mostraban un comportamiento algo arrogante y les gustaba aparentar una prosperidad que supuestamente habían alcanzado en el extranjero.
+**Algunos de estos emigrantes,** cuando regresaban con sus coches, presumían de un estilo de vida que en realidad ni siquiera tenían. A veces mostraban un comportamiento algo arrogante y les gustaba aparentar una prosperidad que supuestamente habían alcanzado en el extranjero.
 
 Por su parte, quienes se habían quedado en el pueblo criticaban ese comportamiento, pero tampoco dejaban tranquilos a los que regresaban mientras no invitaran a unas copas.
 
@@ -318,7 +318,7 @@ Si, por el contrario, el francés no se detenía a saludar a nadie ni invitaba a
 <details>
 <summary>🌿</summary>
 
-##### Estamos en los años ochenta, una época en la que un «extranjero» – 
+#### Estamos en los años ochenta, una época en la que un «extranjero» – 
 así se llamaba a quienes habían emigrado – podía crear la ilusión de que era posible hacerse rico rápidamente en el extranjero. Bastaba con regresar con un automóvil y una casa construida en un terreno heredado, cuyo proyecto un arquitecto había dibujado simplemente a lápiz, en una hoja de papel de formato A3 y con la ayuda de una regla.
 
 La realidad era que muchos portugueses trabajaban hasta doce horas al día, incluidos los fines de semana. Muchos se habían marchado con la intención de regresar más adelante. Antes de comenzar su jornada laboral habitual, todavía buscaban la manera de ganar algún dinero extra limpiando oficinas o consultas médicas, trabajando en la agricultura o en la construcción. Si no recuerdo mal, a estos trabajos los llamaban «biscates», es decir, trabajos ocasionales o chapuzas.
@@ -347,10 +347,10 @@ Para muchas jóvenes, esta era una buena oportunidad, ya que posteriormente pod�
 
 Sin embargo, también hubo casos en los que estas jóvenes fueron explotadas por empresarios portugueses que les encargaban trabajos adicionales, pero les pagaban muy mal, especialmente si se comparaba su remuneración con lo que la patroa recibía por su propio trabajo.
 
-Una de las razones por las que estas situaciones de explotación eran relativamente poco frecuentes era que todo el mundo se conocía y cualquier cosa acababa haciéndose pública. Si la situación se hubiera producido en un entorno más anónimo, probablemente habría habido muchos más abusos.
+- **Una de las razones por las que estas situaciones de explotación eran relativamente poco frecuentes era que todo el mundo se conocía y cualquier cosa acababa haciéndose pública. Si la situación se hubiera producido en un entorno más anónimo, probablemente habría habido muchos más abusos.**
 
 
-> > **«El Francés»** , **«El Suizo»** , **«El Brasileño»**, **«El Alemán»**, **«Los Extranjeros»** o **«Los Emigrantes»** *eran denominaciones habituales en el pueblo para referirse a quienes habían emigrado a otros países. Sin embargo, independientemente del país al que se hubieran marchado, había una denominación que servía para todos:* **«El Emigrante».**
+>  **«El Francés»** , **«El Suizo»** , **«El Brasileño»**, **«El Alemán»**, **«Los Extranjeros»** o **«Los Emigrantes»** *eran denominaciones habituales en el pueblo para referirse a quienes habían emigrado a otros países. Sin embargo, independientemente del país al que se hubieran marchado, había una denominación que servía para todos:* **«El Emigrante».**
 
 </details>
 
@@ -364,7 +364,7 @@ Una de las razones por las que estas situaciones de explotación eran relativame
 <details>
 <summary>©</summary>
 
-##### Before reaching the village, 
+#### Before reaching the village, 
 he stopped to greet Boaventura, who had stayed behind and was heading out to the fields with his “cow cart”. Before he had even properly greeted him, he was already launching into a complaint:
 
 “Here in Portugal, you have to keep a wheel wrench within easy reach and, while driving, open the car door to tighten the wheel nuts. On these tarmacked roads, full of bumps and potholes, the nuts keep working loose.
@@ -407,14 +407,15 @@ Just at that moment, Boaventura was returning from the fields. Seeing the car wi
 
 ---
 
+#### **Background**
+
 <details>
 <summary>📍</summary>
 
-#### **Background**
+#### “The Frenchman”, or the “Avecs”, 
+were terms used by the Portuguese during the 1980s and early 1990s to describe Portuguese emigrants who had moved to France.
 
-“The Frenchman”, or the “Avecs”, were terms used by the Portuguese during the 1980s and early 1990s to describe Portuguese emigrants who had moved to France.
-
-Some of these emigrants, when returning home in their cars, liked to put on a display of a lifestyle they did not actually enjoy. Their behaviour could sometimes be rather arrogant, and they were fond of showing off the prosperity they supposedly had achieved abroad.
+**Some of these emigrants,** when returning home in their cars, liked to put on a display of a lifestyle they did not actually enjoy. Their behaviour could sometimes be rather arrogant, and they were fond of showing off the prosperity they supposedly had achieved abroad.
 
 Those who had stayed behind, meanwhile, criticised this behaviour, but they also wouldn't leave the returning emigrants alone until they had bought them a few drinks.
 
@@ -429,6 +430,8 @@ If, on the other hand, the Frenchman didn't stop to say hello and didn't buy any
 **Note:** “Carro de vacas” literally means “cow cart”: a cart pulled by cows rather than oxen.
 
 </details>
+
+---
 
 #### Another Observation About the French and Other Foreigners
 
@@ -467,7 +470,8 @@ However, there were also cases in which these young women were exploited by Port
 - **One of the reasons why such exploitation was relatively uncommon was that everyone knew each other and everything eventually became public knowledge. Had the situation been more anonymous, there would probably have been far more cases of abuse.**
 
 
->> **“The Frenchman”**  , **‘The Swiss’** , **“The Brazilian”**, **“The German”**, **“The Foreigners”** or *“The Emigrants”** **were common terms used in the village to refer to those who had emigrated to other countries. Regardless of which country they had moved to, however, there was one designation that applied to them all:* **“The Emigrant”.**
+>  **“The Frenchman”**  , **‘The Swiss’** , **“The Brazilian”**, **“The German”**, 
+**“The Foreigners”** or **“The Emigrants”** *were common terms used in the village to refer to those who had emigrated to other countries. Regardless of which country they had moved to, however, there was one designation that applied to them all:* **“The Emigrant”.**
 
 </details>
 
