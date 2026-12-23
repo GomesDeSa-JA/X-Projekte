@@ -21,15 +21,17 @@ er das Dorf erreichte, hielt er an, um Boaventura zu begrüßen, der auf dem Lan
 
 Portugal ist eine Katastrophe! In Frankreich kann man gut und schnell fahren. Hier werden die Autos auf den portugiesischen Straßen innerhalb eines Monats zu reinen Klapperkisten. Eine Katastrophe!“
 
-„Como estás?“
+„Wie geht es dir?“
 
-„Cá vamos nesta vida dura.“
+„So leben wir nun mal in diesem harten Leben.“ ; „Cá vamos/andamos nesta vida dura.“
 
 „Schau mal, du hast aber ein schönes Auto mitgebracht!“
 
-„Sim, este tem 50 cavalos.“
+„Ja, der hat schon 100 Pferdestärken.“
 
-Boaventura warf einen verstohlenen Blick auf das Auto und versuchte herauszufinden, wo sich wohl die fünfzig Pferde unter der Motorhaube versteckten.
+Boaventura warf einen verstohlenen Blick auf das Auto und versuchte herauszufinden, wo sich wohl die vielen Pferde unter der Motorhaube versteckten.
+
+> *Anmerkung: Früher, als man von Pferdestärken sprach, bezeichnete man diese einfach als „Pferde“*
 
 Nachdem der Franzose sich ausgiebig über den erbärmlichen Zustand der portugiesischen Straßen beklagt, die herzliche Wiedersehensbegrüßung hinter sich gebracht und von seinen Erfolgen berichtet hatte, sagte er: „Komm, wir trinken einen!“ Und um zu zeigen, dass er inzwischen auch das Französische beherrschte, fügte er hinzu: **„Avec moi.“**
 
@@ -45,7 +47,7 @@ Der Franzose gab ordentlich Gas, um zu zeigen, was sein Auto leisten konnte. Doc
 
 Genau in diesem Moment kam Boaventura vom Feld zurück. Als er das Auto sah, dessen Vorderteil im Wasser steckte, fragte er trocken:
 
-„Gibst du den Pferden Wasser?“
+**„Gibst du den Pferden Wasser?“**
 
 </details>
 
@@ -58,7 +60,7 @@ Genau in diesem Moment kam Boaventura vom Feld zurück. Als er das Auto sah, des
 
 „Der Franzose“ oder auch die „Avecs“ war eine Bezeichnung, die die Portugiesen in den achtziger und frühen neunziger Jahren für ihre Landsleute verwendeten, die nach Frankreich ausgewandert waren.
 
-Manche dieser Rückkehrer präsentierten mit ihren Autos einen Lebensstil, den sie in Wirklichkeit gar nicht führten. Ihr Auftreten war mitunter etwas arrogant, und sie ließen gerne den Wohlstand heraushängen, den sie angeblich im Ausland erworben hatten.
+**Manche dieser Rückkehrer** präsentierten mit ihren Autos einen Lebensstil, den sie in Wirklichkeit gar nicht führten. Ihr Auftreten war mitunter etwas arrogant, und sie ließen gerne den Wohlstand heraushängen, den sie angeblich im Ausland erworben hatten.
 
 Die Daheimgebliebenen wiederum kritisierten dieses Verhalten, ließen die Rückkehrer aber auch nicht in Ruhe, solange diese nicht ein paar Gläschen spendierten.
 
@@ -88,7 +90,7 @@ Tatsächlich arbeiteten viele Portugiesen bis zu zwölf Stunden am Tag, auch an 
 
 **Es gab Aussagen, die diese Lebensweise gut veranschaulichten. Man sagte:**
 
-„Wenn nur einer arbeitet, reicht das für nichts. Aber wenn beide arbeiten, reicht ein Gehalt, um die Miete zu bezahlen, und vom anderen bleibt noch übrig. Die Nebenjobs reichen für die restlichen Ausgaben, und es bleibt sogar noch etwas für den Urlaub übrig.“
+„Wenn nur einer arbeitet, reicht das für nichts. Aber wenn beide arbeiten, reicht ein Gehalt, um die Miete zu bezahlen, und der anderen bleibt noch übrig. Die Nebenjobs reichen für die restlichen Ausgaben, und es bleibt sogar noch etwas für den Urlaub übrig.“
 
 **Eine andere Aussage, die man oft hörte, lautete:**
 
@@ -135,13 +137,13 @@ Portugal é uma desgraça! Em França, conduz-se bem e depressa. Aqui, nas estra
 
 «Como estás?»
 
-«Cá vamos nesta vida dura.»
+«Cá vamos/andamos nesta vida dura.»
 
 «Olha, pá, trouxeste um bom carro!»
 
-«Sim, este tem 50 cavalos.»
+«Sim, este já tem 100 cavalos.»
 
-Boaventura lançou um olhar de soslaio ao carro, tentando descobrir onde estariam escondidos os cinquenta cavalos debaixo do capô.
+Boaventura lançou um olhar de soslaio ao carro, tentando descobrir onde estariam escondidos tantos cavalos debaixo do capô.
 
 Depois de se ter queixado longamente do estado lamentável das estradas portuguesas, de terem trocado os calorosos cumprimentos próprios de um reencontro e de ter contado os seus sucessos, o francês disse:
 
@@ -161,7 +163,7 @@ O francês carregou no acelerador para mostrar aquilo de que o carro era capaz. 
 
 Foi precisamente nesse momento que Boaventura regressava do campo. Ao ver o automóvel com a frente metida dentro de água, perguntou, com toda a naturalidade:
 
-«Estás a dar de beber aos cavalos?»
+**«Estás a dar de beber aos cavalos?»**
 
 </details>
 
@@ -253,13 +255,13 @@ se detuvo para saludar a Boaventura, que se había quedado en la tierra y se dir
 
 «¿Cómo estás?»
 
-«Aquí vamos, en esta vida dura.»
+«Aquí vamos, en esta vida dura.» ;  «Así vamos/viveamos en esta dura vida».
 
 «¡Vaya, hombre, has traído un buen coche!»
 
-«Sí, este tiene 50 caballos.»
+«Sí, este ya tiene 100 caballos.»
 
-Boaventura lanzó una mirada de reojo al coche, intentando descubrir dónde estarían escondidos los cincuenta caballos debajo del capó.
+Boaventura lanzó una mirada de reojo al coche, intentando descubrir dónde estarían escondidos tantos caballos debajo del capó.
 
 Después de quejarse largamente del lamentable estado de las carreteras portuguesas, de intercambiar los calurosos saludos propios de un reencuentro y de contar sus éxitos, el francés dijo:
 
@@ -279,7 +281,7 @@ El francés pisó el acelerador para demostrar de lo que era capaz su coche. Per
 
 Justo en ese momento, Boaventura regresaba del campo. Al ver el coche con la parte delantera metida en el agua, preguntó con toda tranquilidad:
 
-«¿Estás dando de beber a los caballos?»
+**«¿Estás dando de beber a los caballos?»**
 
 </details>
 
@@ -375,9 +377,11 @@ Portugal is a disaster! In France, you can drive comfortably and fast. Here, on 
 
 “Look at you! You've brought yourself a fine car!”
 
-“Yes, this one has 50 horsepower.”
+“Yes, this one already has 100 horsepower.”
 
-Boaventura cast a sideways glance at the car, trying to work out where the fifty horses might be hiding under the bonnet.
+Boaventura cast a sideways glance at the car, trying to work out where so many horses might be hiding under the bonnet.
+
+*Note: When referring to horsepower, people simply say ‘horses’*
 
 After complaining at length about the appalling state of Portuguese roads, exchanging the warm greetings that come with a long-awaited reunion and telling Boaventura about his achievements, the Frenchman said:
 
@@ -493,7 +497,8 @@ Das ist eine wichtige Ergänzung, denn damit wird deutlich, dass **„O Francês
 
 </details>
 
---
+---
+
 ### ➢
 
 ↪ [Index](../Index.md)
