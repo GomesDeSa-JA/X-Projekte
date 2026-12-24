@@ -137,7 +137,7 @@ Zum Glück bekamen die Kinder – die „rapazes“ oder „garotos“ – nicht
 
 Ich möchte erklären, wie die älteren Frauen und Männer meines Dorfes die Fußballspiele wahrnahmen und interpretierten.
 
-Für diejenigen, die es nicht wissen: Bei einem Fußballspiel rennen zwanzig Männer – im Dorf manchmal auch weniger, heute übrigens auch Frauen – kreuz und quer, im Zickzack, einem Ball hinterher. Dabei rempeln sie sich gegenseitig an, und damit endlich einer stehen bleibt, wird ihm gelegentlich auch ein Bein gestellt.
+**Für diejenigen, die es nicht wissen:** Bei einem Fußballspiel rennen zwanzig Männer – im Dorf manchmal auch weniger, heute übrigens auch Frauen – kreuz und quer, im Zickzack, einem Ball hinterher. Dabei rempeln sie sich gegenseitig an, und damit endlich einer stehen bleibt, wird ihm gelegentlich auch ein Bein gestellt.
 
 Zwei weitere Männer stehen jeweils vor einem Kasten an einem Ende des Spielfeldes und warten sehnsüchtig darauf, dass ihnen jemand den Ball in die Hände spielt. Oft landet der Ball allerdings im Netz hinter ihnen. Dann beschweren sie sich oder sind völlig niedergeschlagen, weil es einige wenig begabte und unfähige Gegenspieler nicht geschafft haben, ihnen den Ball mit dem Fuß direkt in die Hände zu spielen.
 
@@ -263,7 +263,7 @@ Felizmente, os miúdos – os «rapazes» ou «garotos» – deixaram de ouvir t
 
 Quero explicar como as mulheres e os homens mais velhos da minha aldeia observavam e interpretavam os jogos de futebol.
 
-Para quem não sabe: num jogo de futebol, vinte homens – por vezes menos, na aldeia, e hoje também mulheres – correm de um lado para o outro, em ziguezague, atrás de uma bola. Pelo caminho, empurram-se uns aos outros e, para que alguém finalmente pare, às vezes até lhe passam uma rasteira.
+**Para quem não sabe:** num jogo de futebol, vinte homens – por vezes menos, na aldeia, e hoje também mulheres – correm de um lado para o outro, em ziguezague, atrás de uma bola. Pelo caminho, empurram-se uns aos outros e, para que alguém finalmente pare, às vezes até lhe passam uma rasteira.
 
 Outros dois homens ficam, cada um, diante de uma baliza, numa das extremidades do campo, à espera, cheios de esperança, que alguém lhes passe a bola para as mãos. Muitas vezes, porém, a bola acaba por entrar na baliza atrás deles. Nessa altura, protestam ou ficam completamente desanimados, porque alguns Jogadores adversários pouco dotados e incapazes não conseguiram fazer aquilo que parecia tão simples: passar-lhes a bola com os pés diretamente para as mãos.
 
@@ -558,7 +558,7 @@ Fortunately, the children – the “rapazes” or “garotos” – no longer h
 
 I would like to explain how the older men and women in my village viewed and interpreted football matches.
 
-For those who may not know: in a football match, twenty men – sometimes fewer in the village, and nowadays women too – run back and forth, zigzagging after a ball. Along the way, they bump into one another, and occasionally someone even trips another player up just to make sure that somebody finally comes to a stop.
+**For those who may not know:** in a football match, twenty men – sometimes fewer in the village, and nowadays women too – run back and forth, zigzagging after a ball. Along the way, they bump into one another, and occasionally someone even trips another player up just to make sure that somebody finally comes to a stop.
 
 Two more men stand in front of a goal at either end of the pitch, eagerly waiting for someone to pass the ball into their hands. More often than not, however, the ball ends up in the net behind them. At that point, they complain or look utterly dejected because some rather untalented and incapable Opposing players have failed to do something that ought to be quite simple: kick the ball straight into their hands.
 
@@ -599,4 +599,25 @@ Eine besonders schöne Pointe ist für mich die Verbindung zwischen dem „Pai-N
 
 ↪ [Index](../Index.md)
 
+---
+
+↪ [A-Taberna-do-Senhor-Valdemar](../Before_1970/A-Taberna-do-Senhor-Valdemar.md)
+
+↪ [Experiencias-na-Vida_O-Milho](Experiencias-na-Vida_O-Milho.md)
+
+↪ [Os_Franceses](../Before_1990/Os_Franceses.md)
+
+↪ [A-gestao-tradicional-da-paisagem](../Before_1960/A-gestao-tradicional-da-paisagem.md)
+
+↪ [A-Malha-e-Umas-Cervejas-frescas](../Before_2000/A-Malha-e-Umas-Cervejas-frescas.md)
+
+↪  [Os-Tanganhos_A-Lenha](../Before_1990/Os-Tanganhos_A-Lenha.md)
+
+↪ [O-Mundo-das-Eiras](../Before_2000/O-Mundo-das-Eiras.md)
+
+↪ [O_Rebusco](O_Rebusco.md)
+
+↪ 
+
  ...→
+../Before_1970/

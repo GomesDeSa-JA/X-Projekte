@@ -1,7 +1,7 @@
  - [Index](../Index.md)
 ###### Top
 - [🇩🇪 Die Franzosen](#Die_Franzosen)
-- [🇵🇹 Os_Franceses](#Os_Franceses)
+- [🇵🇹 Os Franceses](#Os_Franceses)
 - [🇪🇸 Los franceses](#Los_Franceses)
 - [🇬🇧 The French](#The_French)
 
@@ -27,7 +27,7 @@ Portugal ist eine Katastrophe! In Frankreich kann man gut und schnell fahren. Hi
 
 „Schau mal, du hast aber ein schönes Auto mitgebracht!“
 
-„Ja, der hat schon 100 Pferdestärken.“
+„Ja, der hat schon 100 Pferde.“
 
 Boaventura warf einen verstohlenen Blick auf das Auto und versuchte herauszufinden, wo sich wohl die vielen Pferde unter der Motorhaube versteckten.
 
@@ -100,7 +100,9 @@ In dieser letzten Aussage über die mangelnde Sicherheit an den Schulen im Ausla
 
 Eine weitere Realität war der Platzmangel in den Wohnungen. In vielen Fällen war es schwierig, in Paris eine größere Wohnung zu finden, geschweige denn die Kosten für eine höhere Miete aufzubringen.
 
-Es gab noch ein weiteres Problem: Die Eltern hatten keine Zeit für Nebenjobs, da sie ihre Kinder von der Schule abholen mussten oder jemanden finden mussten, der dies übernehmen konnte. Dies gefährdete letztendlich ihre Pläne, schnell Geld anzusparen, um später in ihre Heimat zurückzukehren. Zudem ändern sich die Lebensumstände der Menschen oft in den Ländern, in die sie ausgewandert sind.
+Es gab noch ein weiteres Problem: Die Eltern hatten keine Zeit für Nebenjobs, da sie ihre Kinder von der Schule abholen mussten oder jemanden finden mussten, der dies übernehmen konnte. Dies gefährdete letztendlich ihre Pläne, schnell Geld anzusparen, um später in ihre Heimat zurückzukehren. 
+
+- Zudem ändern sich die Lebensumstände der Menschen oft in den Ländern, in die sie ausgewandert sind.
 
 Einer der Gründe, die angeführt wurden, um die Entsendung der Kinder nach Portugal aufgrund des schlechten sozialen Umfelds zu rechtfertigen, war auch die Tatsache, dass einige Kinder begonnen hatten, mit Drogen in Kontakt zu kommen. Es gab jedoch noch weitere Faktoren zu berücksichtigen, insbesondere die nach wie vor recht konservative Mentalität einiger Eltern und die Erziehung, die ihnen in den 70er Jahren vermittelt worden war, wonach Kinder ihren Eltern in der Öffentlichkeit nicht widersprechen sollten.
 
@@ -137,7 +139,7 @@ Portugal é uma desgraça! Em França, conduz-se bem e depressa. Aqui, nas estra
 
 «Como estás?»
 
-«Cá vamos/andamos nesta vida dura.»
+«Cá vamos andando nesta vida dura.»
 
 «Olha, pá, trouxeste um bom carro!»
 
@@ -218,7 +220,9 @@ Nesta última afirmação, sobre a falta de segurança nas escolas do estrangeir
 
 Outra realidade era a falta de espaço nas habitações. Em muitos casos, era difícil encontrar um apartamento maior em Paris, quanto mais conseguir suportar os custos de uma renda mais elevada.
 
-Havia ainda outro problema: os pais não dispunham de tempo para fazer trabalhos suplementares, uma vez que tinham de ir buscar os filhos à escola ou encontrar alguém que pudesse fazê-lo. Isso acabava por comprometer os planos de juntar dinheiro rapidamente para regressarem mais tarde à terra de origem. Além disso, muitas vezes, as condições de vida das pessoas acabam por mudar nos países para onde emigraram.
+Havia ainda outro problema: os pais não dispunham de tempo para fazer trabalhos suplementares, uma vez que tinham de ir buscar os filhos à escola ou encontrar alguém que pudesse fazê-lo. Isso acabava por comprometer os planos de juntar dinheiro rapidamente para regressarem mais tarde à terra de origem. 
+
+- Além disso, muitas vezes, as condições de vida das pessoas acabam por mudar nos países para onde emigraram.
 
 Uma das razões invocadas para justificar o envio dos filhos para Portugal, devido ao mau ambiente social, era também o facto de algumas crianças terem começado a ter contacto com drogas. No entanto, havia outros fatores a considerar, nomeadamente a mentalidade ainda bastante conservadora de alguns pais e a educação que lhes tinha sido transmitida nos anos 70, segundo a qual os filhos não deviam contradizer os pais em público.
 
@@ -349,7 +353,6 @@ Sin embargo, también hubo casos en los que estas jóvenes fueron explotadas por
 
 - **Una de las razones por las que estas situaciones de explotación eran relativamente poco frecuentes era que todo el mundo se conocía y cualquier cosa acababa haciéndose pública. Si la situación se hubiera producido en un entorno más anónimo, probablemente habría habido muchos más abusos.**
 
-
 >  **«El Francés»** , **«El Suizo»** , **«El Brasileño»**, **«El Alemán»**, **«Los Extranjeros»** o **«Los Emigrantes»** *eran denominaciones habituales en el pueblo para referirse a quienes habían emigrado a otros países. Sin embargo, independientemente del país al que se hubieran marchado, había una denominación que servía para todos:* **«El Emigrante».**
 
 </details>
@@ -455,7 +458,9 @@ There are two or more realities behind this last statement about safety in schoo
 
 Another reality was the lack of space in their homes. In many cases, finding a larger apartment in Paris was difficult, let alone being able to afford the higher rent.
 
-There was another problem, too: the parents simply did not have time for additional jobs because they had to collect their children from school or arrange for someone else to do so. This, in turn, undermined their plans to save money quickly so that they could eventually return to their homeland. Furthermore, people's circumstances often change in the countries to which they have emigrated.
+There was another problem, too: the parents simply did not have time for additional jobs because they had to collect their children from school or arrange for someone else to do so. This, in turn, undermined their plans to save money quickly so that they could eventually return to their homeland. 
+
+- Furthermore, people's circumstances often change in the countries to which they have emigrated.
 
 One of the reasons given for sending children back to Portugal because of the poor social environment was that some children had started coming into contact with drugs. However, there were other factors to consider, including the still rather conservative attitudes of some parents and the upbringing they themselves had received during the 1970s, when children were taught that they should never contradict their parents in public.
 
@@ -483,7 +488,7 @@ However, there were also cases in which these young women were exploited by Port
 <details>
 <summary></summary>
 
-Die Pointe mit den fünfzig Pferdestärken funktioniert besonders gut, weil hier zwei Welten aufeinandertreffen: der Rückkehrer, der mit französischem Lebensstil und technischem Fortschritt Eindruck machen möchte, und Boaventura, dessen bäuerliche Erfahrungswelt eine ganz andere Vorstellung von Pferden hat.
+Die Pointe mit den hundert Pferdestärken funktioniert besonders gut, weil hier zwei Welten aufeinandertreffen: der Rückkehrer, der mit französischem Lebensstil und technischem Fortschritt Eindruck machen möchte, und Boaventura, dessen bäuerliche Erfahrungswelt eine ganz andere Vorstellung von Pferden hat.
 
 Auch die Bezeichnung **„Avecs“** ist interessant. Sie macht aus einem französischen Sprachfragment praktisch eine soziale Kategorie. Das Wort steht stellvertretend für eine ganze Gruppe von Rückkehrern und deren vermeintlich verändertes Selbstverständnis.
 

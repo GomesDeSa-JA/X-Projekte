@@ -101,8 +101,8 @@ A lo largo de las últimas décadas, muchas de las funciones tradicionales de la
    -  **7. El heno de semilla: un producto de las tierras húmedas** (información complementaria)
 
 ---
----
-🇵🇹
+
+🇵🇹[Top](#Top)
 ### Português
 
 <details>
@@ -188,7 +188,6 @@ O trabalho no campo era duro, mas também marcado pelo convívio. Antigamente, d
 
 Também nas malhas havia grandes contrastes: enquanto a malha do milho (no outono, com tempo fresco e sem pó) era uma tarefa agradável e quase festiva, a malha do centeio era um verdadeiro suplício físico devido ao calor abrasador do verão, ao peso dos molhos de palha e à nuvem de pó e _praganas_ (pequenas farpas das espigas) que causavam comichão intensa na pele e na garganta.
 
-
 <details>
 <summary>©</summary>
 
@@ -248,7 +247,8 @@ Este feno era muito diferente do feno dos lameiros: tratava‑se de um produto d
 </details>
 
 ---
-🇩🇪
+
+🇩🇪[Top](#Top)
 ### Deutsch
 
 <details>
@@ -376,10 +376,8 @@ Dieses Heu unterschied sich deutlich vom klassischen Wiesenheu der Feuchtwiesen 
 </details>
 
 ---
-[Top](#Top)
 
----
-🇬🇧
+🇬🇧[Top](#Top)
 ### English
 
 <details>
@@ -505,8 +503,8 @@ This hay was very different from traditional meadow hay (_feno dos lameiros_): i
 </details>
 
 ---
----
-🇪🇸
+
+🇪🇸[Top](#Top)
 ### Español
 
 <details>
@@ -639,6 +637,16 @@ Este heno era muy diferente del heno de los prados naturales (_lameiros_): se tr
 ### ➢
 
 ↪ [Index](../Index.md)
+
+↪ [Cegonhas_ou_Picotas](Cegonhas_ou_Picotas.md)
+
+↪ [A-Malha-e-Umas-Cervejas-frescas](...Before_2000/A-Malha-e-Umas-Cervejas-frescas.md)
+
+↪ [Os-Moinhos](Os-Moinhos.md)
+
+↪ [Os-Tanganhos_A-Lenha](.../Befor_1990/Os-Tanganhos_A-Lenha.md)
+
+↪ [O_Rebusco](../Bedore_1980/O_Rebusco.md)
 
  ...→
  

@@ -201,7 +201,7 @@ Im Laufe der Zeit haben verschiedene Entwicklungen dazu beigetragen, dass viele 
 
 Ein weiterer Grund für den Verfall oder die Aufgabe vieler Mühlen war die Abwanderung der Menschen aus den Dörfern in die Städte oder ins Ausland. Auf den kleinen landwirtschaftlichen Parzellen wird heute vielfach kein Mais oder Roggen mehr angebaut. Wo früher Getreide für den eigenen Bedarf geerntet wurde, fehlt inzwischen auch die Grundlage für den Betrieb der Mühlen.
 
-[Os-Moinhos](../Outros-Temas/Os-Moinhos.md)
+[Os-Moinhos](Os-Moinhos.md)
 
 </details>
 
@@ -435,7 +435,7 @@ Ao longo do tempo, vários fatores contribuíram para que muitos destes moinhos 
 
 Outro motivo para a degradação ou o abandono de muitos moinhos foi o êxodo das populações das aldeias para as cidades ou para o estrangeiro. Nas pequenas parcelas agrícolas, já quase ninguém cultiva milho ou centeio. Onde antigamente se produziam cereais para consumo próprio, deixou também de existir a matéria-prima que justificava o funcionamento dos moinhos.
 
-[Os Moinhos](../Outros-Temas/Os-Moinhos.md)
+[Os Moinhos](Os-Moinhos.md)
 
 ---
 
@@ -670,7 +670,7 @@ Con el paso del tiempo, diversos factores han contribuido a que muchos de estos 
 
 Otra de las razones del deterioro o abandono de muchos molinos fue el éxodo de la población de los pueblos hacia las ciudades o al extranjero. En las pequeñas parcelas agrícolas ya casi nadie cultiva maíz o centeno. Allí donde antes se cosechaban cereales para el consumo familiar, también ha desaparecido la materia prima que justificaba el funcionamiento de los molinos.
 
-[Os Moinhos](../Outros-Temas/Os-Moinhos.md)
+[Os Moinhos](Os-Moinhos.md)
 
 ---
 
@@ -903,7 +903,7 @@ Over time, various developments have contributed to many of these mills losing t
 
 Another reason for the deterioration or abandonment of many mills was the migration of people from villages to cities or abroad. Small agricultural plots are no longer widely used to grow maize or rye. Where people once harvested grain for their own consumption, the very reason for keeping the mills running has gradually disappeared.
 
-[Os Moinhos](../Outros-Temas/Os-Moinhos.md)
+[Os Moinhos](Os-Moinhos.md)
 
 ---
 </details>

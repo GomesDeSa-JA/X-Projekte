@@ -77,7 +77,7 @@ Alguns passageiros ficaram preocupados e indignados. Eu permaneci calmo, embora 
 
 </details>
 
-![](Media01/A340_600_5.webp)
+![](X-Projekte/Outros-Temas/Media01/A340_600_5.webp)
 
 ---
 

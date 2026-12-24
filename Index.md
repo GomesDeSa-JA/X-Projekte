@@ -49,7 +49,7 @@
 - 
 -  [BMI – Body Mass Index ](Outros-Temas/Body-Mass-Index_BMI.md)
 - 
--  [A Bola – Der Fußball](Outros-Temas/Quando-a-Bola-atravessou-o-rio.md)
+-  [A Bola – Der Fußball](Before_1980/Quando-a-Bola-atravessou-o-rio.md)
 	-  _Once upon a time,_ 
 	-  _Érase una vez un balón_
 	-  _Era uma vez uma bola_
@@ -114,7 +114,7 @@
 #### D
  [🔠](#Index) 
 
--  [A Dança das Damas](Outros-Temas/Tanz-der-Damen.md)
+-  [A Dança das Damas](Before_1990/Tanz-der-Damen.md)
 - 
 -  [Dunkel Fahrt or Newcomer by Dark Run](Outros-Temas/Newcomer-by-Dark-Run.md)
 - 
@@ -128,7 +128,7 @@
 #### E
  [🔠](#Index) 
 
--  [As Eiras e as lajes](Outros-Temas/O-Mundo-das-Eiras.md)
+-  [As Eiras e as lajes](Before_2000/O-Mundo-das-Eiras.md)
 - 
 -  [Erinnerungsfragmente](Outros-Temas/Erinnerungsfragmente.md)
 - 
@@ -137,7 +137,6 @@
 -  [Exagero](202205-202506_O-Processo/Exagero.md)
 - 
 -  [Exaggeration](202205-202506_O-Processo/Exaggeration.md)
-
 
 
 ---
@@ -153,7 +152,7 @@
 	-  Facebook – Antes de hoje
 	-  Facebook – davor
 - 
-- [Die Franzosen und die Ausländer ](Outros-Temas/Os_Franceses.md)
+- [Die Franzosen und die Ausländer ](Before_1990/Os_Franceses.md)
 	- The French and the foreigners 
 	- Os franceses e os estrangeiros 
 	- Los franceses y los extranjeros 
@@ -238,7 +237,7 @@
 -  [A lagarta ](Outros-Temas/A-lagarta.md)
 -  
 - 
--  [Lima – Madrid](Outros-Temas/Lima-Madrid.md)
+-  [Lima – Madrid](Before_2020/Lima-Madrid.md)
 - 
 -  [Os bons velhos Lobos maus](Outros-Temas/Os-Bons-velhos-Lobos-maus.md)
 	-  Die guten alten bösen Wölfe
@@ -415,7 +414,7 @@
 -   [Valença do Minho –Biblioteca Municipal– ](202205-202506_O-Processo/20220829-0900-1600_Biblioteca_Municipal-de-Valença.md)
 - 
 -  [Vila Seca e a Crise do Bem-Estar](Outros-Temas/Vila-Seca_e_a-Crise-do-Bem-Estar.md)
-	-  [O roda pé e os efeitos psicológicos](O-roda-pe_e_os-efeitos-psicologicos.md)
+	-  [O roda pé e os efeitos psicológicos](Outros-Temas/O-roda-pe_e_os-efeitos-psicologicos.md)
 - 
 -  [Visuelle Theaterstück ](https://github.com/GomesDeSa-JA/Jakobswege/blob/main/04_Camino-del-Norte_2018-X/Etappe-16_Serdio_Poo-de-Llanes.md)
 	-  Visual Theatre Piece
@@ -454,7 +453,7 @@
 
 - 
 - 
-- -
+- 
 
 ---
 
