@@ -619,6 +619,4 @@ Eine besonders schöne Pointe ist für mich die Verbindung zwischen dem „Pai-N
 
 ↪  [Os Tanganhos A-Lenha](../Before_1990/Os-Tanganhos_A-Lenha.md)
 
-↪ 
-
  ...→

@@ -43,7 +43,7 @@ _Diese Tradition hielt sich hartnäckig bis in die 1960er-Jahre. Es gab sogar F�
 
 Solche Situationen waren auch in den 1980er-Jahren noch weit verbreitet und ließen sich sogar Anfang der 1990er-Jahre beobachten. Wenn jemand aus dem Dorf, der im Ausland lebte, in den Ferien zurückkehrte und eine Bar oder Kneipe betrat, wurde er nicht selten mit solchen Forderungen konfrontiert. Oft waren es ausgerechnet diejenigen, mit denen man sich früher auf dem Schulhof gestritten hatte, die nun diese Ansprüche stellten:
 
-„Da kommt der Franzose! Da kommt der Deutsche! Jetzt ist er reich, jetzt muss er eine Runde für alle ausgeben.“
+„Da kommt der Franzose! Da kommt der Deutsche! Jetzt ist er reich, jetzt muss er eine Runde für alle ausgeben.“  [Os_Franceses](../Before_1990/Os_Franceses.md)
 
 Einige Jahrzehnte zuvor hatte der Brasilianer, der diese Mentalität bereits in Brasilien verinnerlicht hatte, nicht nur die Getränke für alle bezahlt, sondern auch noch einen Tanzabend organisiert und sogar eine Spende für die Kirche geleistet – und das alles, bevor ihn überhaupt jemand darum gebeten hatte.
 
@@ -102,6 +102,7 @@ _Esta tradição manteve-se com bastante força até à década de 1960. Houve m
 Estas situações continuavam a ser bastante comuns na década de 1980 e ainda se podiam observar no início da década de 1990. Quando alguém da aldeia, que vivia no estrangeiro, regressava de férias e entrava num café ou numa taberna, era frequentemente confrontado com exigências desse género. Muitas vezes, eram precisamente aqueles com quem se tinha desentendido no recreio da escola que agora faziam tais exigências:
 
 «Lá vem o francês! Lá vem o alemão! Agora é rico, tem de pagar uma rodada a toda a gente.»
+ [Os_Franceses](../Before_1990/Os_Franceses.md)
 
 **Algumas décadas antes**, o brasileiro, que já tinha interiorizado essa mentalidade no Brasil, não se limitava a pagar as bebidas a todos: também organizava um baile e ainda fazia um donativo à igreja – tudo isto antes mesmo de alguém lho pedir.
 
@@ -158,7 +159,7 @@ _Esta tradición se mantuvo con bastante fuerza hasta la década de 1960. Inclus
 
 Estas situaciones seguían siendo bastante habituales durante la década de 1980 y todavía podían observarse a principios de los años noventa. Cuando alguien del pueblo que vivía en el extranjero regresaba de vacaciones y entraba en un bar o una taberna, a menudo se encontraba con exigencias de ese tipo. Muchas veces eran precisamente aquellos con quienes se había peleado en el patio del colegio los que ahora le hacían tales exigencias:
 
-«¡Ahí viene el francés! ¡Ahí viene el alemán! Ahora es rico, tiene que invitar a una ronda a todo el mundo».
+«¡Ahí viene el francés! ¡Ahí viene el alemán! Ahora es rico, tiene que invitar a una ronda a todo el mundo».  [Os_Franceses](../Before_1990/Os_Franceses.md)
 
 Unas décadas antes, el brasileño, que ya había interiorizado esa mentalidad en Brasil, no se limitaba a pagar las bebidas de todos: también organizaba un baile e incluso hacía una donación a la iglesia, y todo ello antes de que nadie se lo pidiera.
 
@@ -214,7 +215,7 @@ _This tradition remained firmly established well into the 1960s. There were even
 
 Such situations were still very common in the 1980s and could even be observed in the early 1990s. Whenever someone from the village who lived abroad returned for the holidays and walked into a bar or tavern, they were often confronted with demands of this kind. Quite often, it was precisely those people with whom they had once quarrelled in the school playground who now made these demands:
 
-«Here comes the Frenchman! Here comes the German! He's rich now, so he has to buy everyone a round!»
+«Here comes the Frenchman! Here comes the German! He's rich now, so he has to buy everyone a round!»  [Os_Franceses](../Before_1990/Os_Franceses.md)
 
 A few decades earlier, the Brazilian, who had already absorbed this mentality in Brazil, would not simply pay for everyone's drinks. He would also organise a dance and even make a donation to the church – all before anyone had even asked him to do so.
 
@@ -242,11 +243,12 @@ Next door, «Tia» Luisa, the daughter of «Tia» Marquinhas and «Tio» Francis
 
 ### A Taberna
 
-![](media/A-Taberna-da-Beira-Baixa.webp)
-**Von KI erstelltes Foto**
 
 <details>
 <summary>🇩🇪 1975 – A Taberna do Senhor Valdemar</summary>
+
+![](media/A-Taberna-da-Beira-Baixa.webp)
+**Von KI erstelltes Foto**
 
 #### 1975 – A Taberna do Senhor Valdemar
 
@@ -266,10 +268,11 @@ Next door, «Tia» Luisa, the daughter of «Tia» Marquinhas and «Tio» Francis
 
 ---
 
-**Fotografia criada por IA**
-
 <details>
 <summary>🇵🇹 1975 – A Taberna do Senhor Valdemar</summary>
+
+![](media/A-Taberna-da-Beira-Baixa.webp)
+**Fotografia criada por IA**
 
 #### 1975 – A Taberna do Senhor Valdemar
 
@@ -281,7 +284,6 @@ Next door, «Tia» Luisa, the daughter of «Tia» Marquinhas and «Tio» Francis
     
 - A pequena scooter italiana, à esquerda, junto à entrada, seria uma visão pouco habitual naquela época. Contudo, a partir da década de 1980, ter uma «mota» ou uma «motorizada», como a que aparece do lado direito, passou a ser o sonho de muitos jovens de 16 anos. Era sinónimo de liberdade e independência, e cada vez mais adolescentes conseguiam realizar esse desejo.
     
-
 > *Pessoalmente, até acho bonitas as pequenas imprecisões históricas desta imagem. Uma imagem totalmente fiel à realidade de 1975 talvez tivesse alguma dificuldade em transmitir aos jovens de hoje como vivíamos naquela época. A inteligência artificial mistura, sem dúvida, o passado com o presente, mas é precisamente dessa mistura que resulta uma representação que nos faz sorrir e, ao mesmo tempo, abre uma porta para um modo de vida que há muito desapareceu.*
 
 > *Talvez uma imagem deste género nem precise de ser historicamente perfeita. Por vezes, é precisamente uma pequena diferença em relação à realidade que nos ajuda a compreender melhor uma época passada.*
@@ -290,9 +292,11 @@ Next door, «Tia» Luisa, the daughter of «Tia» Marquinhas and «Tio» Francis
 
 ---
 
-**Fotografía creada por IA**
 <details>
 <summary> 🇪🇸 1975 – La Taberna del Señor Valdemar</summary>
+
+![](media/A-Taberna-da-Beira-Baixa.webp)
+**Fotografía creada por IA**
 
 #### 1975 – La Taberna del Señor Valdemar
 
@@ -313,12 +317,13 @@ Next door, «Tia» Luisa, the daughter of «Tia» Marquinhas and «Tio» Francis
 
 ---
 
-**AI-generated photograph**
-
 <details>
 <summary>🇬🇧 1975 – A Taberna do Senhor Valdemar </summary>
 
-### 1975 – A Taberna do Senhor Valdemar
+![](media/A-Taberna-da-Beira-Baixa.webp)
+**AI-generated photograph**
+
+#### 1975 – A Taberna do Senhor Valdemar
 
 - This photograph captures the atmosphere of that period a little better and gives us some idea of what Senhor Valdemar's tavern might have looked like – right down to his characteristic «beer belly». Beer, however, was a luxury in those days and was hardly available in many places. Not all the wine barrels were as large as the ones shown in the picture, though. Smaller ones, holding around 50 litres, were also available and could be sold to local farmers.
     
@@ -328,8 +333,6 @@ Next door, «Tia» Luisa, the daughter of «Tia» Marquinhas and «Tio» Francis
     
 - The small Italian scooter outside, on the left, would have been an unusual sight in those days. From the 1980s onwards, however, owning a «mota» or «motorizada», like the one on the  right-hand side in the background, became the dream of many 16-year-olds. It represented freedom and independence, and an increasing number of teenagers could afford to make that dream come true.
     
-
-
 > *Personally, I actually find the small historical inaccuracies in this image rather charming. A completely authentic representation of 1975 might make it difficult for young people today to understand how we really lived back then. Artificial intelligence certainly mixes the past with the present, but it is precisely this combination that creates an image that makes us smile while also offering a glimpse into a way of life that has long since disappeared.*
 
 *Perhaps an image like this does not need to be entirely historically accurate. Sometimes, it is precisely a small departure from reality that helps us understand a bygone era more clearly.*

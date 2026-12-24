@@ -74,6 +74,8 @@ Wenn er dagegen nicht anhielt, um Hallo zu sagen, und auch keine Getränke spend
 
 „Der hält jetzt nicht einmal mehr an, weil er ein schickes Auto hat und nichts ausgeben will. Er redet nicht mehr mit uns und hält sich wohl für etwas Besseres.“
 
+[A Taberna do Senhor Valdemar](../Before_1970/A-Taberna-do-Senhor-Valdemar.md)
+
 **Anmerkung:** „Carro de vacas“ bedeutet wörtlich „Kuhwagen“. Gemeint ist ein Wagen, der nicht von Ochsen, sondern von Kühen gezogen wird.
 
 </details>
@@ -195,6 +197,8 @@ Se, pelo contrário, o francês não parava para cumprimentar ninguém nem pagav
 
 «Este agora nem sequer para, só porque tem um carro bonito e não quer pagar uns copos. Já não fala connosco e julga-se melhor do que os outros.»
 
+[A Taberna do Senhor Valdemar](../Before_1970/A-Taberna-do-Senhor-Valdemar.md)
+
 **Nota:** «Carro de vacas» é um carro puxado por vacas, e não por bois.
 
 </details>
@@ -263,7 +267,7 @@ se detuvo para saludar a Boaventura, que se había quedado en la tierra y se dir
 
 «¿Cómo estás?»
 
-«Aquí vamos, en esta vida dura.» ;  «Así vamos/viveamos en esta dura vida».
+«Aquí vamos, en esta vida dura.» ;  «Así viveamos, en esta dura vida».
 
 «¡Vaya, hombre, has traído un buen coche!»
 
@@ -316,6 +320,8 @@ Cuando un francés se detenía para saludar, invitaba a una ronda en la taberna 
 Si, por el contrario, el francés no se detenía a saludar a nadie ni invitaba a unas bebidas, tampoco faltaban los comentarios:
 
 «Este ya ni siquiera se para, solo porque tiene un coche elegante y no quiere invitar a nada. Ya no habla con nosotros y se cree mejor que los demás.»
+
+[A Taberna do Senhor Valdemar](../Before_1970/A-Taberna-do-Senhor-Valdemar.md)
 
 **Nota:** «Carro de vacas» significa literalmente un carro tirado por vacas, y no por bueyes.
 
@@ -438,6 +444,8 @@ If, on the other hand, the Frenchman didn't stop to say hello and didn't buy any
 
 “He doesn't even stop anymore, just because he's got a fancy car and doesn't want to buy anyone a drink. He no longer talks to us and thinks he's better than everyone else.”
 
+[A Taberna do Senhor Valdemar](../Before_1970/A-Taberna-do-Senhor-Valdemar.md)
+
 **Note:** “Carro de vacas” literally means “cow cart”: a cart pulled by cows rather than oxen.
 
 </details>
@@ -519,10 +527,6 @@ Das ist eine wichtige Ergänzung, denn damit wird deutlich, dass **„O Francês
 ### ➢
 
 ↪ [Index](../Index.md)
-
----
-
-↪ [A Taberna do Senhor Valdemar](../Before_1970/A-Taberna-do-Senhor-Valdemar.md)
 
  ...→
 
