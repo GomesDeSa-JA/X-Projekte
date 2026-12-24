@@ -16,7 +16,7 @@ tags:
 ---
  - [Index](../Index.md)
 #### Top
-🇵🇹 [Português](#Português)
+#### 🇵🇹 [As Eiras](#As_Eiras)
 ### Memórias da Agricultura Tradicional na Beira Alta (Viseu)
 *Um registo multilingue sobre as eiras, as colheitas, o vocabulário rural e a vida comunitária nas margens do Rio do Convento.*
 
@@ -27,25 +27,25 @@ tags:
 
 ---
 
-🇩🇪  [ Deutsch](#Deutsch)
+#### 🇩🇪  [Die Dreschplätze](#Die_Dreschplätze)
 
 - **Vergessene Funktionen der Dreschplätze und Steinplatten**
 
 ---
 
-🇬🇧  [English](#English)
+#### 🇬🇧  [The Threshing Floor](#The_Threshing_Floor)
 
 - **Forgotten Functions of Threshing Floors and Rock Slabs**
 
 ---
 
- 🇪🇸  [ Español](#Español)
+ #### 🇪🇸  [ Español](#Español)
 
  **Funciones olvidadas de las eras y las lajas**
 
 ---
 
-![](20110612_laje.webp)
+![](media01/20110612_laje.webp)
 
 Foto aus dem Internet **↑**
 -  **Laje:** uma grande superfície de granito mais ou menos plana.
@@ -54,14 +54,13 @@ Foto aus dem Internet **↑**
 -  **Laje:** una gran superficie de granito más o menos plana.
 
 Laje **↓** a caminho do **"Convento da Fraga"**  2011
-![](20110612_Convento-da-Fraga-DSCF0412.webp)
-
+![](media01/20110612_Convento-da-Fraga-DSCF0412.webp)
 
 
 ---
 
 🇵🇹[Top](#Top)
-### Português
+### As_Eiras
 
 #### 🌾 **🇵🇹 Funções esquecidas das eiras e das lajes**
 
@@ -219,7 +218,7 @@ Este feno era muito diferente do feno dos lameiros: tratava‑se de um produto d
 ---
 
 [Top](#Top)
-### Deutsch
+### Die_Dreschplätze
 
 #### 🌾 **🇩🇪 Vergessene Funktionen der Dreschplätze und Steinplatten**
 
@@ -360,7 +359,7 @@ Dieses Heu unterschied sich deutlich vom klassischen Wiesenheu der Feuchtwiesen 
 ---
 
 🇬🇧[Top](#Top)
-### English
+### The_Threshing_Floor
 
 #### 🌾 🇬🇧 **Forgotten Functions of Threshing Floors and Rock Slabs**
 

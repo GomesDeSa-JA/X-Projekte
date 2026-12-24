@@ -71,7 +71,7 @@
 - 
 -  [Coimbra  – Santa Clara – ](Before_1990/19880303_Coimbra_Santa-Clara.md)
 - 
--  [As  Cegonhas ou as Picotas](Cegonhas_ou_Picotas.md)
+-  [As  Cegonhas ou as Picotas](Before_1980/Cegonhas_ou_Picotas.md)
 - 
 
 ---
@@ -377,6 +377,10 @@
 -  [Os Tanganhos ](Before_1990/Os-Tanganhos_A-Lenha.md)
 - 
 -  [A-Taberna-do-Senhor-Valdemar](Before_1970/A-Taberna-do-Senhor-Valdemar.md)
+	- A tradição que sempre foi tradição
+	- Die Tradition, die schon immer Tradition war
+	- La tradición que siempre ha sido una tradición
+	- The tradition that has always been a tradition
 - 
 -   [Das Taschenmesser](202205-202506_O-Processo/20250502_Mein-Schweizer-Taschenmesser.md)
 	-  Mein Schweizer Taschenmesser
@@ -387,7 +391,7 @@
 - 
 -  [Telemóvel Chronik](Outros-Temas/Handy_Telemovel-Chronik.md)
 - 
--   [Aquele-tipo-isto-aquele-tipo-aquilo](Outros-Temas/Aquele-tipo-isto-aquele-tipo-aquilo.md)
+-   [Aquele tipo isto aquele tipo aquilo](Outros-Temas/Aquele-tipo-isto-aquele-tipo-aquilo.md)
 	-  Não peço desculpa
 	-  No voy a pedir perdón
 	-  I won’t apologise
