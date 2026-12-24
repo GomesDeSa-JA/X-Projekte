@@ -71,7 +71,7 @@
 - 
 -  [Coimbra  – Santa Clara – ](Before_1990/19880303_Coimbra_Santa-Clara.md)
 - 
--  [As  Cegonhas ou as Picotas](Outros-Temas/Cegonhas_ou_Picotas.md)
+-  [As  Cegonhas ou as Picotas](Cegonhas_ou_Picotas.md)
 - 
 
 ---

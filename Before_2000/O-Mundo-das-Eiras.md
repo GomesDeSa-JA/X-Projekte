@@ -45,7 +45,7 @@ tags:
 
 ---
 
-![](Media01/laje.webp)
+![](20110612_laje.webp)
 
 Foto aus dem Internet **↑**
 -  **Laje:** uma grande superfície de granito mais ou menos plana.
@@ -54,7 +54,7 @@ Foto aus dem Internet **↑**
 -  **Laje:** una gran superficie de granito más o menos plana.
 
 Laje **↓** a caminho do **"Convento da Fraga"**  2011
-![](Media01/20110612_Convento-da-Fraga-DSCF0412.webp)
+![](20110612_Convento-da-Fraga-DSCF0412.webp)
 
 
 
@@ -645,7 +645,7 @@ Este heno era muy diferente del heno de los prados naturales (_lameiros_): se tr
 
 ↪ [Index](../Index.md)
 
-↪ [Cegonhas_ou_Picotas](Cegonhas_ou_Picotas.md)
+↪ [Cegonhas_ou_Picotas](../Before_1980/Cegonhas_ou_Picotas.md)
 
 ↪ [A-Malha-e-Umas-Cervejas-frescas](../Before_2000/A-Malha-e-Umas-Cervejas-frescas.md)
 

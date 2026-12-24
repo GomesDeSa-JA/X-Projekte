@@ -22,11 +22,11 @@ Schon zuvor hatte es eine andere kulturelle Revolution gegeben: das Aufkommen de
 
 Ende der 1970er-Jahre begannen sich kleine Fußballmannschaften mit fünf oder sechs Spielern zu bilden. Anfangs wurden die Spiele ohne Fußballschuhe, ohne Trikots und ohne Schiedsrichter ausgetragen.
 
-![](Media01/20110524_Escola-de-Cima_DSCF2268.webp)
+![](media/20110524_Escola-de-Cima_DSCF2268.webp)
 
 Wir spielten zunächst auf den Pausenhöfen der beiden Schulen, der „Escola de Cima“ und der „Escola de Baixo“. Es waren relativ  große Flächen, umgeben von ein bis zwei Meter hohen Mauern. Für uns Jugendliche waren sie frei zugänglich, selbst wenn die Tore geschlossen waren. Wenn wir dort spielten und der Ball über die Mauer flog, benutzten wir nicht unbedingt den Eingang, sondern kletterten kurzerhand darüber, um ihn zurückzuholen.
 
-![](Media01/20110524_Escola-de-Baixo_DSCF2266.webp)
+![](media/20110524_Escola-de-Baixo_DSCF2266.webp)
 > Das Gras hat sich, auch wenn es spärlich ist, ausgebreitet. Zu meiner Zeit wäre so etwas nicht passiert.
 
 
@@ -42,15 +42,15 @@ Als sich der „Bola“ Anfang der 1980er-Jahre allmählich als fester Bestandte
 #### **Eine kleine historische Information:** 
 Der Legende nach waren die beiden Heiligen – São Matias da Serra und São Matias de Vila Boa – Brüder. São Matias de Vila Boa war Landwirt, während São Matias da Serra als Holzfäller oder Zimmermann tätig war.
 
-![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF0910.webp)
+![](media/20110614-27_Sao-Matias-da-Serra_DSCF0910.webp)
 
-![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF1572.webp)
+![](media/20110614-27_Sao-Matias-da-Serra_DSCF1572.webp)
 
-![](Media01/20110612_sao-Matias-da-Serra_DSCF0633.webp)
+![](media/20110612_sao-Matias-da-Serra_DSCF0633.webp)
 
 Die Kapelle von São Matias da Serra befindet sich an einem erhöhten, abgelegenen Ort mitten in der Serra und bietet einen fantastischen Panoramablick. Die Kapelle von São Matias de Vila Boa hingegen liegt ungefähr im Zentrum des Dorfes. Dort gibt es nichts, was den Blick ablenkt, sodass man sich ganz auf die Meditation konzentrieren kann.
 
-![](Media01/20110612_Sao-Matias-Googlemaps20261215.webp)
+![](media/20110612_Sao-Matias-Googlemaps20261215.webp)
 **Google Maps-Foto ↑**
 
 ---
@@ -175,11 +175,11 @@ Já anteriormente tinha acontecido outra revolução cultural: o aparecimento do
 
 No final dos anos 70 começaram a formar-se pequenas equipas de futebol, com cinco ou seis jogadores. No início, os jogos realizavam-se sem chuteiras, sem camisolas e sem árbitro.
 
-![](Media01/20110524_Escola-de-Cima_DSCF2268.webp)
+![](media/20110524_Escola-de-Cima_DSCF2268.webp)
 
 Começámos por jogar nos recreios das duas escolas, a «Escola de Cima» e a «Escola de Baixo». Eram espaços relativamente grandes, rodeados por muros com um ou dois metros de altura. Para nós, jovens, estavam praticamente sempre acessíveis, mesmo quando os portões se encontravam fechados. Quando a bola saía do recinto, nem sempre nos dávamos ao trabalho de procurar a entrada: saltávamos simplesmente o muro para a ir buscar.
 
-![](Media01/20110524_Escola-de-Baixo_DSCF2266.webp)
+![](media/20110524_Escola-de-Baixo_DSCF2266.webp)
 > A erva, embora escassa, espalhou-se. No meu tempo, algo assim não teria acontecido.
 
 Outros locais de jogo eram o lameiro atrás da capela de São Matias ou um terreno abandonado. Este último local nem sempre agradava aos agricultores, pois, apesar de a terra ser bastante pobre, na primavera ainda pretendiam aproveitá-la como pastagem para os animais.
@@ -195,15 +195,15 @@ Quando, no início dos anos 80, a «Bola» começou a fazer parte da cultura da 
 
 Segundo a lenda, os dois santos – São Matias da Serra e São Matias de Vila Boa – eram irmãos. São Matias de Vila Boa era lavrador, enquanto São Matias da Serra era madeireiro ou carpinteiro.
 
-![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF0910.webp)
+![](media/20110614-27_Sao-Matias-da-Serra_DSCF0910.webp)
 
-![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF1572.webp)
+![](media/20110614-27_Sao-Matias-da-Serra_DSCF1572.webp)
 
-![](Media01/20110612_sao-Matias-da-Serra_DSCF0633.webp)
+![](media/20110612_sao-Matias-da-Serra_DSCF0633.webp)
 
 A capela de São Matias da Serra situa-se num lugar elevado e isolado, no meio da serra, de onde se desfruta de uma vista panorâmica fantástica. Já a capela de São Matias de Vila Boa fica aproximadamente no centro da aldeia, num local onde nada distrai o olhar e onde se pode concentrar toda a atenção na meditação.
 
-![](Media01/20110612_Sao-Matias-Googlemaps20261215.webp)
+![](media/20110612_Sao-Matias-Googlemaps20261215.webp)
 **Google Maps-Foto ↑**
 
 ---
@@ -300,11 +300,11 @@ a principios de los años setenta, el «Bola» cruzó el río Vouga y llegó a n
 
 A finales de los años setenta comenzaron a formarse pequeños equipos de fútbol, con cinco o seis jugadores. Al principio, los partidos se organizaban sin botas de fútbol, sin camisetas y sin árbitro.
 
-![](Media01/20110524_Escola-de-Cima_DSCF2268.webp)
+![](media/20110524_Escola-de-Cima_DSCF2268.webp)
 
 Empezamos jugando en los patios de recreo de las dos escuelas, la «Escola de Cima» y la «Escola de Baixo». Eran espacios relativamente amplios, rodeados de muros de entre uno y dos metros de altura. Para nosotros, los jóvenes, estaban prácticamente siempre abiertos, incluso cuando las puertas estaban cerradas. Cuando jugábamos allí y el balón salía fuera, no siempre nos molestábamos en buscar la entrada: sencillamente, saltábamos el muro para recuperarlo.
 
-![](Media01/20110524_Escola-de-Baixo_DSCF2266.webp)
+![](media/20110524_Escola-de-Baixo_DSCF2266.webp)
 > La hierba, aunque sea escasa, se ha extendido. En mi época, algo así no habría ocurrido.
 
 Otros lugares de juego eran el prado situado detrás de la capilla de São Matias o un terreno abandonado. Esto último no siempre era del agrado de los agricultores, porque, aunque la tierra era bastante pobre, en primavera todavía querían aprovecharla como pasto para sus animales.
@@ -318,15 +318,15 @@ Cuando, a principios de los años ochenta, el «Bola» empezó a consolidarse co
 
 **Una pequeña información histórica:** Según la leyenda, los dos santos – São Matias da Serra y São Matias de Vila Boa – eran hermanos. São Matias de Vila Boa era agricultor, mientras que São Matias da Serra trabajaba como leñador o carpintero.
 
-![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF0910.webp)
+![](media/20110614-27_Sao-Matias-da-Serra_DSCF0910.webp)
 
-![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF1572.webp)
+![](media/20110614-27_Sao-Matias-da-Serra_DSCF1572.webp)
 
-![](Media01/20110612_sao-Matias-da-Serra_DSCF0633.webp)
+![](media/20110612_sao-Matias-da-Serra_DSCF0633.webp)
 
 La capilla de São Matias da Serra se encuentra en un lugar elevado y apartado, en plena sierra, desde donde se disfruta de unas vistas panorámicas fantásticas. La capilla de São Matias de Vila Boa, en cambio, está aproximadamente en el centro del pueblo, en un lugar donde nada distrae la mirada y uno puede concentrarse plenamente en la meditación.
 
-![](Media01/20110612_Sao-Matias-Googlemaps20261215.webp)
+![](media/20110612_Sao-Matias-Googlemaps20261215.webp)
 **Google Maps-Foto ↑**
 
 ---
@@ -449,11 +449,11 @@ There had already been another cultural revolution: the arrival of the accordion
 
 Towards the end of the 1970s, small football teams of five or six players began to form. At first, matches were played without football boots, without shirts and without referees.
 
-![](Media01/20110524_Escola-de-Cima_DSCF2268.webp)
+![](media/20110524_Escola-de-Cima_DSCF2268.webp)
 
 We initially played in the playgrounds of the two schools, the “Escola de Cima” and the “Escola de Baixo”. They were relatively large areas, surrounded by walls between one and two metres high. For us youngsters, they were practically always accessible, even when the gates were closed. If we were playing there and the ball went out of bounds, we did not always bother to find the entrance. We simply climbed over the wall to retrieve it.
 
-![](Media01/20110524_Escola-de-Baixo_DSCF2266.webp)
+![](media/20110524_Escola-de-Baixo_DSCF2266.webp)
 > The grass has spread, even if it is sparse. In my day, something like that would never have happened.
 
 Other places where we played included the meadow behind the São Matias chapel and an unused patch of land. The latter was not always appreciated by the farmers. Although the soil was rather poor, they still wanted to use it as grazing land for their animals in spring.
@@ -467,15 +467,15 @@ As “Bola” gradually became an established part of village culture in the ear
 
 **A little historical information:** According to local legend, the two saints – São Matias da Serra and São Matias de Vila Boa – were brothers. São Matias de Vila Boa was a farmer, while São Matias da Serra was a lumberjack or carpenter.
 
-![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF0910.webp)
+![](media/20110614-27_Sao-Matias-da-Serra_DSCF0910.webp)
 
-![](Media01/20110614-27_Sao-Matias-da-Serra_DSCF1572.webp)
+![](media/20110614-27_Sao-Matias-da-Serra_DSCF1572.webp)
 
-![](Media01/20110612_sao-Matias-da-Serra_DSCF0633.webp)
+![](media/20110612_sao-Matias-da-Serra_DSCF0633.webp)
 
 The chapel of São Matias da Serra stands on a remote, elevated spot in the middle of the Serra, offering a fantastic panoramic view. The chapel of São Matias de Vila Boa, on the other hand, is situated roughly in the centre of the village, where nothing distracts the eye and one can concentrate fully on meditation.
 
-![](Media01/20110612_Sao-Matias-Googlemaps20261215.webp)
+![](media/20110612_Sao-Matias-Googlemaps20261215.webp)
 **Google Maps-Foto ↑**
 
 </details>
@@ -611,7 +611,7 @@ Eine besonders schöne Pointe ist für mich die Verbindung zwischen dem „Pai-N
 
 ↪ [O-Mundo das Eiras](../Before_2000/O-Mundo-das-Eiras.md)
 
-↪ [O Rebusco](O_Rebusco.md)
+↪ [O Rebusco](../Before_1980/O_Rebusco.md)
 
 ↪ [A Malha e Umas Cervejas frescas](../Before_2000/A-Malha-e-Umas-Cervejas-frescas.md)
 
@@ -622,4 +622,3 @@ Eine besonders schöne Pointe ist für mich die Verbindung zwischen dem „Pai-N
 ↪ 
 
  ...→
-../Before_1970/
