@@ -49,6 +49,8 @@ Genau in diesem Moment kam Boaventura vom Feld zurück. Als er das Auto sah, des
 
 **„Gibst du den Pferden Wasser?“**
 
+> Er wollte dabei nicht stören und ging weiter.
+
 </details>
 
 ---
@@ -166,6 +168,8 @@ O francês carregou no acelerador para mostrar aquilo de que o carro era capaz. 
 Foi precisamente nesse momento que Boaventura regressava do campo. Ao ver o automóvel com a frente metida dentro de água, perguntou, com toda a naturalidade:
 
 **«Estás a dar de beber aos cavalos?»**
+
+> Ele não quis incomodar e seguiu o seu caminho.
 
 </details>
 
@@ -287,6 +291,8 @@ Justo en ese momento, Boaventura regresaba del campo. Al ver el coche con la par
 
 **«¿Estás dando de beber a los caballos?»**
 
+> No quiso interrumpir y siguió su camino.
+
 </details>
 
 ---
@@ -406,6 +412,8 @@ Just at that moment, Boaventura was returning from the fields. Seeing the car wi
 
 “Are you giving the horses a drink?”
 
+> He didn’t want to disturb them, so he carried on on his way.
+
 </details>
 
 ---
@@ -511,6 +519,10 @@ Das ist eine wichtige Ergänzung, denn damit wird deutlich, dass **„O Francês
 ### ➢
 
 ↪ [Index](../Index.md)
+
+---
+
+↪ [A Taberna do Senhor Valdemar](../Before_1970/A-Taberna-do-Senhor-Valdemar.md)
 
  ...→
 

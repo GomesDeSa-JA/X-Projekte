@@ -15,14 +15,35 @@ tags:
   - glossario-regional
 ---
  - [Index](../Index.md)
-
+#### Top
+🇵🇹 [Português](#Português)
 ### Memórias da Agricultura Tradicional na Beira Alta (Viseu)
 *Um registo multilingue sobre as eiras, as colheitas, o vocabulário rural e a vida comunitária nas margens do Rio do Convento.*
 
 > [!info] Nota sobre o arquivo / Hinweis zum Archiv
 > Este documento reúne memórias vividas da agricultura tradicional na região de **Viseu (Beira Alta, Portugal)**, estruturadas em quatro idiomas (**Português, Deutsch, English, Español**) para preservação cultural e consulta.
 
+- **Funções esquecidas das eiras e das lajes**
 
+---
+
+🇩🇪  [ Deutsch](#Deutsch)
+
+- **Vergessene Funktionen der Dreschplätze und Steinplatten**
+
+---
+
+🇬🇧  [English](#English)
+
+- **Forgotten Functions of Threshing Floors and Rock Slabs**
+
+---
+
+ 🇪🇸  [ Español](#Español)
+
+ **Funciones olvidadas de las eras y las lajas**
+
+---
 
 ![](Media01/laje.webp)
 
@@ -35,12 +56,14 @@ Foto aus dem Internet **↑**
 Laje **↓** a caminho do **"Convento da Fraga"**  2011
 ![](Media01/20110612_Convento-da-Fraga-DSCF0412.webp)
 
----
-### Índice / Inhaltsverzeichnis / Table of Contents / Índice
-#### Top
 
-1. 🇵🇹 [Português](#Português)
-#### 🌾 **Funções esquecidas das eiras e das lajes**
+
+---
+
+🇵🇹[Top](#Top)
+### Português
+
+#### 🌾 **🇵🇹 Funções esquecidas das eiras e das lajes**
 
 Ao longo das últimas décadas, muitas das funções tradicionais das eiras e das lajes desapareceram ou tornaram‑se residuais. Estes espaços, outrora centrais na economia agrícola das aldeias, serviam não apenas para malhar o cereal ou secar o milho, mas também para tratar outros produtos essenciais ao ciclo agrícola anual. Entre essas práticas, hoje quase esquecidas, destacam‑se a secagem do feno de semente, do ferrã (ferrém) e das crutas do milho.
 
@@ -51,59 +74,6 @@ Ao longo das últimas décadas, muitas das funções tradicionais das eiras e da
    -  **5. Memórias da malha, os cantares e a merenda comunitária**
    -  **6. Glossário agrícola da Beira Alta (Viseu)**
    -  **7. O feno de semente: um produto das terras húmidas** (informações adicionais)
-
----
-
-1. 🇩🇪  [ Deutsch](#Deutsch)
-
-#### 🌾 **Vergessene Funktionen der Dreschplätze und Steinplatten**
-
-Im Laufe der letzten Jahrzehnte sind viele der traditionellen Funktionen von Dreschplätzen (_eiras_) und felsigen Trockenflächen (_lajes_) verschwunden oder kaum noch von Bedeutung. Diese Orte, die einst das Zentrum der dörflichen Landwirtschaft bildeten, dienten nicht nur zum Dreschen von Getreide oder zum Trocknen von Mais, sondern auch zur Verarbeitung anderer Produkte, die für den landwirtschaftlichen Jahreszyklus unerlässlich waren. Zu diesen heute fast vergessenen Tätigkeiten gehört das Trocknen von Samenheu (_feno de semente_), Grünfuttergetreide (_ferrém_) und Maisstroh bzw. Maisblättern (_crutas do milho_).
-
-   -  **1. Die Dreschtenne (Eira), Granitplatten und Trocknungsmethoden**
-   -  **2. Vom traditionellen Dreschen zu den Maschinen**
-   -  **3. Die Crutas des Maises: Eine weniger bekannte, aber bedeutende Nutzung**
-   -  **4. Die Agrarlandschaft, das Hacken (Sachas) und das System «ir de troca**
-   -  **5. Erinnerungen an das Dreschen, die Arbeitsgesänge und das Festmahl (Merenda**
-   -  **6. Landwirtschaftliches Glossar aus der Region Viseu (Beira Alta** 
-   -  **7. Das Samenheu: Ein Produkt der feuchten Böden** (ergänzende Informationen)
-
----
-
-1. 🇬🇧  [English](#English)
-
-#### 🌾 **Forgotten Functions of Threshing Floors and Rock Slabs**
-
-Over the last few decades, many of the traditional functions of threshing floors (_eiras_) and flat rock outcrops (_lajes_) have disappeared or become marginal. Once central to the agricultural economy of rural villages, these spaces were used not only for threshing grain or drying corn, but also for processing other products essential to the annual farming cycle. Among these nearly forgotten practices are the drying of seed hay (_feno de semente_), green fodder grain (_ferrém_), and corn husks or stalks (_crutas do milho_).
-
-   -  **1. The Threshing Floor (Eira), Granite Slabs, and Drying Methods**
-   -  **2. From Traditional Threshing to Machinery**
-   -  **3. Corn Tops (Crutas do Milho): A Less Frequent, Yet Meaningful Practice**
-   -  **4. Agricultural Landscape, Hoeing (Sachas), and Mutual Labor Exchange («ir de troca»)**
-   -  **5. Memories of Threshing, Work Songs, and the Communal Meal (Merenda)**
-   -  **6. Agricultural Glossary of Beira Alta (Viseu)**
-   -  **7. Seed Hay: A Product of the Wetlands** (additional information)
-
----
-
-1. 🇪🇸  [ Español](#Español)
-
-#### 🌾 **Funciones olvidadas de las eras y las lajas**
-
-A lo largo de las últimas décadas, muchas de las funciones tradicionales de las eras y las lajas han desaparecido o se han vuelto residuales. Estos espacios, antaño centrales en la economía agrícola de las aldeas, servían no solo para majar el cereal o secar el maíz, sino también para tratar otros productos esenciales del ciclo agrícola anual. Entre estas prácticas, hoy casi olvidadas, destacan el secado del heno de semilla (_feno de semente_), del alcacer (_ferrém_) y de las hojas o restos del maíz (_crutas do milho_).
-
-   -  **1. La era, las losas de granito y los métodos de secado**
-   -  **2. De la trilla tradicional a las máquinas**
-   -  **3. Las crutas del maíz: un uso menos frecuente, pero significativo**
-   -  **4. El paisaje agrícola, las sachas y el trabajo «de troca»**
-   -  **5. Recuerdos de la trilla, los cantos y la merienda comunitaria**
-   -  **6. Glosario agrícola de la Beira Alta (Viseu)** 
-   -  **7. El heno de semilla: un producto de las tierras húmedas** (información complementaria)
-
----
-
-🇵🇹[Top](#Top)
-### Português
 
 <details>
 <summary>©</summary>
@@ -248,8 +218,20 @@ Este feno era muito diferente do feno dos lameiros: tratava‑se de um produto d
 
 ---
 
-🇩🇪[Top](#Top)
+[Top](#Top)
 ### Deutsch
+
+#### 🌾 **🇩🇪 Vergessene Funktionen der Dreschplätze und Steinplatten**
+
+Im Laufe der letzten Jahrzehnte sind viele der traditionellen Funktionen von Dreschplätzen (_eiras_) und felsigen Trockenflächen (_lajes_) verschwunden oder kaum noch von Bedeutung. Diese Orte, die einst das Zentrum der dörflichen Landwirtschaft bildeten, dienten nicht nur zum Dreschen von Getreide oder zum Trocknen von Mais, sondern auch zur Verarbeitung anderer Produkte, die für den landwirtschaftlichen Jahreszyklus unerlässlich waren. Zu diesen heute fast vergessenen Tätigkeiten gehört das Trocknen von Samenheu (_feno de semente_), Grünfuttergetreide (_ferrém_) und Maisstroh bzw. Maisblättern (_crutas do milho_).
+
+   -  **1. Die Dreschtenne (Eira), Granitplatten und Trocknungsmethoden**
+   -  **2. Vom traditionellen Dreschen zu den Maschinen**
+   -  **3. Die Crutas des Maises: Eine weniger bekannte, aber bedeutende Nutzung**
+   -  **4. Die Agrarlandschaft, das Hacken (Sachas) und das System «ir de troca**
+   -  **5. Erinnerungen an das Dreschen, die Arbeitsgesänge und das Festmahl (Merenda**
+   -  **6. Landwirtschaftliches Glossar aus der Region Viseu (Beira Alta** 
+   -  **7. Das Samenheu: Ein Produkt der feuchten Böden** (ergänzende Informationen)
 
 <details>
 <summary>©</summary>
@@ -380,6 +362,18 @@ Dieses Heu unterschied sich deutlich vom klassischen Wiesenheu der Feuchtwiesen 
 🇬🇧[Top](#Top)
 ### English
 
+#### 🌾 🇬🇧 **Forgotten Functions of Threshing Floors and Rock Slabs**
+
+Over the last few decades, many of the traditional functions of threshing floors (_eiras_) and flat rock outcrops (_lajes_) have disappeared or become marginal. Once central to the agricultural economy of rural villages, these spaces were used not only for threshing grain or drying corn, but also for processing other products essential to the annual farming cycle. Among these nearly forgotten practices are the drying of seed hay (_feno de semente_), green fodder grain (_ferrém_), and corn husks or stalks (_crutas do milho_).
+
+   -  **1. The Threshing Floor (Eira), Granite Slabs, and Drying Methods**
+   -  **2. From Traditional Threshing to Machinery**
+   -  **3. Corn Tops (Crutas do Milho): A Less Frequent, Yet Meaningful Practice**
+   -  **4. Agricultural Landscape, Hoeing (Sachas), and Mutual Labor Exchange («ir de troca»)**
+   -  **5. Memories of Threshing, Work Songs, and the Communal Meal (Merenda)**
+   -  **6. Agricultural Glossary of Beira Alta (Viseu)**
+   -  **7. Seed Hay: A Product of the Wetlands** (additional information)
+
 <details>
 <summary>©</summary>
 
@@ -504,8 +498,21 @@ This hay was very different from traditional meadow hay (_feno dos lameiros_): i
 
 ---
 
-🇪🇸[Top](#Top)
+[Top](#Top)
 ### Español
+
+#### 🌾 🇪🇸 **Funciones olvidadas de las eras y las lajas**
+
+A lo largo de las últimas décadas, muchas de las funciones tradicionales de las eras y las lajas han desaparecido o se han vuelto residuales. Estos espacios, antaño centrales en la economía agrícola de las aldeas, servían no solo para majar el cereal o secar el maíz, sino también para tratar otros productos esenciales del ciclo agrícola anual. Entre estas prácticas, hoy casi olvidadas, destacan el secado del heno de semilla (_feno de semente_), del alcacer (_ferrém_) y de las hojas o restos del maíz (_crutas do milho_).
+
+   -  **1. La era, las losas de granito y los métodos de secado**
+   -  **2. De la trilla tradicional a las máquinas**
+   -  **3. Las crutas del maíz: un uso menos frecuente, pero significativo**
+   -  **4. El paisaje agrícola, las sachas y el trabajo «de troca»**
+   -  **5. Recuerdos de la trilla, los cantos y la merienda comunitaria**
+   -  **6. Glosario agrícola de la Beira Alta (Viseu)** 
+   -  **7. El heno de semilla: un producto de las tierras húmedas** (información complementaria)
+
 
 <details>
 <summary>©</summary>
@@ -640,13 +647,13 @@ Este heno era muy diferente del heno de los prados naturales (_lameiros_): se tr
 
 ↪ [Cegonhas_ou_Picotas](Cegonhas_ou_Picotas.md)
 
-↪ [A-Malha-e-Umas-Cervejas-frescas](...Before_2000/A-Malha-e-Umas-Cervejas-frescas.md)
+↪ [A-Malha-e-Umas-Cervejas-frescas](../Before_2000/A-Malha-e-Umas-Cervejas-frescas.md)
 
 ↪ [Os-Moinhos](Os-Moinhos.md)
 
-↪ [Os-Tanganhos_A-Lenha](.../Befor_1990/Os-Tanganhos_A-Lenha.md)
+↪ [Os-Tanganhos_A-Lenha](../Before_1990/Os-Tanganhos_A-Lenha.md)
 
-↪ [O_Rebusco](../Bedore_1980/O_Rebusco.md)
+↪ [O_Rebusco](../Before_1980/O_Rebusco.md)
 
  ...→
  

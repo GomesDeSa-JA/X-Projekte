@@ -223,5 +223,7 @@ But that each individual strand of the corn silk corresponds to one kernel… ho
 
 ↪ [Index](../Index.md)
 
+---
+
  ...→
  

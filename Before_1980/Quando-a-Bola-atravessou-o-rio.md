@@ -601,21 +601,23 @@ Eine besonders schöne Pointe ist für mich die Verbindung zwischen dem „Pai-N
 
 ---
 
-↪ [A-Taberna-do-Senhor-Valdemar](../Before_1970/A-Taberna-do-Senhor-Valdemar.md)
+↪ [A Taberna do Senhor Valdemar](../Before_1970/A-Taberna-do-Senhor-Valdemar.md)
 
-↪ [Experiencias-na-Vida_O-Milho](Experiencias-na-Vida_O-Milho.md)
+↪ [Experiências na Vida "O Milho"](../Before_1990/Experiencias-na-Vida_O-Milho.md)
 
 ↪ [Os_Franceses](../Before_1990/Os_Franceses.md)
 
-↪ [A-gestao-tradicional-da-paisagem](../Before_1960/A-gestao-tradicional-da-paisagem.md)
+↪ [A gestão tradicional da paisagem](../Before_1960/A-gestao-tradicional-da-paisagem.md)
 
-↪ [A-Malha-e-Umas-Cervejas-frescas](../Before_2000/A-Malha-e-Umas-Cervejas-frescas.md)
+↪ [O-Mundo das Eiras](../Before_2000/O-Mundo-das-Eiras.md)
 
-↪  [Os-Tanganhos_A-Lenha](../Before_1990/Os-Tanganhos_A-Lenha.md)
+↪ [O Rebusco](O_Rebusco.md)
 
-↪ [O-Mundo-das-Eiras](../Before_2000/O-Mundo-das-Eiras.md)
+↪ [A Malha e Umas Cervejas frescas](../Before_2000/A-Malha-e-Umas-Cervejas-frescas.md)
 
-↪ [O_Rebusco](O_Rebusco.md)
+↪ [A Taberna do Senhor Valdemar](../Before_1970/A-Taberna-do-Senhor-Valdemar.md)
+
+↪  [Os Tanganhos A-Lenha](../Before_1990/Os-Tanganhos_A-Lenha.md)
 
 ↪ 
 
