@@ -74,7 +74,7 @@ Er wiederum suchte nach einem anderen, nicht minder wirksamen Weg: Er ging in di
 
 **Und das wären drei Möglichkeiten, wie diese Tradition entstanden sein könnte.**
 
-Am wahrscheinlichsten ist jedoch, dass der Wirt, sobald er erfuhr, dass ein Fremder im Dorf heiraten würde, eine ausgezeichnete Gelegenheit witterte, sowohl seine Weinfässer als auch die Taschen des Fremden etwas zu erleichtern**. Also behauptete er kurzerhand, es sei eine alte Tradition, dass jeder, der im Dorf heiratete, eine Runde ausgeben müsse.**
+*Am wahrscheinlichsten ist jedoch, dass der Wirt, sobald er erfuhr, dass ein Fremder im Dorf heiraten würde, eine ausgezeichnete Gelegenheit witterte, sowohl seine Weinfässer als auch die Taschen des Fremden etwas zu erleichtern. **Also behauptete er kurzerhand, es sei eine alte Tradition, dass jeder, der im Dorf heiratete, eine Runde ausgeben müsse.** *
 
 ---
 
@@ -83,7 +83,7 @@ Am wahrscheinlichsten ist jedoch, dass der Wirt, sobald er erfuhr, dass ein Frem
 <summary>📍</summary>
 
 #### Solche Situationen 
-waren auch in den 1980er-Jahren noch weit verbreitet und ließen sich sogar Anfang der 1990er-Jahre beobachten. Wenn jemand aus dem Dorf, der im Ausland lebte, in den Ferien zurückkehrte und eine Bar oder Kneipe betrat, wurde er nicht selten mit solchen Forderungen konfrontiert. Oft waren es ausgerechnet diejenigen, mit denen man sich früher auf dem Schulhof gestritten hatte, die nun diese Ansprüche stellten:
+waren auch in den 1980er-Jahren noch weit verbreitet und ließen sich sogar Anfang der 1990er-Jahre beobachten. Wenn jemand aus dem Dorf, der im Ausland lebte, in den Ferien zurückkehrte und eine Bar oder Kneipe betrat, wurde er nicht selten mit solchen Forderungen konfrontiert. Oft waren es ausgerechnet diejenigen, mit denen man sich früher auf dem Schulhof gestritten hatte, die nun diese Ansprüche stellten: 
 
 „Da kommt der Franzose! Da kommt der Deutsche! Jetzt ist er reich, jetzt muss er eine Runde für alle ausgeben.“  [Os_Franceses](../Before_1990/Os_Franceses.md)
 
@@ -163,7 +163,7 @@ Algo semelhante acontecia também entre as mulheres de respeito, quando particip
 
 Como os casamentos não podiam ser impostos, era preciso levar as coisas com calma e alguma habilidade, para que o plano, iniciado com um copo de vinho ou uma «Avé-Maria», acabasse por resultar.
 
-Por isso, ao jantar, os pais começavam por contar os encontros interessantes que tinham tido e falar dos lavradores que possuíam muitas terras e tinham uma boa situação económicae também dos filhos e filhas interessantes. Os potenciais noivos queriam naturalmente saber mais. Assim, ela arranjava um pretexto para ir confessar-se à aldeia vizinha, alegando que tinha cometido muitos pecados em pensamento. Na realidade, esperava encontrar alguém que lhe pudesse dar mais informações sobre o escolhido.
+Por isso, ao jantar, os pais começavam por contar os encontros interessantes que tinham tido e falar dos lavradores que possuíam muitas terras e tinham uma boa situação económica e também dos filhos e filhas interessantes. Os potenciais noivos queriam naturalmente saber mais. Assim, ela arranjava um pretexto para ir confessar-se à aldeia vizinha, alegando que tinha cometido muitos pecados em pensamento. Na realidade, esperava encontrar alguém que lhe pudesse dar mais informações sobre o escolhido.
 
 Ele, por sua vez, procurava outro caminho, não menos eficaz: ia à taberna, pagava uns copos e tentava descobrir mais coisas sobre a família da rapariga que os pais tinham escolhido para ele.
 
@@ -265,6 +265,8 @@ Y estas serían tres posibles explicaciones sobre el origen de esta tradición.
 
 Sin embargo, lo más probable es que el tabernero, en cuanto se enteró de que un forastero iba a casarse en el pueblo, viera una magnífica oportunidad para vaciar tanto sus barriles de vino como los bolsillos del recién llegado. Así que, sin más, le dijo que era una antigua tradición del pueblo: todo aquel que se casara allí tenía que invitar a una ronda.
 
+
+---
 
 #### Nota
 

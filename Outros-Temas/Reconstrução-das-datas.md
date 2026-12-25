@@ -3,10 +3,10 @@ De momento, estou a utilizar estes filmes para reconstruir os dados e os factos.
 
 Nos anos 70 do século passado.
 
-Acho que «Sandokan» foi o primeiro excerto de filme que vi. Morava na Rua 25 de Abril e, naquela altura, ainda não tínhamos televisão. Na aldeia, nós, as crianças, éramos frequentemente mandados à taberna para ir buscar algo para o almoço ou para o jantar. Foi precisamente numa tarde tardia, ou melhor, já antes do anoitecer, na taberna da «tia» Luisa, que vi uma parte do filme «Sandokan». Os filmes, ou melhor, as telenovelas que vi depois foram «Gabriela», «Escrava Isaura», «Casarão» e os desenhos animados «Marco» e «A Abelha Maia»   
+Acho que «Sandokan» foi o primeiro excerto de filme que vi. Morava na Rua 25 de Abril e, naquela altura, ainda não tínhamos televisão. Na aldeia, nós, as crianças, éramos frequentemente mandados à taberna para ir buscar algo para o almoço ou para o jantar. Foi precisamente no fim da  tarde , ou melhor, já antes do anoitecer, na taberna da «tia» Luisa, que vi uma parte do filme «Sandokan». Os filmes, ou melhor, as telenovelas que vi depois foram «Gabriela», «Escrava Isaura», «Casarão» e os desenhos animados «Marco» e «A Abelha Maia»   
 Quando é que estes filmes foram transmitidos em Portugal? 
 
-A taberna era também uma espécie de mercearia, onde se vendia realmente apenas o estritamente necessário — tudo aquilo que as pessoas não produziam elas próprias,  como  Limonada de laranja"da", açúcar, massa, doces, rebuçados a granel,  arroz, pão de trigo ou de centeio – «o pão de milho era feito pelos próprios aldeões» e o vinho — «talvez 30 a 40 % das dos agricultores tivessem vinho próprio» — Outras bebidas alcoólicas; a aguardente, que era uma das mais baratas, o uísque, o vinho do Porto e bebidas semelhantes já eram consideradas um luxo.
+A taberna era também uma espécie de mercearia, onde se vendia realmente apenas o estritamente necessário — tudo aquilo que as pessoas não produziam elas próprias,  como  Limonada de laranja"da", açúcar, massa, doces, rebuçados a granel,  arroz, pão de trigo ou de centeio – «o pão de milho era feito pelos próprios aldeões» e o vinho — «talvez 30 a 40 % dos agricultores tivessem vinho próprio» — Outras bebidas alcoólicas; a aguardente, que era uma das mais baratas, o uísque, o vinho do Porto e bebidas semelhantes já eram consideradas um luxo.
 
 Em Portugal, a célebre produção Sandokan – O Tigre da Malásia (a minissérie de 6 episódios protagonizada por Kabir Bedi, que também deu origem a filmes condensados) estreou na **RTP 1** (então chamada _I Programa_ ou _Primeiro Canal_) no dia **19 de novembro**, pelas **22h00**, em **1976** ou **1977**. 
 
@@ -65,11 +65,42 @@ Curiosidades e detalhes de cada transmissão
 - **O Astro (outubro de 1978):** Foi o grande sucesso nioturno que se seguiu a _O Casarão_ na RTP1, com Francisco Cuoco no papel do vidente Herculano Quintanilha. O mistério sobre quem matou Salomão Hayala prendeu o país inteiro até julho de 1979. Veja a ficha completa no arquivo Brinca Brincando sobre O Astro.
 - **Galáctica – Astronave de Combate (outubro de 1982):** Chegou às tardes de sábado da RTP1 às 17h45, legendada em português, trazendo as aventuras espaciais do Comandante Adama, Apollo e Starbuck na fuga aos Cylons. A continuação (_Galactica 1980 ) passou aos domingos entre outubro e dezembro de 1983. Consulte a página oficial de arquivo da RTP sobre Galactica.
 - **D'Artacão e os Três Moscãoteiros (1983):** Estreou na RTP1 um ano depois de ter sido lançada em Espanha, tornando-se imediatamente um fenómeno entre as crianças portuguesas com a dobragem icónica e o lema _"Um por todos e todos por um"_. Recorde a história no artigo da RTP Notícias sobre Dartacão
+- 
 
 Qual destes programas lhe traz mais saudades, ou gostaria de recordar outras séries de ação e ficção científica que passavam aos fins de semana nessa época (como **O Homem de Seis Milhões de Dólares**, **A Mulher Biónica** ou **O Justiceiro**)?
 
 
 A série **Fame** (em português **Fama**) ==estreou em Portugal na **RTP 1** no dia **18 de julho de 1982**, às **17h45**==. Inspirada no filme homónimo de 1980, foi um dos maiores sucessos juvenis e musicais dos domingos à tarde na televisão portuguesa
+
+n Portugal lief die Serie unter dem Titel _**[Espaço: 1999](https://www.google.com/search?kgmid=%2Fm%2F01n1qm&q=Das+ist+die+Serie%2C+wenn+wurde+diese+Serei+im+Portugal+ausgestrahlt%3F+espa%C3%A7o%3A+1999)**_ erstmals ab dem **9. Oktober 1976** auf dem Sender **RTP**
+
+Erstausstrahlung auf dem portugiesischen Festland (RTP)
+
+- **1. Staffel.** Die 24 Folgen liefen vom **9. Oktober 1976 bis zum 26. März 1977** immer am Samstagabend (mit einer kurzen Pause am 25. Dezember 1976).
+- **2. Staffel.** Die weiteren 24 Folgen folgten vom **6. August 1977 bis zum 27. Januar 1978**, ebenfalls meist samstags (die letzten vier Episoden wurden freitagabends gezeigt). [[1]]
+
+Spätere Wiederholungen in Portugal
+
+- **1983.** Zwischen März und September wurde die Serie auf RTP wiederholt – damals erstmals in Farbe.
+- **1987/1988 & 1990.** Es folgten weitere Ausstrahlungen einzelner Episoden bzw. der kompletten zweiten Staffel auf RTP.
+
+Im Moment versuche ich, bestimmte Zeiträume bzw Jahresdatum anhand der Filme zu rekonstruieren.
+
+Das ist eine großartige Methode – Fernsehserien und Kinofilme sind oft wie präzise Zeitstempel im Gedächtnis, weil sie damals (ohne Streaming) an feste Sendetermine gebunden waren.
+
+Aus deinen bisherigen Angaben ergibt sich bereits ein sehr klares Zeitfenster für **Portugal (RTP)** Ende der 1970er-Jahre:
+
+Dein bisheriger Zeitstrahl (Portugal)
+
+- **August 1977 – Januar 1978:** Ausstrahlung der **2. Staffel von _Espaço: 1999_** (mit der Gestaltwandlerin **Maya**, die erst ab Folge 1 dieser Staffel – _The Metamorph_ – auftauchte).
+- **Ab Oktober 1978:** Start der brasilianischen Telenovela _**O Astro**_ auf RTP (in Portugal lief sie ab dem **9. Oktober 1978** bis zum Mai 1979, immer montags bis freitags im Abendprogramm).
+
+Das bedeutet: Deine Erinnerungen an diese beiden Sendungen umspannen ziemlich genau den Zeitraum von **Spätsommer 1977 bis Frühjahr 1979**.
+
+_(Hinweis: Falls du dich an Wiederholungen erinnerst, lief die 2. Staffel von Espaço: 1999 auf RTP auch noch einmal 1983 und 1987/88 – O Astro wurde in Portugal allerdings nicht so zeitnah komplett wiederholt, was stark für den Originalzeitraum **1977–1979** spricht.)_
+
+---
+
 
 **Nokia N95 (März / April 2007):** Nokia stellte das Multimedia-Smartphone im September 2006 vor. Der weltweite Verkaufsstart erfolgte Ende **März 2007**, und in Deutschland war es ab **April 2007** bei den Netzbetreibern erhältlich. Im **Oktober 2007** folgte noch die überarbeitete schwarze Version (_Nokia N95 8GB_)
 

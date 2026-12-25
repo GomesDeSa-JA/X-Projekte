@@ -58,15 +58,15 @@ The park at the Villa Cathala was also a wonderful place to relax during lunch b
 
 
 ![](media/Villa-Cathala.webp)
-
+Google Maps-Foto ↑
 ![](media/2009Villa-Cathala-Maison-des-arts.webp)
-
+Google Maps-Foto ↑
 ![](media/Villa-Cathala-Maison-des-arts9.webp)
-
+Google Maps-Foto ↑
 ![](media/Villa-Cathala-Maison-des-arts5.webp)
-
+Google Maps-Foto ↑
 ![](media/Villa-Cathala-Maison-des-arts2.webp)
-
+Google Maps-Foto ↑
 
 <details>
 <summary>🇩🇪 Villa Cathala</summary>
@@ -150,7 +150,7 @@ Today, the villa serves as a cultural meeting place, hosting art exhibitions, wo
 #### Basilique du Sacré-Cœur de Montmartre
 
 ![](media/Basilika-Sacre-Cœur.webp)
-
+Google Maps-Foto ↑
 <details>
 <summary>2009-06</summary>
 
@@ -164,7 +164,7 @@ Today, the villa serves as a cultural meeting place, hosting art exhibitions, wo
 - Porte Dorée
 
 ![](media/Bois-de-Vincennes.webp)
-
+Google Maps-Foto ↑
 
 ---
 ### ➢
