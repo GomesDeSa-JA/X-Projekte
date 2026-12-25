@@ -1,4 +1,4 @@
- - [Index](../Index.md)
+ - [Index](Index.md)
 ###### Top
 ### Mehr_Leben 
 > und weniger Illusionen
@@ -12,7 +12,9 @@ Alles begann in den Jahren 1984 bis 1990 mit unzähligen Diskussionen am Küchen
 #### Hätte er 
 jedoch in Münster nach einer Wohnung für sechs bis acht Personen gesucht, hätte ihm niemand eine vermietet – und selbst wenn ihm das gelungen wäre, hätte er eine Übersetzerin engagieren müssen, die ihm bei der Beantragung von Sozialhilfe geholfen hätte.
 
-Anfang der 1990er-Jahre war es dann endlich so weit – doch kaum hatten sie die Gelegenheit, kehrten sie wieder zurück oder lehnten die Angebote ab, weil sie andere Pläne hatten oder weil das gesellschaftliche Leben in der Fremde voller Dornen war. Das lag jedoch nicht an der Arbeit selbst, denn harte Arbeit war ihnen nicht fremd – auch Wochenendarbeit war für sie nichts Ungewöhnliches –, sondern an den Herausforderungen des gesellschaftlichen Alltags, da viele in der Fremde weder ein Familien- noch ein Sozialleben hatten. Für viele sah der Tagesablauf immer gleich aus: aufstehen, zur Arbeit gehen, danach noch ein paar Überstunden machen oder einem Nebenjob nachgehen und schließlich nach Hause kommen, um zu schlafen. Auch die Anpassung an die neue Lebenskultur fiel ihnen nicht leicht. Zudem waren die Löhne – nachdem sich die Inflation in den 1990er-Jahren abgeschwächt hatte, die Lebenshaltungskosten gestiegen waren und die Kaufkraft gesunken war – längst nicht mehr so „golden“ wie noch Mitte der 1980er-Jahre.
+Anfang der 1990er-Jahre war es dann endlich so weit – doch kaum hatten sie die Gelegenheit, kehrten sie wieder zurück oder lehnten die Angebote ab, weil sie andere Pläne hatten oder weil das gesellschaftliche Leben in der Fremde voller Dornen war. Das lag jedoch nicht an der Arbeit selbst, denn harte Arbeit war ihnen nicht fremd – auch Wochenendarbeit war für sie nichts Ungewöhnliches –, sondern an den Herausforderungen des gesellschaftlichen Alltags, da viele in der Fremde weder ein Familien- noch ein Sozialleben hatten. Für viele sah der Tagesablauf immer gleich aus: aufstehen, zur Arbeit gehen, danach noch ein paar Überstunden machen oder einem Nebenjob nachgehen und schließlich nach Hause kommen, um zu schlafen. 
+
+Auch die Anpassung an die neue Lebenskultur fiel ihnen nicht leicht. Zudem waren die Löhne – nachdem sich die Inflation in den 1990er-Jahren abgeschwächt hatte, die Lebenshaltungskosten gestiegen waren und die Kaufkraft gesunken war – längst nicht mehr so „golden“ wie noch Mitte der 1980er-Jahre.
 
 #### Die Lohnrealität im Jahr 1993
 ##### Die Zahlen stimmen mit meiner Erinnerung überein.
@@ -25,31 +27,51 @@ Das entsprach 1993 einem Nettogehalt von 1.825 DM in Nordrhein-Westfalen – was
 
 #### 1993: Der lang ersehnte Tag
 
-Ich vermittelte meiner Schwester eine Stelle als ungelernte Arbeitskraft im Münsterland bei einem Landwirtsehepaar. Während der Probezeit wohnte sie bei ihnen im Haus und erhielt 2.400 DM pro Monat. Auf die Arbeitsbedingungen und -zeiten möchte ich nicht näher eingehen, doch es herrschte ein familiäres Umfeld. 1993 verdiente ich selbst als gelernter Kommunikationselektroniker etwa 1.900 - 2000 DM netto. Die Nichte des Landwirts verdiente als gelernte Facharbeiterin 1.600 DM netto inklusive Verpflegung, und ich glaube, das Zimmer im Obergeschoss – neben den an Studenten vermieteten Zimmern – war darin bereits inbegriffen.
-Der Grund, warum ich für meine Schwester so viel Geld aushandeln konnte, lag darin, dass sie während dieser Probezeit ihre Krankenversicherung in Portugal bezahlte, in Deutschland kein Kindergeld bezog und hier keine weiteren Sozialabgaben leistete. Wäre ein regulärer Vertrag zustande gekommen, hätte das Nettogehalt ganz anders ausgesehen.
+Ich vermittelte meiner Schwester eine Stelle als ungelernte Arbeitskraft im Münsterland bei einem Landwirtsehepaar. Während der Probezeit wohnte sie bei ihnen im Haus und erhielt 2.400 DM pro Monat. Auf die Arbeitsbedingungen und -zeiten möchte ich nicht näher eingehen, doch es herrschte ein familiäres Umfeld. 
+
+1993 verdiente ich selbst als gelernter Kommunikationselektroniker etwa 1.900 - 2000 DM netto. Die Nichte des Landwirts verdiente als gelernte Facharbeiterin 1.600 DM netto inklusive Verpflegung, und ich glaube, das Zimmer im Obergeschoss – neben den an Studenten vermieteten Zimmern – war darin bereits inbegriffen.
+
+Der Grund, warum ich für meine Schwester so viel Geld aushandeln konnte, lag darin, dass sie während dieser Probezeit ihre Krankenversicherung in Portugal bezahlte, in Deutschland kein Kindergeld bezog und hier keine weiteren Sozialabgaben leistete. 
+
+**Wäre ein regulärer Vertrag zustande gekommen, hätte das Nettogehalt ganz anders ausgesehen.**
+
 Nach etwa einem Monat sagte meine Schwester, sie wolle nach Portugal zurückkehren, denn das sei kein Leben für sie. Ihr Mann und ihre Kinder waren in Portugal; deshalb akzeptierte ich ihre Entscheidung und unterstützte sie sogar – obwohl sie und meine beiden Schwager uns (mich und meinen Vater) einige Zeit später in Schwierigkeiten brachten, da sie mit dem Arbeitgeber bereits alles vereinbart hatten, die Stellen dann aber doch nicht antraten.
+
 In Portugal: Etwa zwei Jahre später, als ich in Portugal im Urlaub war, beklagte sie sich über das Leben dort. Als ich ihr sagte, dass mein Leben auch nicht leichter sei, entgegnete sie, ich würde wenigstens gutes Geld verdienen. Ich erwiderte, dass ich einen Kredit abbezahle, während sie bereits ein eigenes Dach über dem Kopf habe. Dieses Haus bestand damals aus einer Küche und zwei Zimmern und wurde erst nach und nach weitergebaut. Sie antwortete: „Ich habe es nur, weil mein Schwiegervater es bezahlt hat“ – und fügte hinzu: „Und du wirkst sehr gelassen für jemanden, der gerade einen Kredit abbezahlt.“ Darauf sagte ich einfach nichts mehr.
 
 #### Warum der Kredit?
 
 In Deutschland: Wir – meine Schwester F., mein Bruder A., meine Nichte M. und ein Freund – hatten am 3. April gegen 3:40 Uhr morgens auf der A1 bei Hagen einen Verkehrsunfall. Abgesehen von einer kleinen Schnittwunde an der Stirn meines Bruders, der zwei Tage zur Beobachtung im Krankenhaus in Hagen blieb, wurde niemand von uns verletzt – ebenso wenig wie die beiden polnischen Insassen des anderen Kleinwagens, mit dem wir zusammenstießen und der sich zweimal überschlug. Es entstand lediglich Sachschaden.
+
 Eine Woche später erlitt meine Nichte auf einem Bauernhof in Münster einen schweren Unfall, bei dem zunächst befürchtet wurde, sie könne eine dauerhafte Behinderung davontragen. Dank der schnellen Reaktion und der hervorragenden modernen Kliniken in Münster ging jedoch alles gut aus. Als die Versicherung des Landwirts erfuhr, dass keine Ansprüche auf Invaliditätsrente geltend gemacht wurden, übernahm sie die Krankenhauskosten ohne weitere Fragen.
+
 In dieser Zeit musste ich ständig zwischen Wuppertal sowie den Krankenhäusern in Münster und Roxel hin- und herpendeln und dafür immer wieder um Freistellung bitten. Mein Vorgesetzter, Herr Schr., sagte mir, ich könne nicht ständig freinehmen, schließlich sei ich nicht der Einzige in der Familie, der sich um Probleme kümmern könne. Tatsächlich sprach jedoch niemand aus meiner Familie Deutsch, sodass ich der Einzige war, der all das regeln konnte.
-Nachdem alle gesundheitlichen Probleme überstanden waren, ging ich zu meiner Bank und beantragte einen Kredit, um die Schäden am Auto, die hohe Versicherungseinstufung und weitere Ausgaben zu decken. Ich wollte ihn in drei Jahren zurückzahlen, doch die Bankangestellte fragte genau nach meinen Einnahmen und Ausgaben und riet mir, genug Geld zum Leben übrig zu lassen. Deshalb lief der Kredit letztendlich über 4 bis 4,5 Jahre statt der geplanten drei. In Portugal schienen die Banken selbst zehn Jahre später noch keine solche Haushaltsprüfung vorzunehmen: Als mein Vater nicht für einen Renovierungskredit meiner mittleren Schwester bürgte, wandelte die Bank diesen Kredit über 35.000 Euro in einen teuren Verbraucherkredit um – am Ende hatte sie über 70.000 Euro Schulden.
-Was meine ältere Schwester, viele Portugiesen und viele andere Migranten betrifft, so betrachten sie die Dinge oft auf eine einfache, verträumte Weise: Weil sie als Ungelernte 2.400 DM verdiente, gingen sie davon aus, dass jede Fachkraft in Deutschland automatisch 5.000 DM verdient – Punkt, ohne jedes „Wenn“ und „Aber“.
+
+Nachdem alle gesundheitlichen Probleme überstanden waren, ging ich zu meiner Bank und beantragte einen Kredit, um die Schäden am Auto, die hohe Versicherungseinstufung und weitere Ausgaben zu decken. Ich wollte ihn in drei Jahren zurückzahlen, doch die Bankangestellte fragte genau nach meinen Einnahmen und Ausgaben und riet mir, genug Geld zum Leben übrig zu lassen. Deshalb lief der Kredit letztendlich über 4 bis 4,5 Jahre statt der geplanten drei. 
+
+In Portugal schienen die Banken selbst zehn Jahre später noch keine solche Haushaltsprüfung vorzunehmen: Als mein Vater nicht für einen Renovierungskredit meiner mittleren Schwester bürgte, wandelte die Bank diesen Kredit über 35.000 Euro in einen teuren Verbraucherkredit um – am Ende hatte sie über 70.000 Euro Schulden.
+
+
+- Was meine ältere Schwester, viele Portugiesen und viele andere Migranten betrifft, so betrachten sie die Dinge oft auf eine einfache, verträumte Weise: Weil sie als Ungelernte 2.400 DM verdiente, gingen sie davon aus, dass jede Fachkraft in Deutschland automatisch 5.000 DM verdient – Punkt, ohne jedes „Wenn“ und „Aber“.
+
+---
 
 ### Ein weiteres Kapitel aus demselben Buch
 
 #### Anerkennung ohne Vergebung: Die Jahre 2003 bis 2006
 
 Ich habe meinen Vater für seine Haltung in den 1980er-Jahren rehabilitiert, ihn damals unterstützt und sogar viele Verantwortlichkeiten für ihn übernommen. Doch ich habe ihm nicht verziehen, was er nach seiner Rückkehr nach Portugal getan hat – und vor allem nicht sein Verhalten in den Jahren 2005/2006, als er wegen Dickdarmkrebs operiert wurde.
-Nachdem er bemerkt hatte, dass einige in der Familie auf ein großes Erbe hofften, ließ er die Dinge einfach laufen, obwohl gar nicht so viel Geld zu erben war. Zwar erwähnte er beiläufig, dass nicht viel Geld da sei, doch er legte die Situation nie klar offen und machte sich auch nicht die Mühe, die Angelegenheiten sauber zu regeln. Stattdessen hoffte er insgeheim, dass sich die Kinder um seine Gunst streiten würden. Als ich vorschlug, dass wir uns alle offen zusammensetzen sollten, um Klarheit zu schaffen, hielten er und meine Mutter mich immer mehr auf Distanz.
+Nachdem er bemerkt hatte, dass einige in der Familie auf ein großes Erbe hofften, ließ er die Dinge einfach laufen, obwohl gar nicht so viel Geld zu erben war. 
+
+Zwar erwähnte er beiläufig, dass nicht viel Geld da sei, doch er legte die Situation nie klar offen und machte sich auch nicht die Mühe, die Angelegenheiten sauber zu regeln. Stattdessen hoffte er insgeheim, dass sich die Kinder um seine Gunst streiten würden. Als ich vorschlug, dass wir uns alle offen zusammensetzen sollten, um Klarheit zu schaffen, hielten er und meine Mutter mich immer mehr auf Distanz.
 
 Bis 2003 hatte ich die volle Kontrolle über die Bankkonten gehabt, mich dann aber ganz bewusst von diesen Befugnissen zurückgezogen: Denn hätten meine Geschwister am Ende mehr erwartet, als tatsächlich vorhanden war, hätte ich ein ernstes Problem gehabt, vor ihnen Rechenschaft abzulegen.
 
 #### Der Ort des Friedens und das „Lebensguthaben“ (2025)
 
-Nachdem ich auch in den folgenden Jahren – besonders in der Zeit zwischen 1993 und 2007, als so viel geschah – immer wieder Mitverantwortung für neue familiäre Probleme und weitere Unfälle übernommen hatte, **war ich Gott dankbar,** dass ich irgendwann einen ruhigen Ort gefunden hatte, an dem ich Abstand von allem gewinnen konnte. Doch der Ort, von dem ich dachte, er würde mir nächtlichen Frieden und Ruhe bringen, tat dies letztendlich nicht, weshalb ich den Fall vor Gericht brachte. Als mir meine Anwältin am 13. Juni 2025 nach dem verlorenen Rechtsstreit sagte, ich müsse das als eine Art Unfall betrachten – ich hätte alles richtig gemacht, aber solche Dinge passierten nun einmal –, fragte ich mich, was wohl geschehen wäre, wenn ich alles falsch gemacht hätte. Hätte ich dann nicht nur den Prozess verloren, sondern auch mein Leben?
+Nachdem ich auch in den folgenden Jahren – besonders in der Zeit zwischen 1993 und 2007, als so viel geschah – immer wieder Mitverantwortung für neue familiäre Probleme und weitere Unfälle übernommen hatte, **war ich Gott dankbar,** dass ich irgendwann einen ruhigen Ort gefunden hatte, an dem ich Abstand von allem gewinnen konnte. Doch der Ort, von dem ich dachte, er würde mir nächtlichen Frieden und Ruhe bringen, tat dies letztendlich nicht, weshalb ich den Fall vor Gericht brachte. 
+
+Als mir meine Anwältin am 13. Juni 2025 nach dem verlorenen Rechtsstreit sagte, ich müsse das als eine Art Unfall betrachten – ich hätte alles richtig gemacht, aber solche Dinge passierten nun einmal –, fragte ich mich, was wohl geschehen wäre, wenn ich alles falsch gemacht hätte. Hätte ich dann nicht nur den Prozess verloren, sondern auch mein Leben?
 
 Damals, zwischen 1993 und 2007, war ich noch jung oder zumindest relativ jung; heute, mit fast 60 Jahren, kann ich solche Rückschläge nicht mehr einfach ausgleichen. Wie mir ein türkischer Kollege einmal sagte: Solange man jung ist, hat man noch viel „Lebensguthaben“ und kann vieles kompensieren – aber mit zunehmendem Alter fehlt uns dieses Guthaben, um weitere Widrigkeiten zu überwinden.
 
@@ -59,7 +81,11 @@ Damals, zwischen 1993 und 2007, war ich noch jung oder zumindest relativ jung; h
 
 > **Er arbeitete bis zu seinem Tod, ohne jemals ein freies Wochenende gehabt oder sich irgendeinen Luxus gegönnt zu haben.**
 
-**In Deutschland:** Der Werkstattleiter Herr Schr. war streng – die Portugiesen würden sagen: „typisch deutsch“ –, aber er war fair. Zusammen mit meinem Teamleiter, Herrn E. R., verschaffte er mir etwa sechs Monate später eine Gehaltserhöhung von 7 % – nicht weil ich ihnen eine Flasche Portwein geschenkt hätte, sondern allein aufgrund meiner Leistung. Dasselbe galt für den gefürchteten Ausbilder Herrn Kl.: Er gab mir in meiner Ausbildung für mein gefeiltes U-Eisen eine 3. Er war streng, ganz im Gegensatz zu Herrn Grazinski, der viel lockerer war. 
+---
+
+**In Deutschland:** Der Werkstattleiter Herr Schr. war streng – die Portugiesen würden sagen: „typisch deutsch“ –, aber er war fair. Zusammen mit meinem Teamleiter, Herrn E. R., verschaffte er mir etwa sechs Monate später eine Gehaltserhöhung von 7 % – nicht weil ich ihnen eine Flasche Portwein geschenkt hätte, sondern allein aufgrund meiner Leistung. Dasselbe galt für den gefürchteten Ausbilder Herrn Kl.: Er gab mir in meiner Ausbildung für mein gefeiltes U-Eisen eine 3. 
+
+**Er war streng, ganz im Gegensatz zu Herrn Grazinski, der viel lockerer war.** 
 
 Wenn sich jedoch ein Auszubildender beim Feilen danebenbenahm und dabei Witze riss, warf Herr Grazinski das Werkstück kurzerhand aus dem Fenster, und der Auszubildende musste ein neues U-Eisen feilen. Der Auszubildende, der damals den Witz gemacht hatte, war ein türkischer Lehrling aus derselben Klasse; er hatte sich über das U-Eisen eines deutschen Mitschülers lustig gemacht, obwohl sein eigenes Werkstück keineswegs besser war.
 
@@ -83,20 +109,26 @@ Tudo começou entre 1984 e 1990, com as muitas discussões à mesa da cozinha, e
 
 #### Contudo, 
 se ele tivesse procurado em Münster uma casa para seis a oito pessoas, ninguém lha teria arrendado – e, mesmo que o tivesse conseguido, teria tido de contratar uma tradutora para o ajudar a pedir apoio social.
-No início dos anos 90 chegou finalmente a hora – mas mal tiveram a oportunidade, regressaram ou recusaram as ofertas, porque tinham outros planos ou porque a vida social no estrangeiro estava cheia de espinhos. Isso, porém, não se devia ao trabalho em si, pois o trabalho duro não lhes era estranho – trabalhar ao fim de semana também não era nada de extraordinário para eles –, mas sim aos desafios da vida social, já que muitos não tinham lá nem vida familiar nem vida social. Para muitos, a rotina diária era sempre a mesma: levantar, ir trabalhar, fazer depois mais umas horas extraordinárias ou um biscate e regressar a casa para dormir. A adaptação à nova cultura de vida também não foi fácil para eles. Além disso, os salários – depois de a inflação ter abrandado nos anos 90, de os custos terem subido e de o poder de compra ter diminuído – já não eram tão «dourados» como em meados dos anos 80.
+
+No início dos anos 90 chegou finalmente a hora – mas mal tiveram a oportunidade, regressaram ou recusaram as ofertas, porque tinham outros planos ou porque a vida social no estrangeiro estava cheia de espinhos. Isso, porém, não se devia ao trabalho em si, pois o trabalho duro não lhes era estranho – trabalhar ao fim de semana também não era nada de extraordinário para eles –, mas sim aos desafios da vida social, já que muitos não tinham lá nem vida familiar nem vida social. Para muitos, a rotina diária era sempre a mesma: levantar, ir trabalhar, fazer depois mais umas horas extraordinárias ou um biscate e regressar a casa para dormir. 
+
+A adaptação à nova cultura de vida também não foi/seria fácil para eles. Além disso, os salários – depois de a inflação ter abrandado nos anos 90, de os custos terem subido e de o poder de compra ter diminuído – já não eram tão «dourados» como em meados dos anos 80.
 
 #### A realidade salarial em 1993
 ##### Os números correspondem ao que me lembro.
 
 Na área de negociação coletiva de Westfalen-Lippe (responsável pela região de Münsterland), vigoravam em 1993 os seguintes valores de referência para a agricultura e silvicultura:
-• Salário-base convencional (trabalhador qualificado): Para um agricultor com formação ou trabalhador agrícola qualificado (grupo salarial 4), o salário-hora convencional em 1993 situava-se entre 14,20 e 14,80 DM brutos (o salário inicial para não qualificados, no grupo 1, rondava os 11,00 a 11,50 DM).
-• Rendimento mensal (bruto): Com o horário semanal habitual na agricultura à época (40 a 42 horas), isso correspondia a um salário-base mensal de cerca de 2.450 a 2.750 DM brutos (aproximadamente 1.250 a 1.405 €).
+- Salário-base convencional (trabalhador qualificado): Para um agricultor com formação ou trabalhador agrícola qualificado (grupo salarial 4), o salário-hora convencional em 1993 situava-se entre 14,20 e 14,80 DM brutos (o salário inicial para não qualificados, no grupo 1, rondava os 11,00 a 11,50 DM).
+- Rendimento mensal (bruto): Com o horário semanal habitual na agricultura à época (40 a 42 horas), isso correspondia a um salário-base mensal de cerca de 2.450 a 2.750 DM brutos (aproximadamente 1.250 a 1.405 €).
 Isto correspondia, em 1993, a um salário líquido de 1.825 DM na Renânia do Norte-Vestfália – o que equivalia a cerca de 182.500 escudos –, em comparação com os 53.400 escudos que se ganhavam em Viseu – quando sequer se conseguia trabalho.
 
 #### 1993: O dia tão ansiado
 
 Consegui colocar a minha irmã como trabalhadora não qualificada em Münsterland, junto de um casal de agricultores. Durante o período experimental, ela viveu na casa deles e recebia 2.400 DM por mês. Não vou entrar em detalhes sobre as condições e horários de trabalho, mas havia um ambiente familiar. Em 1993, eu próprio, como técnico formado em eletrónica de comunicações, ganhava cerca de 1.900 - 2000 DM líquidos. A sobrinha do agricultor, como trabalhadora qualificada, ganhava 1.600 DM líquidos com alimentação incluída, e creio que o quarto no andar de cima – ao lado dos quartos alugados a estudantes – também já estava incluído.
-A razão pela qual consegui negociar tanto dinheiro para a minha irmã foi o facto de, durante esse período experimental, ela pagar o seu seguro de saúde em Portugal, não receber abono de família na Alemanha e não descontar outras contribuições sociais aqui. Se o contrato definitivo tivesse sido assinado, o salário líquido teria sido bem diferente.
+
+A razão pela qual consegui negociar tanto dinheiro para a minha irmã foi o facto de, durante esse período experimental, ela pagar o seu seguro de saúde em Portugal, não receber abono de família na Alemanha e não descontar outras contribuições sociais aqui. 
+
+**Se o contrato definitivo tivesse sido assinado, o salário líquido teria sido bem diferente.**
 
 Passado cerca de um mês, a minha irmã disse que queria voltar para Portugal, pois aquilo não era vida. O marido e os filhos estavam em Portugal; por isso, aceitei a sua decisão e até a apoiei – embora ela e os meus dois cunhados nos tenham colocado (a mim e ao meu pai) em apuros algum tempo depois, pois já tinham falado com o empregador e combinado tudo, mas acabaram por não assumir os postos de trabalho.
 
@@ -106,21 +138,24 @@ Em Portugal: Cerca de dois anos mais tarde, quando eu estava de férias em Portu
 
 Na Alemanha: Nós – a minha irmã F., o meu irmão A., a minha sobrinha M. e um amigo – tivemos um acidente de viação no dia 3 de abril de 1993 , por volta das 3h40 da madrugada, na autoestrada A1 perto de Hagen. Além de um pequeno corte na testa do meu irmão, que ficou dois dias em observação no hospital de Hagen, nenhum de nós ficou ferido – tal como os dois ocupantes polacos do outro automóvel ligeiro com que colidimos e que capotou duas vezes. Houve apenas danos materiais.
 
-- Uma semana depois, a minha sobrinha sofreu um acidente grave na quinta em Münster; inicialmente, temeu-se que ficasse com uma incapacidade permanente. Contudo, graças à rápida intervenção e aos  excelentes Médicos e clínicas modernas de Münster, tudo correu bem. Quando a seguradora do agricultor soube que não tinham sido apresentados pedidos de pensão por invalidez, assumiu as despesas hospitalares sem fazer mais perguntas.
+ Uma semana depois, a minha sobrinha sofreu um acidente grave na quinta em Münster; inicialmente, temeu-se que ficasse com uma incapacidade permanente. Contudo, graças à rápida intervenção e aos  excelentes Médicos e clínicas modernas de Münster, tudo correu bem. Quando a seguradora do agricultor soube que não tinham sido apresentados pedidos de pensão por invalidez, assumiu as despesas hospitalares sem fazer mais perguntas.
 
 Nessa altura, tive de andar constantemente de um lado para o outro entre Wuppertal e os hospitais de Münster e Roxel, pedindo repetidamente dispensa do trabalho. O meu chefe, o Sr. Schr., disse-me que eu não podia pedir dispensa a toda a hora, pois não era o único na família a poder tratar dos problemas. Na verdade, porém, ninguém na minha família falava alemão, pelo que eu era o único que conseguia resolver tudo aquilo.
-Depois de resolvidos todos os problemas de saúde, fui ao meu banco pedir um empréstimo para cobrir os danos no carro, o agravamento do seguro e outras despesas. Tencionava pagá-lo em três anos, mas a funcionária bancária perguntou por todos os meus rendimentos e despesas e disse-me que eu precisava de deixar dinheiro suficiente para viver. Por isso, o empréstimo acabou por ser pago em 4 ou 4,5 anos, em vez dos três que eu tinha planeado. Em Portugal, mesmo dez anos depois, os bancos pareciam ainda não fazer esse tipo de avaliação: como o meu pai não foi fiador de um crédito para obras na casa da minha irmã do meio, **o banco converteu esse empréstimo de 35.000 euros num crédito ao consumo – e, no final, ela ficou com uma dívida superior a 70.000 euros.**
+
+Depois de resolvidos todos os problemas de saúde, fui ao meu banco pedir um empréstimo para cobrir os danos no carro, o agravamento do seguro e outras despesas. Tencionava pagá-lo em três anos, mas a funcionária bancária perguntou por todos os meus rendimentos e despesas e disse-me que eu precisava de deixar dinheiro suficiente para viver. Por isso, o empréstimo acabou por ser pago em 4 ou 4,5 anos, em vez dos três que eu tinha planeado. 
+
+Em Portugal, mesmo dez anos depois, os bancos pareciam ainda não fazer esse tipo de avaliação: como o meu pai não foi fiador de um crédito para obras na casa da minha irmã do meio, **o banco converteu esse empréstimo de 35.000 euros num crédito ao consumo – e, no final, ela ficou com uma dívida superior a 70.000 euros.**
 
 - Quanto à minha irmã mais velha, a muitos portugueses e a muitos outros imigrantes em Portugal, veem as coisas de uma forma simples e sonhadora: como ela ganhou 2.400 DM sem qualificação, achavam que qualquer profissional qualificado na Alemanha ganhava automaticamente 5.000 DM – ponto final, sem «mas» nem «poréns».
 
 ---
 
 ### Outro capítulo  do mesmo livro
-
 #### Reconhecimento sem perdão: Os anos de 2003 a 2006
 
 Reabilitei o meu pai pela sua postura nos anos 80, apoiei-o naquela época e assumi até muitas responsabilidades por ele. Contudo, não lhe perdoei o que fez após o seu regresso a Portugal – e, sobretudo, o seu comportamento em 2005/2006, quando foi operado a um cancro do cólon.
 Depois de perceber que alguns membros da família esperavam uma grande herança, deixou simplesmente as coisas correr, embora não houvesse assim tanto dinheiro para herdar. É verdade que chegou a dizer que não havia muito dinheiro, mas nunca esclareceu a situação de forma transparente nem se deu ao trabalho de organizar os assuntos. Em vez disso, esperava secretamente que os filhos disputassem o seu favor. Quando propus que nos sentássemos todos à mesa para falar abertamente, ele e a minha mãe passaram a manter-me cada vez mais à distância.
+
 Até 2003, eu tinha tido o controlo total das contas bancárias, mas afastei-me conscientemente dessas procurações: se os meus irmãos tivessem esperado mais do que aquilo que realmente existia, eu teria tido um sério problema para prestar contas.
 
 #### O lugar de paz e o «crédito de vida» (2025)
@@ -132,7 +167,6 @@ Naquela época, entre 1993 e 2007, eu ainda era jovem, ou pelo menos relativamen
 
 - **Em Portugal:** O sogro deu aos filhos um terreno e pagou as paredes da casa, porque eles tinham trabalhado na agricultura desde crianças e não tinham gasto o seu dinheiro em estudos ou numa vida despreocupada nas cidades universitárias. Desta forma, o sogro pagou-lhes, por assim dizer, os salários em atraso – algo que poucos fizeram mais tarde em circunstâncias semelhantes. Trabalhou até morrer, sem nunca ter tido um fim de semana livre ou se ter permitido qualquer luxo.
 
-
 - **Na Alemanha:** O chefe de oficina, Sr. Schr., era rigoroso – os portugueses diriam «tipicamente alemão» –, mas era justo. Juntamente com o meu chefe de equipa, Sr. E. R., conseguiu-me cerca de seis meses depois um aumento salarial de 7 % – não por eu lhes ter oferecido uma garrafa de vinho do Porto, mas apenas pelo meu desempenho. O mesmo se aplicava ao temido formador, Sr. Kl.: deu-me nota 3 (satisfaz) na avaliação de uma peça em perfil U limada durante a formação. Era severo, ao contrário do Sr. Grazinski, que era muito mais descontraído. No entanto, se um aprendiz se portasse mal enquanto limava e fizesse piadas, o Sr. Grazinski atirava a peça pela janela fora e o aprendiz tinha de limar um novo perfil em U. 
 
 O aprendiz que fez a piada naquela ocasião era um jovem turco da mesma turma; troçou do  U-Eisen de um colega alemão, embora o seu próprio trabalho não estivesse nada melhor.
@@ -140,7 +174,7 @@ O aprendiz que fez a piada naquela ocasião era um jovem turco da mesma turma; t
 
 A sua piada sobre o «U-Eisen» do seu colega alemão foi a seguinte: não valia a pena verificá-lo e era melhor dar-lhe logo um novo, para que ele pudesse tentar de novo desde o início.
  
-Foi uma piada engraçada ver o «U-Eisen» a voar pela janela fora, só que ele não tem três anos e meio para o conseguir. 
+***Foi uma piada engraçada ver o «U-Eisen» a voar pela janela fora, só que ele não tem três anos e meio para o conseguir.*** 
 
 </details>
 
@@ -166,8 +200,8 @@ A principios de los años 90 llegó por fin el momento – pero en cuanto tuvier
 ##### Las cifras coinciden con lo que recuerdo.
 
 En el área de convenio colectivo de Westfalia-Lippe (competente para la región de Münsterland), regían en 1993 los siguientes datos de referencia para la agricultura y la silvicultura:
-• Salario base de convenio (trabajador cualificado): Para un agricultor con formación o trabajador agrícola cualificado (grupo salarial 4), el salario por hora de convenio en 1993 se situaba en torno a los 14,20 a 14,80 DM brutos (el salario inicial para no cualificados, en el grupo 1, rondaba los 11,00 a 11,50 DM).
-• Ingresos mensuales (brutos): Con la jornada semanal habitual en la agricultura en aquella época (de 40 a 42 horas), esto daba como resultado un sueldo base mensual de unos 2.450 a 2.750 DM brutos (al cambio, aprox. de 1.250 a 1.405 €).
+- Salario base de convenio (trabajador cualificado): Para un agricultor con formación o trabajador agrícola cualificado (grupo salarial 4), el salario por hora de convenio en 1993 se situaba en torno a los 14,20 a 14,80 DM brutos (el salario inicial para no cualificados, en el grupo 1, rondaba los 11,00 a 11,50 DM).
+- Ingresos mensuales (brutos): Con la jornada semanal habitual en la agricultura en aquella época (de 40 a 42 horas), esto daba como resultado un sueldo base mensual de unos 2.450 a 2.750 DM brutos (al cambio, aprox. de 1.250 a 1.405 €).
 Esto equivalía en 1993 a un sueldo neto de 1.825 DM en Renania del Norte-Westfalia – lo que correspondía a unos 182.500 escudos –, frente a los 53.400 escudos que se ganaban en Viseu, cuando siquiera se encontraba trabajo.
 #### 1993: El día tan esperado
 
@@ -189,15 +223,22 @@ Una semana después, mi sobrina sufrió un grave accidente en una granja de Mün
 
 Durante ese tiempo tuve que desplazarme constantemente entre Wuppertal y los hospitales de Münster y Roxel, pidiendo permiso en el trabajo una y otra vez. Mi jefe, el Sr. Schr., me dijo que no podía pedir permiso constantemente, ya que no era el único en la familia que podía ocuparse de los problemas. En realidad, sin embargo, nadie de mi familia hablaba alemán, de modo que yo era el único capaz de gestionar todo aquello.
 
-Una vez superados todos los problemas de salud, acudí a mi banco y solicité un préstamo para cubrir los daños del coche, el encarecimiento de la prima del seguro y otros gastos. Tenía previsto devolverlo en tres años, pero la empleada del banco me preguntó por todos mis ingresos y gastos y me advirtió que debía dejarme suficiente dinero para vivir. Por ello, el préstamo se terminó pagando en 4 o 4,5 años en lugar de los tres que yo había planeado. En Portugal, los bancos parecían no realizar todavía este tipo de evaluación ni siquiera diez años después: como mi padre no avaló un crédito para reformar la casa de mi hermana mediana, el banco convirtió aquel préstamo de 35.000 euros en un crédito al consumo, y al final acabó con una deuda de más de 70.000 euros.
+Una vez superados todos los problemas de salud, acudí a mi banco y solicité un préstamo para cubrir los daños del coche, el encarecimiento de la prima del seguro y otros gastos. Tenía previsto devolverlo en tres años, pero la empleada del banco me preguntó por todos mis ingresos y gastos y me advirtió que debía dejarme suficiente dinero para vivir. Por ello, el préstamo se terminó pagando en 4 o 4,5 años en lugar de los tres que yo había planeado. 
 
-***En cuanto a mi hermana mayor, muchos portugueses y muchos otros extranjeros ven las cosas de una manera sencilla y soñadora: como ella ganó 2.400 DM siendo trabajadora no cualificada, daban por hecho que cualquier profesional cualificado en Alemania ganaba automáticamente 5.000 DM, punto, sin ningún «pero».***
+En Portugal, los bancos parecían no realizar todavía este tipo de evaluación ni siquiera diez años después: como mi padre no avaló un crédito para reformar la casa de mi hermana mediana, el banco convirtió aquel préstamo de 35.000 euros en un crédito al consumo, y al final acabó con una deuda de más de 70.000 euros.
+
+- En cuanto a mi hermana mayor, muchos portugueses y muchos otros extranjeros ven las cosas de una manera sencilla y soñadora: como ella ganó 2.400 DM siendo trabajadora no cualificada, daban por hecho que cualquier profesional cualificado en Alemania ganaba automáticamente 5.000 DM, punto, sin ningún «pero».
+
+---
 
 ### Otro capítulo  del mismo libro
 #### Reconocimiento sin perdón: Los años 2003 a 2006
 
 Rehabilité a mi padre por su postura en los años 80, lo apoyé en aquella época e incluso asumí muchas responsabilidades por él. Sin embargo, no le perdoné lo que hizo tras su regreso a Portugal – y, sobre todo, su comportamiento en 2005/2006, cuando fue operado de un cáncer de colon.
-Tras darse cuenta de que algunos en la familia esperaban una gran herencia, dejó simplemente que las cosas siguieran su curso, aunque en realidad no había tanto dinero que heredar. Si bien llegó a comentar que no había mucho dinero, nunca expuso la situación con claridad ni se tomó la molestia de dejar los asuntos arreglados; en cambio, esperaba en secreto que los hijos compitieran por su favor. Y después de que yo propusiera que nos sentáramos todos juntos a hablar, él y mi madre me mantuvieron cada vez más a distancia.
+Tras darse cuenta de que algunos en la familia esperaban una gran herencia, dejó simplemente que las cosas siguieran su curso, aunque en realidad no había tanto dinero que heredar. Si bien llegó a comentar que no había mucho dinero, nunca expuso la situación con claridad ni se tomó la molestia de dejar los asuntos arreglados; en cambio, esperaba en secreto que los hijos compitieran por su favor. 
+
+Y después de que yo propusiera que nos sentáramos todos juntos a hablar, él y mi madre me mantuvieron cada vez más a distancia.
+
 Hasta 2003 yo había tenido el control total de las cuentas bancarias y me aparté conscientemente de esas atribuciones, porque si mis hermanos hubieran esperado más de lo que realmente había, habría tenido un grave problema para rendir cuentas.
 #### El lugar de paz y el «crédito de vida» (2025)
 
@@ -240,7 +281,8 @@ Furthermore, once inflation eased in the 1990s, living costs rose, and purchasin
 In the collective bargaining area of Westphalia-Lippe (covering the Münsterland region), the following wage benchmarks applied to agriculture and forestry in 1993:
 - Standard Collective Hourly Wage (Skilled Worker): For a trained farmer or qualified agricultural worker (wage group 4), the collective hourly wage in 1993 was around 14.20 to 14.80 DM gross (the unskilled entry-level wage in wage group 1 was roughly 11.00 to 11.50 DM).
 - Monthly Gross Earnings: Based on the standard agricultural workweek of 40 to 42 hours at the time, this resulted in a monthly base salary of roughly 2,450 to 2,750 DM gross (equivalent to approx. €1,250 to €1,405).
-- In 1993, this corresponded to a net salary of 1,825 DM in North Rhine-Westphalia – roughly equivalent to 182,500 escudos – compared to the 53,400 escudos one earned in Viseu – if one could find work at all.
+
+In 1993, this corresponded to a net salary of 1,825 DM in North Rhine-Westphalia – roughly equivalent to 182,500 escudos – compared to the 53,400 escudos one earned in Viseu – if one could find work at all.
 
 #### 1993: The long-awaited day
 
@@ -259,7 +301,9 @@ A week later, my niece suffered a serious accident on a farm in Münster, and at
 
 During that time, I constantly had to commute back and forth between Wuppertal and the hospitals in Münster and Roxel, repeatedly asking for time off work. My supervisor, Mr. Schr., told me I couldn't keep asking for time off, as I wasn't the only one in the family who could deal with problems. In reality, however, no one in my family spoke German, so I was the only one able to handle all of this.
 
-Once all the medical issues were resolved, I went to my bank and applied for a loan to cover the damage to the car, the higher insurance premium tier, and other expenses. I planned to pay it back within three years, but the bank clerk asked about all my income and expenses and told me I needed to leave myself enough money to live on. As a result, the loan was ultimately paid off over 4 to 4.5 years instead of the three I had planned. In Portugal, banks still didn't seem to conduct such affordability checks even ten years later: when my father declined to act as guarantor for a home renovation loan for my middle sister, the bank converted that €35,000 loan into a high-interest consumer loan, and she ended up with over €70,000 in debt.
+Once all the medical issues were resolved, I went to my bank and applied for a loan to cover the damage to the car, the higher insurance premium tier, and other expenses. I planned to pay it back within three years, but the bank clerk asked about all my income and expenses and told me I needed to leave myself enough money to live on. As a result, the loan was ultimately paid off over 4 to 4.5 years instead of the three I had planned. 
+
+In Portugal, banks still didn't seem to conduct such affordability checks even ten years later: when my father declined to act as guarantor for a home renovation loan for my middle sister, the bank converted that €35,000 loan into a high-interest consumer loan, and she ended up with over €70,000 in debt.
 
 ***As for my older sister, many Portuguese people, and many other immigrants, they view things in a simple, dreamy way: because she earned 2,400 DM as an unskilled worker, they assumed every skilled worker in Germany automatically earned 5,000 DM—period, with no "ifs" or "buts."***
 
@@ -269,17 +313,23 @@ Once all the medical issues were resolved, I went to my bank and applied for a l
 #### Recognition Without Forgiveness: The Years 2003 to 2006
 
 I vindicated my father for his stance in the 1980s, supported him during that time, and even took on many responsibilities for him. Yet I have not forgiven him for what he did after returning to Portugal—and above all, for how he acted in 2005/2006 when he underwent surgery for colon cancer.
-Once he noticed that some members of the family were hoping for a large inheritance, he simply let things drift, even though there wasn't that much money to inherit in the first place. While he did mention that there wasn't much money, he never laid out the situation clearly nor took the trouble to put his affairs in order; instead, he secretly hoped his children would compete for his favor. After I suggested that we all sit down together to clarify everything, both he and my mother increasingly kept me at a distance.
+Once he noticed that some members of the family were hoping for a large inheritance, he simply let things drift, even though there wasn't that much money to inherit in the first place. While he did mention that there wasn't much money, he never laid out the situation clearly nor took the trouble to put his affairs in order; instead, he secretly hoped his children would compete for his favor. 
+
+After I suggested that we all sit down together to clarify everything, both he and my mother increasingly kept me at a distance.
+
 Up until 2003, I had full control over the bank accounts, and I deliberately stepped back from those powers: had my siblings expected more than was actually there, I would have faced a serious problem having to account for it.
 
 #### The Place of Peace and "Life Credit" (2025)
 
 After taking on shared responsibility for new family problems and other accidents in subsequent years as well—especially between 1993 and 2007, when so much happened—I thanked God that I had eventually found a quiet place where I could gain distance from everything. However, the place I thought would bring me nighttime peace and quiet ultimately failed to do so, which is why I took the matter to court. When my lawyer told me on June 13, 2025, after losing the legal dispute, that I had to view it as a kind of accident—that I had done everything right, yet such things simply happen—I asked myself what would have happened if I had done everything wrong. Would I have lost not only the lawsuit, but my life as well?
+
 Back then, between 1993 and 2007, I was still young, or at least relatively young; today, at nearly 60 years old, I can no longer make up for such setbacks. As a Turkish colleague once told me: as long as you are young, you still have plenty of "life credit" and can compensate for many things—but as we grow older, we lack that credit to overcome further adversities.
 
 ####  A Note on People We Must Not Forget
 
 In Portugal: The father-in-law gave his children a plot of land and paid for the walls of the house because they had worked in agriculture since childhood and had not spent their money on university studies or a carefree life in university towns. In doing so, he essentially paid his children their owed back wages—something very few people did later under similar circumstances. He worked until his death without ever having had a free weekend or treating himself to any luxury.
+
+
 In Germany: The workshop manager, Mr. Schr., was strict—the Portuguese would say "typically German"—but he was fair. Together with my team leader, Mr. E. R., he got me a 7% raise about six months later—not because I had brought them a bottle of port wine, but purely based on my performance. The same was true of the feared instructor, Mr. Kl.: during my apprenticeship, he gave me a grade of 3 (satisfactory) for my filed U-channel iron piece. He was strict, unlike Mr. Grazinski, who was much more relaxed. However, if an apprentice misbehaved while filing and cracked jokes, Mr. Grazinski would throw the piece straight out the window, and the apprentice had to file a new U-channel iron from scratch. The apprentice who made the joke back then was a Turkish trainee from the same class; he had mocked a German classmate’s U-channel piece, even though his own work was no better.
 
 His joke about his German colleague’s ‘U-Eisen’ went like this: it wasn’t worth checking it, and it was better to just give him a new one straight away, so he could have another go from the start.
@@ -292,7 +342,7 @@ His joke about his German colleague’s ‘U-Eisen’ went like this: it wasn’
 [Top](#Top)
 ### ➢
 
-↪ [Index](../Index.md)
+↪ [Index](Index.md)
 
  ...→
 
