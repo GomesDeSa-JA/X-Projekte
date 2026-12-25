@@ -212,7 +212,7 @@ or
 </details>
 
 ![](media-0/20220515-183009.webp)
-- Ein kleiner **See ↑** lud dich ein, an seinem Ufer eine kleine Pause einzulegen, doch vor dem Traum steht ein Zaun.
+- Ein kleiner **See ↑** lud mich ein, an seinem Ufer eine kleine Pause einzulegen, doch vor dem Traum steht ein Zaun.
 
 ![](media-0/20220515-184140.webp)
 

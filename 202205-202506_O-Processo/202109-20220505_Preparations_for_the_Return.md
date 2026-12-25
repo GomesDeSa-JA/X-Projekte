@@ -9,6 +9,9 @@
 ---
 
 [Top](#Top)
+
+![](media_0/20210914-102400_BCP_Cartao-Prepago1.webp)
+
 #### Bankkarten
 
 ##### 🇩🇪 Prepaid-Kreditkarte
@@ -82,7 +85,7 @@ Die Formulierung „Saldo máximo ... 0,00 euros“ ist interessant, weil sie ni
 
 ---
 
-![](media_0/20210914-102400_BCP_Cartao-Prepago1.webp)
+![](media_0/20210914-102400_BCP_Cartao-Prepago2.webp)
 
 ##### 🇵🇹 Fui a Vila Nova de Paiva 
 Organizar uma viagem até lá de autocarro é uma verdadeira aventura.
@@ -99,12 +102,11 @@ Organizar un viaje para ir allí en autobús es toda una aventura.
 
 Eine Busfahrt dorthin zu organisieren, ist ein echtes Abenteuer.
 
-![](media_0/20210914-102400_BCP_Cartao-Prepago2.webp)
-
-
 ---
 
 [Top](#Top)
+
+![](media_0/20210914-103752_para-diminuir-os-custos-da-Conta-a-Ordem.webp)
 #### 🇵🇹 Abertura de uma conta poupança
 
 - Aconselharam-me a abrir esta conta poupança para reduzir os encargos da minha conta à ordem.
@@ -118,10 +120,6 @@ Eine Busfahrt dorthin zu organisieren, ist ein echtes Abenteuer.
 ##### 🇪🇸 Apertura de una cuenta de ahorro
 
 - Me recomendaron abrir esta cuenta de ahorro para reducir los gastos de mi cuenta corriente.
-
-![](media_0/20210914-103752_para-diminuir-os-custos-da-Conta-a-Ordem.webp)
-
-
 
 ---
 [Top](#Top)
