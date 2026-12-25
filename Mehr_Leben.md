@@ -87,11 +87,13 @@ Damals, zwischen 1993 und 2007, war ich noch jung oder zumindest relativ jung; h
 
 **Er war streng, ganz im Gegensatz zu Herrn Grazinski, der viel lockerer war.** 
 
-Wenn sich jedoch ein Auszubildender beim Feilen danebenbenahm und dabei Witze riss, warf Herr Grazinski das Werkstück kurzerhand aus dem Fenster, und der Auszubildende musste ein neues U-Eisen feilen. Der Auszubildende, der damals den Witz gemacht hatte, war ein türkischer Lehrling aus derselben Klasse; er hatte sich über das U-Eisen eines deutschen Mitschülers lustig gemacht, obwohl sein eigenes Werkstück keineswegs besser war.
+Wenn sich jedoch ein Auszubildender beim Feilen danebenbenahm und dabei Witze riss, warf Herr Grazinski das Werkstück kurzerhand aus dem Fenster, und der Auszubildende musste ein neues U-Eisen feilen. 
+
+Der Auszubildende, der damals den Witz gemacht hatte, war ein türkischer Lehrling aus derselben Klasse; er hatte sich über das U-Eisen eines deutschen Mitschülers lustig gemacht, obwohl sein eigenes Werkstück keineswegs besser war.
 
 Sein Witz über das „U-Eisen“ seines deutschen Kollegen lautete wie folgt: Es lohne sich nicht, es zu überprüfen, und es sei besser, ihm gleich ein neues zu geben, damit er es von vorne noch einmal versuchen könne.
  
-Es war ein lustiger Witz, zu sehen, wie das „U-Eisen“ aus dem Fenster flog – nur hat er keine dreieinhalb Jahre Zeit, um das zu schaffen. 
+***Es war ein lustiger Witz, zu sehen, wie das „U-Eisen“ aus dem Fenster flog – nur hat er keine dreieinhalb Jahre Zeit, um das zu schaffen.*** 
 
 </details>
 
@@ -167,14 +169,17 @@ Naquela época, entre 1993 e 2007, eu ainda era jovem, ou pelo menos relativamen
 
 - **Em Portugal:** O sogro deu aos filhos um terreno e pagou as paredes da casa, porque eles tinham trabalhado na agricultura desde crianças e não tinham gasto o seu dinheiro em estudos ou numa vida despreocupada nas cidades universitárias. Desta forma, o sogro pagou-lhes, por assim dizer, os salários em atraso – algo que poucos fizeram mais tarde em circunstâncias semelhantes. Trabalhou até morrer, sem nunca ter tido um fim de semana livre ou se ter permitido qualquer luxo.
 
-- **Na Alemanha:** O chefe de oficina, Sr. Schr., era rigoroso – os portugueses diriam «tipicamente alemão» –, mas era justo. Juntamente com o meu chefe de equipa, Sr. E. R., conseguiu-me cerca de seis meses depois um aumento salarial de 7 % – não por eu lhes ter oferecido uma garrafa de vinho do Porto, mas apenas pelo meu desempenho. O mesmo se aplicava ao temido formador, Sr. Kl.: deu-me nota 3 (satisfaz) na avaliação de uma peça em perfil U limada durante a formação. Era severo, ao contrário do Sr. Grazinski, que era muito mais descontraído. No entanto, se um aprendiz se portasse mal enquanto limava e fizesse piadas, o Sr. Grazinski atirava a peça pela janela fora e o aprendiz tinha de limar um novo perfil em U. 
+**Na Alemanha:** O chefe de oficina, Sr. Schr., era rigoroso – os portugueses diriam «tipicamente alemão» –, mas era justo. Juntamente com o meu chefe de equipa, Sr. E. R., conseguiu-me cerca de seis meses depois um aumento salarial de 7 % – não por eu lhes ter oferecido uma garrafa de vinho do Porto, mas apenas pelo meu desempenho. O mesmo se aplicava ao temido formador, Sr. Kl.: deu-me nota 3 (satisfaz) na avaliação de uma peça em perfil U limada durante a formação. 
+
+**Era severo, ao contrário do Sr. Grazinski, que era muito mais descontraído.** 
+
+No entanto, se um aprendiz se portasse mal enquanto limava e fizesse piadas, o Sr. Grazinski atirava a peça pela janela fora e o aprendiz tinha de limar um novo perfil em U. 
 
 O aprendiz que fez a piada naquela ocasião era um jovem turco da mesma turma; troçou do  U-Eisen de um colega alemão, embora o seu próprio trabalho não estivesse nada melhor.
 
-
 A sua piada sobre o «U-Eisen» do seu colega alemão foi a seguinte: não valia a pena verificá-lo e era melhor dar-lhe logo um novo, para que ele pudesse tentar de novo desde o início.
  
-***Foi uma piada engraçada ver o «U-Eisen» a voar pela janela fora, só que ele não tem três anos e meio para o conseguir.*** 
+***Foi uma piada engraçada ver o «U-Eisen» a voar pela janela fora, só que ele não tem três anos e meio para o conseguir terminar.*** 
 
 </details>
 
@@ -253,8 +258,7 @@ En Alemania: El jefe de taller, el Sr. Schr., era estricto – los portugueses d
 
 Su broma sobre el «U-Eisen» de su compañero alemán fue la siguiente: no valía la pena revisarlo y era mejor darle uno nuevo directamente, para que pudiera volver a intentarlo desde el principio.
  
-***Fue una broma divertida ver cómo el «U-Eisen» salía volando por la ventana, solo que él no tiene tres años y medio para conseguirlo.*** 
-
+***Fue una broma divertida ver cómo el «U-Eisen» salía volando por la ventana, solo que él no tiene tres años y medio para terminarlo.*** 
 
 </details>
 
@@ -330,11 +334,17 @@ Back then, between 1993 and 2007, I was still young, or at least relatively youn
 In Portugal: The father-in-law gave his children a plot of land and paid for the walls of the house because they had worked in agriculture since childhood and had not spent their money on university studies or a carefree life in university towns. In doing so, he essentially paid his children their owed back wages—something very few people did later under similar circumstances. He worked until his death without ever having had a free weekend or treating himself to any luxury.
 
 
-In Germany: The workshop manager, Mr. Schr., was strict—the Portuguese would say "typically German"—but he was fair. Together with my team leader, Mr. E. R., he got me a 7% raise about six months later—not because I had brought them a bottle of port wine, but purely based on my performance. The same was true of the feared instructor, Mr. Kl.: during my apprenticeship, he gave me a grade of 3 (satisfactory) for my filed U-channel iron piece. He was strict, unlike Mr. Grazinski, who was much more relaxed. However, if an apprentice misbehaved while filing and cracked jokes, Mr. Grazinski would throw the piece straight out the window, and the apprentice had to file a new U-channel iron from scratch. The apprentice who made the joke back then was a Turkish trainee from the same class; he had mocked a German classmate’s U-channel piece, even though his own work was no better.
+In Germany: The workshop manager, Mr. Schr., was strict—the Portuguese would say "typically German"—but he was fair. Together with my team leader, Mr. E. R., he got me a 7% raise about six months later—not because I had brought them a bottle of port wine, but purely based on my performance. The same was true of the feared instructor, Mr. Kl.: during my apprenticeship, he gave me a grade of 3 (satisfactory) for my filed U-channel iron piece. 
+
+**He was strict, unlike Mr. Grazinski, who was much more relaxed.** 
+
+However, if an apprentice misbehaved while filing and cracked jokes, Mr. Grazinski would throw the piece straight out the window, and the apprentice had to file a new U-channel iron from scratch. 
+
+The apprentice who made the joke back then was a Turkish trainee from the same class; he had mocked a German classmate’s U-channel piece, even though his own work was no better.
 
 His joke about his German colleague’s ‘U-Eisen’ went like this: it wasn’t worth checking it, and it was better to just give him a new one straight away, so he could have another go from the start.
  
-***It was funny to see the ‘U-Eisen’ flying out of the window, except that he doesn’t have three and a half years to pull it off.*** 
+***It was funny to see the ‘U-Eisen’ flying out of the window, except that he doesn’t have three and a half years to to finish it.*** 
 
 </details>
 
