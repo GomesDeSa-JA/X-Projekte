@@ -4,7 +4,6 @@
 
 ![](Media01/Penedo-do-Sino-2b-Caminho-VB-AN_DSCF1608.webp)
 
-
 ###  🇩🇪 **Die guten alten bösen Wölfe**
 
 _– als die Welt noch in Ordnung war und die Wälder noch Schauplatz schauriger Geschichten waren._

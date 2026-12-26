@@ -247,7 +247,7 @@
 -  [Mehr Leben und weniger Illusionen](Mehr_Leben.md)
 	- Más vida  y menos des-Ilusión
 	- More life and fewer illusions
-	- Mais_vida e menos des-Ilusão
+	- Mais vida e menos des-Ilusão
 
 ---
 ### M – R

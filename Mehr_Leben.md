@@ -23,7 +23,7 @@ Im Tarifgebiet Westfalen-Lippe (zuständig für das Münsterland) galten 1993 f�
 - Tariflicher Ecklohn (Facharbeiter): Für einen ausgebildeten Landwirt bzw. qualifizierten Landarbeiter (Lohngruppe 4) lag der tarifliche Stundenlohn 1993 bei rund 14,20 bis 14,80 DM brutto (der ungelernte Einstiegslohn in Lohngruppe 1 lag bei etwa 11,00 bis 11,50 DM).
 - Monatsverdienst (Brutto): Bei der damals in der Landwirtschaft üblichen tariflichen Wochenarbeitszeit von 40 bis 42 Stunden ergab das ein monatliches Grundgehalt von rund 2.450 bis 2.750 DM brutto (umgerechnet ca. 1.250 bis 1.405 €).
 
-Das entsprach 1993 einem Nettogehalt von 1.825 DM in Nordrhein-Westfalen – was etwa 182.500 Escudos entsprach –, im Vergleich zu den 53.400 Escudos, die man in Viseu verdiente – wenn man dort überhaupt Arbeit fand.
+**Das entsprach 1993 einem Nettogehalt von 1.825 DM in Nordrhein-Westfalen – was etwa 182.500 Escudos entsprach –, im Vergleich zu den 53.400 Escudos, die man in Viseu verdiente – wenn man dort überhaupt Arbeit fand.**
 
 #### 1993: Der lang ersehnte Tag
 
@@ -83,18 +83,27 @@ Damals, zwischen 1993 und 2007, war ich noch jung oder zumindest relativ jung; h
 
 ---
 
-**In Deutschland:** Der Werkstattleiter Herr Schr. war streng – die Portugiesen würden sagen: „typisch deutsch“ –, aber er war fair. Zusammen mit meinem Teamleiter, Herrn E. R., verschaffte er mir etwa sechs Monate später eine Gehaltserhöhung von 7 % – nicht weil ich ihnen eine Flasche Portwein geschenkt hätte, sondern allein aufgrund meiner Leistung. Dasselbe galt für den gefürchteten Ausbilder Herrn Kl.: Er gab mir in meiner Ausbildung für mein gefeiltes U-Eisen eine 3. 
+**In Deutschland:** Der Werkstattleiter Herr Schr. war streng – die Portugiesen würden sagen: „typisch deutsch“ –, aber er war fair. Zusammen mit meinem Teamleiter, Herrn E. R., verschaffte er mir etwa sechs Monate später eine Gehaltserhöhung von 7 % – nicht weil ich ihnen eine Flasche Portwein geschenkt hätte, sondern allein aufgrund meiner Leistung. 
 
-**Er war streng, ganz im Gegensatz zu Herrn Grazinski, der viel lockerer war.** 
+Dasselbe galt für den gefürchteten Ausbilder Herrn Klug : Er gab mir in meiner Ausbildung für mein gefeiltes U-Eisen eine 3. 
+
+**Herr Klug war anspruchsvoll/streng, ganz im Gegensatz zu Herrn Grazinski, der viel lockerer war.** 
 
 Wenn sich jedoch ein Auszubildender beim Feilen danebenbenahm und dabei Witze riss, warf Herr Grazinski das Werkstück kurzerhand aus dem Fenster, und der Auszubildende musste ein neues U-Eisen feilen. 
 
 Der Auszubildende, der damals den Witz gemacht hatte, war ein türkischer Lehrling aus derselben Klasse; er hatte sich über das U-Eisen eines deutschen Mitschülers lustig gemacht, obwohl sein eigenes Werkstück keineswegs besser war.
 
 Sein Witz über das „U-Eisen“ seines deutschen Kollegen lautete wie folgt: Es lohne sich nicht, es zu überprüfen, und es sei besser, ihm gleich ein neues zu geben, damit er es von vorne noch einmal versuchen könne.
- 
+
+![](media/Ein-U-Eisen-fliegt-davon.webp)
+
 ***Es war ein lustiger Witz, zu sehen, wie das „U-Eisen“ aus dem Fenster flog – nur hat er keine dreieinhalb Jahre Zeit, um das zu schaffen.*** 
 
+<details>
+<summary>✰</summary>
+
+![](media/U-Eisen.webp)
+</details>
 </details>
 
 ---
@@ -122,7 +131,8 @@ A adaptação à nova cultura de vida também não foi/seria fácil para eles. A
 Na área de negociação coletiva de Westfalen-Lippe (responsável pela região de Münsterland), vigoravam em 1993 os seguintes valores de referência para a agricultura e silvicultura:
 - Salário-base convencional (trabalhador qualificado): Para um agricultor com formação ou trabalhador agrícola qualificado (grupo salarial 4), o salário-hora convencional em 1993 situava-se entre 14,20 e 14,80 DM brutos (o salário inicial para não qualificados, no grupo 1, rondava os 11,00 a 11,50 DM).
 - Rendimento mensal (bruto): Com o horário semanal habitual na agricultura à época (40 a 42 horas), isso correspondia a um salário-base mensal de cerca de 2.450 a 2.750 DM brutos (aproximadamente 1.250 a 1.405 €).
-Isto correspondia, em 1993, a um salário líquido de 1.825 DM na Renânia do Norte-Vestfália – o que equivalia a cerca de 182.500 escudos –, em comparação com os 53.400 escudos que se ganhavam em Viseu – quando sequer se conseguia trabalho.
+
+**Isto correspondia, em 1993, a um salário líquido de 1.825 DM na Renânia do Norte-Vestfália – o que equivalia a cerca de 182.500 escudos –, em comparação com os 53.400 escudos que se ganhavam em Viseu – quando sequer se conseguia trabalho.**
 
 #### 1993: O dia tão ansiado
 
@@ -169,18 +179,25 @@ Naquela época, entre 1993 e 2007, eu ainda era jovem, ou pelo menos relativamen
 
 - **Em Portugal:** O sogro deu aos filhos um terreno e pagou as paredes da casa, porque eles tinham trabalhado na agricultura desde crianças e não tinham gasto o seu dinheiro em estudos ou numa vida despreocupada nas cidades universitárias. Desta forma, o sogro pagou-lhes, por assim dizer, os salários em atraso – algo que poucos fizeram mais tarde em circunstâncias semelhantes. Trabalhou até morrer, sem nunca ter tido um fim de semana livre ou se ter permitido qualquer luxo.
 
-**Na Alemanha:** O chefe de oficina, Sr. Schr., era rigoroso – os portugueses diriam «tipicamente alemão» –, mas era justo. Juntamente com o meu chefe de equipa, Sr. E. R., conseguiu-me cerca de seis meses depois um aumento salarial de 7 % – não por eu lhes ter oferecido uma garrafa de vinho do Porto, mas apenas pelo meu desempenho. O mesmo se aplicava ao temido formador, Sr. Kl.: deu-me nota 3 (satisfaz) na avaliação de uma peça em perfil U limada durante a formação. 
+**Na Alemanha:** O chefe de oficina, Sr. Schr., era rigoroso – os portugueses diriam «tipicamente alemão» –, mas era justo. Juntamente com o meu chefe de equipa, Sr. E. R., conseguiu-me cerca de seis meses depois um aumento salarial de 7 % – não por eu lhes ter oferecido uma garrafa de vinho do Porto, mas apenas pelo meu desempenho. O mesmo se aplicava ao temido formador, Sr. Klug: deu-me nota 3 (satisfaz) na avaliação de uma peça em perfil U limada durante a formação. 
 
-**Era severo, ao contrário do Sr. Grazinski, que era muito mais descontraído.** 
+****O Sr. Klug  era exigente/riguroso, ao contrário do Sr. Grazinski, que era muito mais descontraído.** 
 
 No entanto, se um aprendiz se portasse mal enquanto limava e fizesse piadas, o Sr. Grazinski atirava a peça pela janela fora e o aprendiz tinha de limar um novo perfil em U. 
 
 O aprendiz que fez a piada naquela ocasião era um jovem turco da mesma turma; troçou do  U-Eisen de um colega alemão, embora o seu próprio trabalho não estivesse nada melhor.
 
 A sua piada sobre o «U-Eisen» do seu colega alemão foi a seguinte: não valia a pena verificá-lo e era melhor dar-lhe logo um novo, para que ele pudesse tentar de novo desde o início.
- 
+
+![](media/Ein-U-Eisen-fliegt-davon.webp)
+
 ***Foi uma piada engraçada ver o «U-Eisen» a voar pela janela fora, só que ele não tem três anos e meio para o conseguir terminar.*** 
 
+<details>
+<summary>✰</summary>
+
+![](media/U-Eisen.webp)
+</details>
 </details>
 
 ---
@@ -254,15 +271,29 @@ En aquella época, entre 1993 y 2007, yo aún era joven, o al menos relativament
 #### Nota sobre personas que no debemos olvidar
 
 En Portugal: El suegro regaló a sus hijos un terreno y pagó las paredes de la casa porque habían trabajado en el campo desde niños y no habían gastado su dinero en estudios ni en una vida despreocupada en las ciudades universitarias. De ese modo, el suegro les pagó, por así decirlo, los salarios pendientes, algo que muy pocos hicieron después en circunstancias similares. Trabajó hasta su muerte sin haber tenido jamás un fin de semana libre ni haberse permitido lujo alguno.
-En Alemania: El jefe de taller, el Sr. Schr., era estricto – los portugueses dirían «típicamente alemán» –, pero era justo. Junto con mi jefe de equipo, el Sr. E. R., me consiguió unos seis meses después un aumento salarial del 7 %, no porque les hubiera regalado una botella de vino de Oporto, sino únicamente por mi rendimiento. Lo mismo ocurría con el temido instructor, el Sr. Kl.: durante mi formación me puso un 3 (suficiente) en la evaluación de una pieza en U limada. Era severo, a diferencia del Sr. Grazinski, que era mucho más relajado. Sin embargo, si un aprendiz se portaba mal mientras limaba y hacía bromas, el Sr. Grazinski arrojaba la pieza por la ventana y el aprendiz tenía que limar una nueva pieza en U. El aprendiz que gastó la broma aquella vez era un joven turco de la misma clase; se burló de la pieza en U de un compañero alemán, aunque la suya propia no era en absoluto mejor.
+
+En Alemania: El jefe de taller, el Sr. Schr., era estricto – los portugueses dirían «típicamente alemán» –, pero era justo. Junto con mi jefe de equipo, el Sr. E. R., me consiguió unos seis meses después un aumento salarial del 7 %, no porque les hubiera regalado una botella de vino de Oporto, sino únicamente por mi rendimiento. Lo mismo ocurría con el exigente/riguroso instructor, el Sr. Klug: durante mi formación me puso un 3 (suficiente) en la evaluación de una pieza en U limada. 
+
+**O Sr. Klug era exigente/riguroso, a diferencia del Sr. Grazinski, que era mucho más relajado.** 
+
+Sin embargo, si un aprendiz se portaba mal mientras limaba y hacía bromas, el Sr. Grazinski arrojaba la pieza por la ventana y el aprendiz tenía que limar una nueva pieza en U. El aprendiz que gastó la broma aquella vez era un joven turco de la misma clase; se burló de la pieza en U de un compañero alemán, aunque la suya propia no era en absoluto mejor.
 
 Su broma sobre el «U-Eisen» de su compañero alemán fue la siguiente: no valía la pena revisarlo y era mejor darle uno nuevo directamente, para que pudiera volver a intentarlo desde el principio.
- 
+
+![](media/Ein-U-Eisen-fliegt-davon.webp)
+
 ***Fue una broma divertida ver cómo el «U-Eisen» salía volando por la ventana, solo que él no tiene tres años y medio para terminarlo.*** 
+
+<details>
+<summary>✰</summary>
+
+![](media/U-Eisen.webp)
+</details>
 
 </details>
 
 ---
+
 [Top](#Top)
 ### More_life 
 > and fewer illusions
@@ -273,7 +304,8 @@ It all began between 1984 and 1990 with countless discussions around the kitchen
 <details>
 <summary>©</summary>
 
-Yet if he had looked for an apartment in Münster for six to eight people, no one would have rented to him—and even if he had managed to find one, he would have had to hire a translator to help him apply for social welfare.
+#### Yet if he had 
+looked for an apartment in Münster for six to eight people, no one would have rented to him—and even if he had managed to find one, he would have had to hire a translator to help him apply for social welfare.
 
 By the early 1990s, the time had finally come—only for them to return or turn down the offers, either because they had other plans or because social life abroad proved to be full of thorns. This had nothing to do with the work itself, as hard work was no stranger to them—working on weekends was nothing unusual for them either—but rather with the challenges of social life, since many had neither family nor a social circle there. For many, the daily routine was always the same: get up, go to work, put in a bit of overtime or a side job afterward, and go home to sleep. Adapting to the new way of life was not easy for them either. 
 
@@ -297,6 +329,7 @@ The reason I was able to secure so much money for my sister was that during this
 After about a month, my sister said she wanted to return to Portugal because this was no kind of life. Her husband and children were in Portugal, so I accepted her decision and even supported her—even though she and my two brothers-in-law later got us (my father and me) into trouble after speaking with the employer and agreeing on everything, only to never show up for the jobs.
 
 **In Portugal:** About two years later, while I was on vacation in Portugal, she complained about life there. When I told her that my life wasn't any easier, she replied that at least I was earning good money. I told her I was paying off a loan, whereas she already had a roof of her own over her head. Back then, that house consisted of a kitchen and two rooms, with the rest being built little by little. She replied, "I only have it because my father-in-law paid for it," and added, "And you seem very calm for someone who is paying off a loan." At that point, I simply said nothing more.
+
 #### Why the Loan?
 
 **In Germany:** We—my sister F., my brother A., my niece M., and a friend—had a car accident on April 3 at around 3:40 a.m. on the A1 motorway near Hagen. Aside from a small cut on my brother's forehead, which kept him in the hospital in Hagen for two days of observation, none of us was injured—nor were the two Polish occupants of the other small car we collided with, which rolled over twice. There was only property damage.
@@ -312,6 +345,7 @@ In Portugal, banks still didn't seem to conduct such affordability checks even t
 ***As for my older sister, many Portuguese people, and many other immigrants, they view things in a simple, dreamy way: because she earned 2,400 DM as an unskilled worker, they assumed every skilled worker in Germany automatically earned 5,000 DM—period, with no "ifs" or "buts."***
 
 ---
+
 [Top](#Top)
 ### Another chapter  from the same book
 #### Recognition Without Forgiveness: The Years 2003 to 2006
@@ -336,15 +370,23 @@ In Portugal: The father-in-law gave his children a plot of land and paid for the
 
 In Germany: The workshop manager, Mr. Schr., was strict—the Portuguese would say "typically German"—but he was fair. Together with my team leader, Mr. E. R., he got me a 7% raise about six months later—not because I had brought them a bottle of port wine, but purely based on my performance. The same was true of the feared instructor, Mr. Kl.: during my apprenticeship, he gave me a grade of 3 (satisfactory) for my filed U-channel iron piece. 
 
-**He was strict, unlike Mr. Grazinski, who was much more relaxed.** 
+**Mr Klug was demanding/strict, unlike Mr. Grazinski, who was much more relaxed.** 
 
 However, if an apprentice misbehaved while filing and cracked jokes, Mr. Grazinski would throw the piece straight out the window, and the apprentice had to file a new U-channel iron from scratch. 
 
 The apprentice who made the joke back then was a Turkish trainee from the same class; he had mocked a German classmate’s U-channel piece, even though his own work was no better.
 
 His joke about his German colleague’s ‘U-Eisen’ went like this: it wasn’t worth checking it, and it was better to just give him a new one straight away, so he could have another go from the start.
- 
+
+![](media/Ein-U-Eisen-fliegt-davon.webp)
+
 ***It was funny to see the ‘U-Eisen’ flying out of the window, except that he doesn’t have three and a half years to to finish it.*** 
+
+<details>
+<summary>✰</summary>
+
+![](media/U-Eisen.webp)
+</details>
 
 </details>
 

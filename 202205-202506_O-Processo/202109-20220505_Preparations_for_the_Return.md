@@ -26,7 +26,7 @@ Der Grund, weshalb ich diese Karte in einem derart bedauernswerten Zustand zurü
 
 Wenn ich könnte, würde ich auf diesen ganzen Luxus verzichten. Heutzutage ist es jedoch kaum noch möglich, auf solche Dinge zu verzichten. Schließlich folgen wir überall auf der Welt dem weitverbreiteten Rat, dass man im Internet alles findet, was man zum Leben braucht.
 
-Dabei sind zwei Groschen in einer löchrigen Hosentasche, mitten im Dschungel, wo es ohnehin nichts zu kaufen gibt, mehr wert als eine Kreditkarte in einem derart erbärmlichen Zustand wie diese.
+**Dabei sind zwei Groschen in einer löchrigen Hosentasche, mitten im Dschungel, wo es ohnehin nichts zu kaufen gibt, mehr wert als eine Kreditkarte in einem derart erbärmlichen Zustand wie diese.**
 
 ---
 
@@ -42,7 +42,7 @@ A razão pela qual deixei este cartão num estado tão lamentável foi ter decid
 
 Se pudesse, dispensaria este tipo de luxo. Hoje em dia, porém, é praticamente impossível prescindir destas coisas. Afinal, seguimos por todo o mundo o conselho tão difundido de que na Internet se encontra tudo aquilo de que precisamos para viver.
 
-No entanto, dois tostões no bolso de umas calças esburacadas, no meio da selva, onde não há nada para comprar, valem mais do que um cartão de crédito em tão mau estado como este.
+**No entanto, dois tostões no bolso de umas calças esburacadas, no meio da selva, onde não há nada para comprar, valem mais do que um cartão de crédito em tão mau estado como este.**
 
 ---
 ##### 🇪🇸 Tarjeta de crédito prepago
@@ -57,7 +57,7 @@ La razón por la que dejé esta tarjeta en un estado tan lamentable fue que hab�
 
 Si pudiera, prescindiría de este tipo de lujos. Sin embargo, hoy en día resulta prácticamente imposible prescindir de estas cosas. Al fin y al cabo, seguimos por todo el mundo el consejo tan extendido de que en Internet se encuentra todo lo que necesitamos para vivir.
 
-Pero dos monedas en el bolsillo agujereado de unos pantalones, en medio de la selva, donde no hay nada que comprar, valen más que una tarjeta de crédito en un estado tan deplorable como esta.
+**Pero dos monedas en el bolsillo agujereado de unos pantalones, en medio de la selva, donde no hay nada que comprar, valen más que una tarjeta de crédito en un estado tan deplorable como esta.**
 
 ---
 
@@ -73,7 +73,7 @@ The reason I left this card in such a sorry state was that I had decided to deal
 
 If I could, I would gladly do without this kind of luxury. Nowadays, however, it is practically impossible to manage without such things. After all, we follow the widely circulated advice found all over the world that the Internet has everything we need in life.
 
-Yet two pennies in the hole-ridden pocket of a pair of trousers, in the middle of the jungle, where there is nothing to buy anyway, are worth more than a credit card in such a pitiful condition as this one.
+**Yet two pennies in the hole-ridden pocket of a pair of trousers, in the middle of the jungle, where there is nothing to buy anyway, are worth more than a credit card in such a pitiful condition as this one.**
 
 <details>
 <summary>📍</summary>
@@ -154,14 +154,14 @@ Flixbus und Blabla Bus...,... sind nicht inbegriffen
 
 - Eine Vorabreservierung ist erforderlich; andernfalls kostet die Fahrt am Reisetag etwa 70 bis 80 Euro oder Schweizer Franken. (Aktuelle Preise finden Sie im Internet)
 
-- Die Hin- und Rückfahrt ab Basel würde ohne die Halbtax-Karte knapp unter 200 Euro oder Schweizer Franken kosten
+- Ein normales Hin- und Rückfahrtticket nach Disentis/Mustér ab Basel würde ohne die Halbtax-Karte knapp unter 200 Euro oder Schweizer Franken kosten
 ##### 🇵🇹 Bilhete diário económico "Spartageskarte" 
 
 - O bilhete diário económico é válido em toda a Suíça e abrange, diria eu, 90 % dos meios de transporte, como autocarros, comboios, etc. Seja no vale mais profundo ou na montanha mais alta
 
 O Flixbus e o Blabla Bus...,... não estão incluídos
 - É necessária uma reserva antecipada; caso contrário, a viagem no dia da viagem custa cerca de 70 a 80 euros ou francos suíços. (Pode consultar os preços atuais na Internet)
-- A viagem de ida e volta a partir de Basileia custaria, sem o cartão Halbtax, pouco menos de 200 euros ou francos suíços.
+- Um bilhete normal de ida e volta para Disentis/Mustér a partir de Basileia custaria, sem o cartão Halbtax, cerca de 200 euros ou francos suíços.
 
 ##### 🇪🇸 Billete de un día económico "Spartageskarte" 
 
@@ -169,15 +169,15 @@ O Flixbus e o Blabla Bus...,... não estão incluídos
 
 Flixbus y Blabla Bus...,... no están incluidos
 - Es necesario reservar con antelación; de lo contrario, el trayecto el mismo día del viaje cuesta entre 70 y 80 euros o francos suizos. (Puede consultar los precios actuales en Internet)
-- El viaje de ida y vuelta desde Basilea costaría, sin la tarjeta «Halbtax», algo menos de 200 euros o francos suizos.
 
+- Un billete normal de ida y vuelta a Disentis/Mustér desde Basilea costaría, sin la tarjeta Halbtax, algo menos de 200 euros o francos suizos.
 ##### 🇬🇧 Affordable day ticket "Spartageskarte" 
 
 - The affordable day ticket is valid throughout Switzerland and covers, I’d say, 90 per cent of public transport, such as buses, trains, etc. Whether in the deepest valley or on the highest mountain
 
 Flixbus and Blabla Bus...,... are not included
 - Advance booking is required; otherwise, the journey will cost around 70 to 80 euros or Swiss francs on the day of travel. (You can find current prices online)
-- A return journey from Basel would cost just under 200 euros or Swiss francs without a Halbtax card.
+- A standard return ticket to Disentis/Mustér from Basel would cost just under 200 euros or Swiss francs without the Halbtax card.
 
 ![](Pasted%20image%2020261222101114.png)
 
