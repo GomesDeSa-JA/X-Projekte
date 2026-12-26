@@ -12,7 +12,9 @@ Alles begann in den Jahren 1984 bis 1990 mit unzähligen Diskussionen am Küchen
 #### Hätte er 
 jedoch in Münster nach einer Wohnung für sechs bis acht Personen gesucht, hätte ihm niemand eine vermietet – und selbst wenn ihm das gelungen wäre, hätte er eine Übersetzerin engagieren müssen, die ihm bei der Beantragung von Sozialhilfe geholfen hätte.
 
-Anfang der 1990er-Jahre war es dann endlich so weit – doch kaum hatten sie die Gelegenheit, kehrten sie wieder zurück oder lehnten die Angebote ab, weil sie andere Pläne hatten oder weil das gesellschaftliche Leben in der Fremde voller Dornen war. Das lag jedoch nicht an der Arbeit selbst, denn harte Arbeit war ihnen nicht fremd – auch Wochenendarbeit war für sie nichts Ungewöhnliches –, sondern an den Herausforderungen des gesellschaftlichen Alltags, da viele in der Fremde weder ein Familien- noch ein Sozialleben hatten. Für viele sah der Tagesablauf immer gleich aus: aufstehen, zur Arbeit gehen, danach noch ein paar Überstunden machen oder einem Nebenjob nachgehen und schließlich nach Hause kommen, um zu schlafen. 
+Anfang der 1990er-Jahre war es dann endlich so weit – doch kaum hatten sie die Gelegenheit, kehrten sie wieder zurück oder lehnten die Angebote ab, weil sie andere Pläne hatten oder weil das gesellschaftliche Leben in der Fremde voller Dornen war. Das lag jedoch nicht an der Arbeit selbst, denn harte Arbeit war ihnen nicht fremd – auch Wochenendarbeit war für sie nichts Ungewöhnliches –, sondern an den Herausforderungen des gesellschaftlichen Alltags, da viele in der Fremde weder ein Familien- noch ein Sozialleben hatten. 
+
+Für viele sah der Tagesablauf immer gleich aus: aufstehen, zur Arbeit gehen, danach noch ein paar Überstunden machen oder einem Nebenjob nachgehen und schließlich nach Hause kommen, um zu schlafen. 
 
 Auch die Anpassung an die neue Lebenskultur fiel ihnen nicht leicht. Zudem waren die Löhne – nachdem sich die Inflation in den 1990er-Jahren abgeschwächt hatte, die Lebenshaltungskosten gestiegen waren und die Kaufkraft gesunken war – längst nicht mehr so „golden“ wie noch Mitte der 1980er-Jahre.
 
@@ -216,7 +218,9 @@ Todo comenzó entre 1984 y 1990 con las numerosas discusiones en la mesa de la c
 #### Sin embargo, 
 si él hubiera buscado en Münster un piso para seis u ocho personas, nadie se lo habría alquilado – y, aunque lo hubiera logrado, habría tenido que contratar a una traductora para que le ayudara a solicitar ayudas sociales.
 
-A principios de los años 90 llegó por fin el momento – pero en cuanto tuvieron la oportunidad, regresaron o rechazaron las ofertas, porque tenían otros planes o porque la vida social en el extranjero estaba llena de espinas. No obstante, eso no se debía al trabajo en sí, pues el trabajo duro no les resultaba ajeno – tampoco era nada raro para ellos trabajar los fines de semana –, sino a los retos de la vida cotidiana y social, ya que muchos no tenían allí ni vida familiar ni vida social. Para muchos, la rutina diaria era siempre la misma: levantarse, ir a trabajar, hacer después unas cuantas horas extra o algún trabajo adicional y volver a casa a dormir. Tampoco les resultó fácil adaptarse a la nueva cultura de vida. Además, los salarios – una vez que la inflación se moderó en los años 90, subieron los costes y bajó el poder adquisitivo – ya no eran tan «dorados» como a mediados de los años 80.
+A principios de los años 90 llegó por fin el momento – pero en cuanto tuvieron la oportunidad, regresaron o rechazaron las ofertas, porque tenían otros planes o porque la vida social en el extranjero estaba llena de espinas. No obstante, eso no se debía al trabajo en sí, pues el trabajo duro no les resultaba ajeno – tampoco era nada raro para ellos trabajar los fines de semana –, sino a los retos de la vida cotidiana y social, ya que muchos no tenían allí ni vida familiar ni vida social. Para muchos, la rutina diaria era siempre la misma: levantarse, ir a trabajar, hacer después unas cuantas horas extra o algún trabajo adicional y volver a casa a dormir. 
+
+Tampoco les resultó fácil adaptarse a la nueva cultura de vida. Además, los salarios – una vez que la inflación se moderó en los años 90, subieron los costes y bajó el poder adquisitivo – ya no eran tan «dorados» como a mediados de los años 80.
 
 #### La realidad salarial en 1993
 ##### Las cifras coinciden con lo que recuerdo.
@@ -225,6 +229,7 @@ En el área de convenio colectivo de Westfalia-Lippe (competente para la región
 - Salario base de convenio (trabajador cualificado): Para un agricultor con formación o trabajador agrícola cualificado (grupo salarial 4), el salario por hora de convenio en 1993 se situaba en torno a los 14,20 a 14,80 DM brutos (el salario inicial para no cualificados, en el grupo 1, rondaba los 11,00 a 11,50 DM).
 - Ingresos mensuales (brutos): Con la jornada semanal habitual en la agricultura en aquella época (de 40 a 42 horas), esto daba como resultado un sueldo base mensual de unos 2.450 a 2.750 DM brutos (al cambio, aprox. de 1.250 a 1.405 €).
 Esto equivalía en 1993 a un sueldo neto de 1.825 DM en Renania del Norte-Westfalia – lo que correspondía a unos 182.500 escudos –, frente a los 53.400 escudos que se ganaban en Viseu, cuando siquiera se encontraba trabajo.
+
 #### 1993: El día tan esperado
 
 Conseguí colocar a mi hermana como trabajadora no cualificada en Münsterland, con un matrimonio de agricultores. Durante el periodo de prueba vivió en su casa y cobraba 2.400 DM al mes. No entraré en detalles sobre las condiciones y los horarios de trabajo, pero reinaba un ambiente familiar. 
@@ -257,6 +262,7 @@ En Portugal, los bancos parecían no realizar todavía este tipo de evaluación 
 #### Reconocimiento sin perdón: Los años 2003 a 2006
 
 Rehabilité a mi padre por su postura en los años 80, lo apoyé en aquella época e incluso asumí muchas responsabilidades por él. Sin embargo, no le perdoné lo que hizo tras su regreso a Portugal – y, sobre todo, su comportamiento en 2005/2006, cuando fue operado de un cáncer de colon.
+
 Tras darse cuenta de que algunos en la familia esperaban una gran herencia, dejó simplemente que las cosas siguieran su curso, aunque en realidad no había tanto dinero que heredar. Si bien llegó a comentar que no había mucho dinero, nunca expuso la situación con claridad ni se tomó la molestia de dejar los asuntos arreglados; en cambio, esperaba en secreto que los hijos compitieran por su favor. 
 
 Y después de que yo propusiera que nos sentáramos todos juntos a hablar, él y mi madre me mantuvieron cada vez más a distancia.
@@ -270,7 +276,9 @@ En aquella época, entre 1993 y 2007, yo aún era joven, o al menos relativament
 
 #### Nota sobre personas que no debemos olvidar
 
-En Portugal: El suegro regaló a sus hijos un terreno y pagó las paredes de la casa porque habían trabajado en el campo desde niños y no habían gastado su dinero en estudios ni en una vida despreocupada en las ciudades universitarias. De ese modo, el suegro les pagó, por así decirlo, los salarios pendientes, algo que muy pocos hicieron después en circunstancias similares. Trabajó hasta su muerte sin haber tenido jamás un fin de semana libre ni haberse permitido lujo alguno.
+En Portugal: El suegro regaló a sus hijos un terreno y pagó las paredes de la casa porque habían trabajado en el campo desde niños y no habían gastado su dinero en estudios ni en una vida despreocupada en las ciudades universitarias. De ese modo, el suegro les pagó, por así decirlo, los salarios pendientes, algo que muy pocos hicieron después en circunstancias similares. 
+
+**Trabajó hasta su muerte sin haber tenido jamás un fin de semana libre ni haberse permitido lujo alguno.**
 
 En Alemania: El jefe de taller, el Sr. Schr., era estricto – los portugueses dirían «típicamente alemán» –, pero era justo. Junto con mi jefe de equipo, el Sr. E. R., me consiguió unos seis meses después un aumento salarial del 7 %, no porque les hubiera regalado una botella de vino de Oporto, sino únicamente por mi rendimiento. Lo mismo ocurría con el exigente/riguroso instructor, el Sr. Klug: durante mi formación me puso un 3 (suficiente) en la evaluación de una pieza en U limada. 
 
@@ -365,8 +373,9 @@ Back then, between 1993 and 2007, I was still young, or at least relatively youn
 
 ####  A Note on People We Must Not Forget
 
-In Portugal: The father-in-law gave his children a plot of land and paid for the walls of the house because they had worked in agriculture since childhood and had not spent their money on university studies or a carefree life in university towns. In doing so, he essentially paid his children their owed back wages—something very few people did later under similar circumstances. He worked until his death without ever having had a free weekend or treating himself to any luxury.
+In Portugal: The father-in-law gave his children a plot of land and paid for the walls of the house because they had worked in agriculture since childhood and had not spent their money on university studies or a carefree life in university towns. In doing so, he essentially paid his children their owed back wages—something very few people did later under similar circumstances. 
 
+**He worked until his death without ever having had a free weekend or treating himself to any luxury.**
 
 In Germany: The workshop manager, Mr. Schr., was strict—the Portuguese would say "typically German"—but he was fair. Together with my team leader, Mr. E. R., he got me a 7% raise about six months later—not because I had brought them a bottle of port wine, but purely based on my performance. The same was true of the feared instructor, Mr. Kl.: during my apprenticeship, he gave me a grade of 3 (satisfactory) for my filed U-channel iron piece. 
 
