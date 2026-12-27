@@ -42,6 +42,9 @@ Einer dieser Anrufer war ein Lkw-Fahrer, der gerade aus Nordeuropa zurückgekomm
 
 **Meine Frage dazu lautet:** Sollte Portugal vielleicht ebenfalls einen Eisbrecher anschaffen, so wie Finnland – für den Fall, dass der Atlantik auch in unseren Breitengraden einmal zufriert?
 
+##### Ein Vorschlag
+![](media-00/Eisbrecher.webp)
+
 [Top](#Top)
 </details>
 
@@ -87,6 +90,9 @@ Um desses ouvintes foi um camionista que acabara de regressar do Norte da Europa
 
 **A minha pergunta é a seguinte:** Será que Portugal também deveria adquirir um quebra-gelos, tal como a Finlândia, para o caso de o Atlântico também congelar nas nossas latitudes?
 
+##### Uma sugestão
+![](media-00/Eisbrecher.webp)
+
 [Top](#Top)
 </details>
 
@@ -130,6 +136,10 @@ Uno de ellos era un camionero que acababa de regresar del norte de Europa. Se qu
 
 Mi pregunta es la siguiente: ¿No debería Portugal adquirir también un rompehielos, como Finlandia, por si acaso el Atlántico llega a congelarse también en nuestras latitudes?
 
+##### Una sugerencia
+![](media-00/Eisbrecher.webp)
+
+
 [Top](#Top)
 </details>
 
@@ -171,6 +181,9 @@ The weather conditions, which were rather unusual by Portuguese standards, were 
 One of the callers was a lorry driver who had just returned from Northern Europe. He complained that Portugal apparently could not keep its roads passable even when there was relatively little snow, whereas the countries of Northern Europe managed to do so without difficulty, even under far more extreme weather conditions.
 
 **My question is this:** Should Portugal perhaps acquire an icebreaker too, just like Finland, in case the Atlantic freezes over at our latitudes as well?
+
+##### A suggestion
+![](media-00/Eisbrecher.webp)
 
 [Top](#Top)
 

@@ -31,7 +31,6 @@
 #### B
 [🔠](#Index) 
 
-
 -  [Behaviour-and-Trust](Outros-Temas/Behaviour-and-Trust.md)
 	-  Verhalten und Vertrauen
 	-  Comportamento e confiança
@@ -314,7 +313,6 @@
 
 - 
 -  
-
 
 ---
 #### Q

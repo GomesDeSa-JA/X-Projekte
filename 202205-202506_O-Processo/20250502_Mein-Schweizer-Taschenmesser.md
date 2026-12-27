@@ -334,6 +334,49 @@ It would actually have been an ideal replacement for the knife I have been using
 
 ![](media-3/20251112-1355-1800_Faro-Weeze.webp)
 
+---
+
+<details>
+<summary>©</summary>
+
+**Wie sieht derzeit die Rechtslage in Deutschland hinsichtlich des Mitführens von Taschenmessern aus?  Bitte beantworten Sie diese Frage in den vier Sprachen.**
+
+#### **Die Rechtslage zum Mitführen von Taschenmessern in Deutschland**
+
+**Stand: 7. Dezember 2026**
+
+Vorweg eine wichtige Unterscheidung: In Deutschland gibt es **keine allgemeine gesetzliche 10-cm-Grenze für Taschenmesser**. Die rechtliche Beurteilung hängt vor allem davon ab, ob die Klinge feststeht, sich mit einer Hand öffnen und feststellen lässt und wo das Messer mitgeführt wird.
+
+Für Ihr Schweizer Taschenmesser ist besonders wichtig: Eine Klingenlänge von 10,3 cm macht das Messer in Deutschland nicht automatisch illegal. Entscheidend sind auch Bauart und Mitführsituation.
+
+---
+#### **Was ist grundsätzlich erlaubt?**
+
+Nach § 42a des Waffengesetzes (WaffG) ist das zugriffsbereite Mitführen folgender Messer verboten:
+
+- **Einhandmesser:** Messer, deren Klinge sich mit einer Hand öffnen und feststellen lässt.
+    
+- **Feststehende Messer:** Messer mit einer Klingenlänge von mehr als 12 cm.
+    
+Ein gewöhnliches Taschenmesser, das sich nur mit beiden Händen öffnen lässt und dessen Klinge nicht feststellbar ist, fällt grundsätzlich nicht unter dieses Verbot. Es darf im normalen öffentlichen Raum in der Regel mitgeführt werden.
+
+#### **Was bedeutet das für Ihr Schweizer Taschenmesser?**
+
+Wenn es sich um ein klassisches Schweizer Taschenmesser handelt, dessen Klinge sich nicht mit einer Hand öffnen und feststellen lässt, ist das Mitführen im gewöhnlichen öffentlichen Raum grundsätzlich erlaubt.
+
+Die von Ihnen gemessenen 10,0 beziehungsweise 10,3 cm sind in Deutschland für sich genommen kein Problem. Die im § 42a WaffG genannte Grenze von 12 cm betrifft **feststehende Messer**, nicht gewöhnliche klappbare Taschenmesser.
+
+Das heißt allerdings nicht, dass Sie es überall mitnehmen dürfen. Gerade bei Veranstaltungen und im öffentlichen Personenverkehr müssen Sie die örtlichen und besonderen Vorschriften beachten.
+
+Dieses Messer hat mich auf all meinen Wanderungen und Reisen begleitet. Am häufigsten habe ich es allerdings in Spanien benutzt.
+
+Genau wie bei meinem Besuch in Sintra sehe ich keinen besonderen Grund, ein solches Messer zu verstecken. Schließlich findet man in den meisten Küchen noch deutlich gefährlichere Utensilien. Entscheidend ist für mich der verantwortungsvolle Umgang damit.
+
+Gleichzeitig bin ich durchaus dafür, den Umgang mit solchen Gegenständen in der Öffentlichkeit strenger zu regeln. In bestimmten angespannten Situationen kann ein Messer eine Auseinandersetzung erheblich verschärfen. Ohne Messer bleibt es dagegen häufig bei körperlichen Verletzungen wie Prellungen. Ein Gegenstand, der im Alltag ein nützliches Werkzeug ist, kann in einem Konflikt die Situation grundlegend verändern.
+
+</details>
+
+---
 
 ↪ [Index](../Index.md)
 

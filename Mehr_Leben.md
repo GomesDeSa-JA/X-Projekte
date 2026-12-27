@@ -14,7 +14,7 @@ jedoch in Münster nach einer Wohnung für sechs bis acht Personen gesucht, hät
 
 Anfang der 1990er-Jahre war es dann endlich so weit – doch kaum hatten sie die Gelegenheit, kehrten sie wieder zurück oder lehnten die Angebote ab, weil sie andere Pläne hatten oder weil das gesellschaftliche Leben in der Fremde voller Dornen war. Das lag jedoch nicht an der Arbeit selbst, denn harte Arbeit war ihnen nicht fremd – auch Wochenendarbeit war für sie nichts Ungewöhnliches –, sondern an den Herausforderungen des gesellschaftlichen Alltags, da viele in der Fremde weder ein Familien- noch ein Sozialleben hatten. 
 
-Für viele sah der Tagesablauf immer gleich aus: aufstehen, zur Arbeit gehen, danach noch ein paar Überstunden machen oder einem Nebenjob nachgehen und schließlich nach Hause kommen, um zu schlafen. 
+**Für viele sah der Tagesablauf immer gleich aus:** aufstehen, zur Arbeit gehen, danach noch ein paar Überstunden machen oder einem Nebenjob nachgehen und schließlich nach Hause kommen, um zu schlafen. 
 
 Auch die Anpassung an die neue Lebenskultur fiel ihnen nicht leicht. Zudem waren die Löhne – nachdem sich die Inflation in den 1990er-Jahren abgeschwächt hatte, die Lebenshaltungskosten gestiegen waren und die Kaufkraft gesunken war – längst nicht mehr so „golden“ wie noch Mitte der 1980er-Jahre.
 
@@ -29,7 +29,7 @@ Im Tarifgebiet Westfalen-Lippe (zuständig für das Münsterland) galten 1993 f�
 
 #### 1993: Der lang ersehnte Tag
 
-Ich vermittelte meiner Schwester eine Stelle als ungelernte Arbeitskraft im Münsterland bei einem Landwirtsehepaar. Während der Probezeit wohnte sie bei ihnen im Haus und erhielt 2.400 DM pro Monat. Auf die Arbeitsbedingungen und -zeiten möchte ich nicht näher eingehen, doch es herrschte ein familiäres Umfeld. 
+Ich vermittelte meiner Schwester eine Stelle als ungelernte Arbeitskraft im Münsterland bei einem Landwirtsehepaar. Während der Probezeit wohnte sie bei ihnen im Haus und erhielt 2.400 DM pro Monat. Auf die Arbeitsbedingungen und -zeiten möchte ich nicht näher eingehen, doch es herrschte ein familiäres Umfeld. [20anos](Before_2000/20anos_Muito-mais-que-duas_Semanas_na_vida.md)
 
 1993 verdiente ich selbst als gelernter Kommunikationselektroniker etwa 1.900 - 2000 DM netto. Die Nichte des Landwirts verdiente als gelernte Facharbeiterin 1.600 DM netto inklusive Verpflegung, und ich glaube, das Zimmer im Obergeschoss – neben den an Studenten vermieteten Zimmern – war darin bereits inbegriffen.
 
@@ -43,7 +43,7 @@ In Portugal: Etwa zwei Jahre später, als ich in Portugal im Urlaub war, beklagt
 
 #### Warum der Kredit?
 
-In Deutschland: Wir – meine Schwester F., mein Bruder A., meine Nichte M. und ein Freund – hatten am 3. April gegen 3:40 Uhr morgens auf der A1 bei Hagen einen Verkehrsunfall. Abgesehen von einer kleinen Schnittwunde an der Stirn meines Bruders, der zwei Tage zur Beobachtung im Krankenhaus in Hagen blieb, wurde niemand von uns verletzt – ebenso wenig wie die beiden polnischen Insassen des anderen Kleinwagens, mit dem wir zusammenstießen und der sich zweimal überschlug. Es entstand lediglich Sachschaden.
+In Deutschland: Wir – meine Schwester F., mein Bruder A., meine Nichte M. und ein Freund – hatten am 3. April gegen 3:30 Uhr morgens auf der A1 bei Hagen einen Verkehrsunfall. Abgesehen von einer kleinen Schnittwunde an der Stirn meines Bruders, der zwei Tage zur Beobachtung im Krankenhaus in Hagen blieb, wurde niemand von uns verletzt – ebenso wenig wie die beiden polnischen Insassen des anderen Kleinwagens, mit dem wir zusammenstießen und der sich zweimal überschlug. Es entstand lediglich Sachschaden.
 
 Eine Woche später erlitt meine Nichte auf einem Bauernhof in Münster einen schweren Unfall, bei dem zunächst befürchtet wurde, sie könne eine dauerhafte Behinderung davontragen. Dank der schnellen Reaktion und der hervorragenden modernen Kliniken in Münster ging jedoch alles gut aus. Als die Versicherung des Landwirts erfuhr, dass keine Ansprüche auf Invaliditätsrente geltend gemacht wurden, übernahm sie die Krankenhauskosten ohne weitere Fragen.
 
@@ -138,7 +138,9 @@ Na área de negociação coletiva de Westfalen-Lippe (responsável pela região 
 
 #### 1993: O dia tão ansiado
 
-Consegui colocar a minha irmã como trabalhadora não qualificada em Münsterland, junto de um casal de agricultores. Durante o período experimental, ela viveu na casa deles e recebia 2.400 DM por mês. Não vou entrar em detalhes sobre as condições e horários de trabalho, mas havia um ambiente familiar. Em 1993, eu próprio, como técnico formado em eletrónica de comunicações, ganhava cerca de 1.900 - 2000 DM líquidos. A sobrinha do agricultor, como trabalhadora qualificada, ganhava 1.600 DM líquidos com alimentação incluída, e creio que o quarto no andar de cima – ao lado dos quartos alugados a estudantes – também já estava incluído.
+Consegui colocar a minha irmã como trabalhadora não qualificada em Münsterland, junto de um casal de agricultores. Durante o período experimental, ela viveu na casa deles e recebia 2.400 DM por mês. Não vou entrar em detalhes sobre as condições e horários de trabalho, mas havia um ambiente familiar.  [20anos](Before_2000/20anos_Muito-mais-que-duas_Semanas_na_vida.md)
+
+Em 1993, eu próprio, como técnico formado em eletrónica de comunicações, ganhava cerca de 1.900 - 2000 DM líquidos. A sobrinha do agricultor, como trabalhadora qualificada, ganhava 1.600 DM líquidos com alimentação incluída, e creio que o quarto no andar de cima – ao lado dos quartos alugados a estudantes – também já estava incluído.
 
 A razão pela qual consegui negociar tanto dinheiro para a minha irmã foi o facto de, durante esse período experimental, ela pagar o seu seguro de saúde em Portugal, não receber abono de família na Alemanha e não descontar outras contribuições sociais aqui. 
 
@@ -150,7 +152,7 @@ Em Portugal: Cerca de dois anos mais tarde, quando eu estava de férias em Portu
 
 #### 4. Porquê o empréstimo?
 
-Na Alemanha: Nós – a minha irmã F., o meu irmão A., a minha sobrinha M. e um amigo – tivemos um acidente de viação no dia 3 de abril de 1993 , por volta das 3h40 da madrugada, na autoestrada A1 perto de Hagen. Além de um pequeno corte na testa do meu irmão, que ficou dois dias em observação no hospital de Hagen, nenhum de nós ficou ferido – tal como os dois ocupantes polacos do outro automóvel ligeiro com que colidimos e que capotou duas vezes. Houve apenas danos materiais.
+Na Alemanha: Nós – a minha irmã F., o meu irmão A., a minha sobrinha M. e um amigo – tivemos um acidente de viação no dia 3 de abril de 1993 , por volta das 3h30 da madrugada, na autoestrada A1 perto de Hagen. Além de um pequeno corte na testa do meu irmão, que ficou dois dias em observação no hospital de Hagen, nenhum de nós ficou ferido – tal como os dois ocupantes polacos do outro automóvel ligeiro com que colidimos e que capotou duas vezes. Houve apenas danos materiais.
 
  Uma semana depois, a minha sobrinha sofreu um acidente grave na quinta em Münster; inicialmente, temeu-se que ficasse com uma incapacidade permanente. Contudo, graças à rápida intervenção e aos  excelentes Médicos e clínicas modernas de Münster, tudo correu bem. Quando a seguradora do agricultor soube que não tinham sido apresentados pedidos de pensão por invalidez, assumiu as despesas hospitalares sem fazer mais perguntas.
 
@@ -174,7 +176,7 @@ Até 2003, eu tinha tido o controlo total das contas bancárias, mas afastei-me 
 
 #### O lugar de paz e o «crédito de vida» (2025)
 
-Depois de também nos anos seguintes – sobretudo entre 1993 e 2007, quando tanta coisa aconteceu – ter assumido corresponsabilidade por novos problemas familiares e outros acidentes, agradeci a Deus por ter encontrado, finalmente, um lugar tranquilo onde podia ganhar distância de tudo. Contudo, o lugar que eu pensava que me traria paz e sossego noturno acabou por não o fazer, razão pela qual levei o caso a tribunal. Quando a minha advogada me disse, a 13 de junho de 2025, após perdermos o processo judicial, que eu devia encarar aquilo como uma espécie de acidente – que eu tinha feito tudo bem, mas que estas coisas acontecem –, perguntei-me o que teria acontecido se eu tivesse feito tudo mal. Teria perdido não só o processo, mas também a própria vida?
+Depois de também nos anos seguintes – sobretudo entre 1993 e 2007, quando tanta coisa aconteceu – ter assumido corresponsabilidade por novos problemas familiares e outros acidentes, agradeci a Deus por ter encontrado, finalmente, um lugar tranquilo onde podia ganhar distância de tudo. Contudo, o lugar que eu pensava que me traria paz e sossego noturno acabou por não o fazer, razão pela qual levei o caso a tribunal. Quando a minha advogada me disse, a 13 de junho de 2025, após perdermos o processo judicial, que eu devia encarar aquilo como uma espécie de acidente – que eu tinha feito tudo certo, mas que estas coisas acontecem –, perguntei-me o que teria acontecido se eu tivesse feito tudo mal. Teria perdido não só o processo, mas também a própria vida?
 Naquela época, entre 1993 e 2007, eu ainda era jovem, ou pelo menos relativamente jovem; hoje, com quase 60 anos, já não consigo compensar estes golpes. Como me disse um colega turco: enquanto somos jovens, ainda temos muito «crédito de vida» e conseguimos compensar muita coisa – mas, com o avançar da idade, falta-nos esse crédito para superar novas adversidades.
 
 #### Nota sobre pessoas que não devemos esquecer
@@ -232,7 +234,7 @@ Esto equivalía en 1993 a un sueldo neto de 1.825 DM en Renania del Norte-Westfa
 
 #### 1993: El día tan esperado
 
-Conseguí colocar a mi hermana como trabajadora no cualificada en Münsterland, con un matrimonio de agricultores. Durante el periodo de prueba vivió en su casa y cobraba 2.400 DM al mes. No entraré en detalles sobre las condiciones y los horarios de trabajo, pero reinaba un ambiente familiar. 
+Conseguí colocar a mi hermana como trabajadora no cualificada en Münsterland, con un matrimonio de agricultores. Durante el periodo de prueba vivió en su casa y cobraba 2.400 DM al mes. No entraré en detalles sobre las condiciones y los horarios de trabajo, pero reinaba un ambiente familiar. [20anos](Before_2000/20anos_Muito-mais-que-duas_Semanas_na_vida.md)
 
 En 1993, yo mismo ganaba como técnico titulado en electrónica de comunicaciones unos 1.900 - 2000 DM netos. La sobrina del agricultor ganaba como trabajadora cualificada 1.600 DM netos con manutención incluida, y creo que la habitación en el piso superior – junto a las habitaciones alquiladas a estudiantes – también estaba ya incluida.
 
@@ -240,11 +242,11 @@ El motivo por el que pude conseguir tanto dinero para mi hermana fue que, durant
 
 Al cabo de aproximadamente un mes, mi hermana dijo que quería regresar a Portugal porque aquello no era vida. Su marido y sus hijos estaban en Portugal; por eso acepté su decisión e incluso la apoyé, aunque ella y mis dos cuñados nos metieron (a mí y a mi padre) en problemas algún tiempo después, ya que habían hablado con el empleador y lo habían acordado todo, pero al final no se incorporaron a los puestos de trabajo.
 
-En Portugal: Unos dos años más tarde, estando yo de vacaciones en Portugal, ella se quejó de la vida allí. Cuando le dije que mi vida tampoco era más fácil, me respondió que yo al menos ganaba dinero. Le contesté que yo estaba pagando un préstamo, mientras que ella ya tenía un techo propio. Aquella casa constaba entonces de una cocina y dos habitaciones, y el resto se fue construyendo poco a poco. Ella replicó: «La tengo porque la pagó mi suegro» – y añadió: «Y estás muy tranquilo para alguien que está pagando un préstamo». Ante eso, simplemente no dije nada más.
+**En Portugal:** Unos dos años más tarde, estando yo de vacaciones en Portugal, ella se quejó de la vida allí. Cuando le dije que mi vida tampoco era más fácil, me respondió que yo al menos ganaba dinero. Le contesté que yo estaba pagando un préstamo, mientras que ella ya tenía un techo propio. Aquella casa constaba entonces de una cocina y dos habitaciones, y el resto se fue construyendo poco a poco. Ella replicó: «La tengo porque la pagó mi suegro» – y añadió: «Y estás muy tranquilo para alguien que está pagando un préstamo». Ante eso, simplemente no dije nada más.
 
 #### ¿Por qué el préstamo?
 
-En Alemania: Nosotros – mi hermana F., mi hermano A., mi sobrina M. y un amigo – sufrimos un accidente de tráfico el 3 de abril, hacia las 3:40 de la madrugada, en la autopista A1 cerca de Hagen. Aparte de un pequeño corte en la frente de mi hermano, que permaneció dos días en observación en el hospital de Hagen, ninguno de nosotros resultó herido, como tampoco los dos ocupantes polacos del otro utilitario con el que chocamos y que dio dos vueltas de campana. Solo hubo daños materiales.
+**En Alemania:** Nosotros – mi hermana F., mi hermano A., mi sobrina M. y un amigo – sufrimos un accidente de tráfico el 3 de abril, hacia las 3:30 de la madrugada, en la autopista A1 cerca de Hagen. Aparte de un pequeño corte en la frente de mi hermano, que permaneció dos días en observación en el hospital de Hagen, ninguno de nosotros resultó herido, como tampoco los dos ocupantes polacos del otro utilitario con el que chocamos y que dio dos vueltas de campana. Solo hubo daños materiales.
 
 Una semana después, mi sobrina sufrió un grave accidente en una granja de Münster; al principio se temió que pudiera quedarle una discapacidad permanente. Sin embargo, gracias a la rápida actuación y a las excelentes y modernas clínicas de Münster, todo salió bien. Cuando el seguro del agricultor supo que no se habían presentado reclamaciones de pensión por invalidez, asumió los gastos hospitalarios sin hacer más preguntas.
 
@@ -276,11 +278,11 @@ En aquella época, entre 1993 y 2007, yo aún era joven, o al menos relativament
 
 #### Nota sobre personas que no debemos olvidar
 
-En Portugal: El suegro regaló a sus hijos un terreno y pagó las paredes de la casa porque habían trabajado en el campo desde niños y no habían gastado su dinero en estudios ni en una vida despreocupada en las ciudades universitarias. De ese modo, el suegro les pagó, por así decirlo, los salarios pendientes, algo que muy pocos hicieron después en circunstancias similares. 
+**En Portugal:** El suegro regaló a sus hijos un terreno y pagó las paredes de la casa porque habían trabajado en el campo desde niños y no habían gastado su dinero en estudios ni en una vida despreocupada en las ciudades universitarias. De ese modo, el suegro les pagó, por así decirlo, los salarios pendientes, algo que muy pocos hicieron después en circunstancias similares. 
 
 **Trabajó hasta su muerte sin haber tenido jamás un fin de semana libre ni haberse permitido lujo alguno.**
 
-En Alemania: El jefe de taller, el Sr. Schr., era estricto – los portugueses dirían «típicamente alemán» –, pero era justo. Junto con mi jefe de equipo, el Sr. E. R., me consiguió unos seis meses después un aumento salarial del 7 %, no porque les hubiera regalado una botella de vino de Oporto, sino únicamente por mi rendimiento. Lo mismo ocurría con el exigente/riguroso instructor, el Sr. Klug: durante mi formación me puso un 3 (suficiente) en la evaluación de una pieza en U limada. 
+**En Alemania:** El jefe de taller, el Sr. Schr., era estricto – los portugueses dirían «típicamente alemán» –, pero era justo. Junto con mi jefe de equipo, el Sr. E. R., me consiguió unos seis meses después un aumento salarial del 7 %, no porque les hubiera regalado una botella de vino de Oporto, sino únicamente por mi rendimiento. Lo mismo ocurría con el exigente/riguroso instructor, el Sr. Klug: durante mi formación me puso un 3 (suficiente) en la evaluación de una pieza en U limada. 
 
 **O Sr. Klug era exigente/riguroso, a diferencia del Sr. Grazinski, que era mucho más relajado.** 
 
@@ -330,7 +332,9 @@ In 1993, this corresponded to a net salary of 1,825 DM in North Rhine-Westphalia
 
 #### 1993: The long-awaited day
 
-I placed my sister as an unskilled worker in Münsterland with a farming couple. During her probationary period, she lived in their home and received 2,400 DM per month. I will not go into detail about the working conditions and hours, though the atmosphere was family-like. In 1993, I myself earned about 1,900 - 2000 DM net as a trained communications electronics technician. The farmer’s niece earned 1,600 DM net as a skilled worker, including board, and I believe the upstairs room—next to the rooms rented out to students—was already included.
+I placed my sister as an unskilled worker in Münsterland with a farming couple. During her probationary period, she lived in their home and received 2,400 DM per month. I will not go into detail about the working conditions and hours, though the atmosphere was family-like.  [20anos](Before_2000/20anos_Muito-mais-que-duas_Semanas_na_vida.md)
+
+In 1993, I myself earned about 1,900 - 2000 DM net as a trained communications electronics technician. The farmer’s niece earned 1,600 DM net as a skilled worker, including board, and I believe the upstairs room—next to the rooms rented out to students—was already included.
 
 The reason I was able to secure so much money for my sister was that during this probationary period, she paid her health insurance in Portugal, received no child benefits in Germany, and paid no other social security contributions here. Had a regular employment contract been signed, her net pay would have looked very different.
 
@@ -340,7 +344,7 @@ After about a month, my sister said she wanted to return to Portugal because thi
 
 #### Why the Loan?
 
-**In Germany:** We—my sister F., my brother A., my niece M., and a friend—had a car accident on April 3 at around 3:40 a.m. on the A1 motorway near Hagen. Aside from a small cut on my brother's forehead, which kept him in the hospital in Hagen for two days of observation, none of us was injured—nor were the two Polish occupants of the other small car we collided with, which rolled over twice. There was only property damage.
+**In Germany:** We—my sister F., my brother A., my niece M., and a friend—had a car accident on April 3 at around 3:30 a.m. on the A1 motorway near Hagen. Aside from a small cut on my brother's forehead, which kept him in the hospital in Hagen for two days of observation, none of us was injured—nor were the two Polish occupants of the other small car we collided with, which rolled over twice. There was only property damage.
 
 A week later, my niece suffered a serious accident on a farm in Münster, and at first it was feared she might be left with a permanent disability. Thanks to quick action and the outstanding modern clinics in Münster, however, everything turned out well. When the farmer’s insurance company learned that no disability pension claims had been filed, it covered the hospital expenses without further questions.
 
@@ -389,7 +393,7 @@ His joke about his German colleague’s ‘U-Eisen’ went like this: it wasn’
 
 ![](media/Ein-U-Eisen-fliegt-davon.webp)
 
-***It was funny to see the ‘U-Eisen’ flying out of the window, except that he doesn’t have three and a half years to to finish it.*** 
+***It was a funny joke to see the ‘U-Eisen’ flying out of the window, except that he doesn’t have three and a half years to to finish it.*** 
 
 <details>
 <summary>✰</summary>
@@ -400,10 +404,10 @@ His joke about his German colleague’s ‘U-Eisen’ went like this: it wasn’
 </details>
 
 ---
+
 [Top](#Top)
 ### ➢
 
 ↪ [Index](Index.md)
 
  ...→
-

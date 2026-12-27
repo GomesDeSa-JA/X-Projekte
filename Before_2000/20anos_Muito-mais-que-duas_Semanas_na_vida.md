@@ -63,15 +63,17 @@ Ich habe diese Welt selbst erlebt und war ihr Zeuge.
 
 In den wenigen Gesprächen, die ich mit ihm führte, erzählte er mir viel über das Dorfleben von früher. Auch eine Anekdote über die Missverständnisse zwischen den verschiedenen Kulturen während seiner Arbeitszeit in Frankreich ist mir in Erinnerung geblieben.
 
-Nach der Arbeit ein kühles Bier und zum Mittag- oder Abendessen ein guter französischer Wein aus dem Keller – aber wie sollte man das dem italienischen Ehepaar erklären, bei dem er seine Mahlzeiten einnahm?
+Ein kaltes Bier nach der Arbeit und ein guter französischer Wein aus dem Keller zum Mittag- oder Abendessen – aber wie sollte er das dem italienischen Ehepaar erklären, bei dem er seine Mahlzeiten einnahm?
 
-Eines Tages zeigten sie ihm nach Feierabend eine Flasche Bier und eine Flasche Wein. Da er gerade von der Arbeit gekommen war, signalisierte er mit einer Handbewegung, dass ihm jetzt ein kühles Bier am liebsten wäre. Von da an bekam er in jeder Situation ausschließlich Bier: nach der Arbeit ebenso wie zum Mittag- und Abendessen.
+Eines Tages, als er von der Arbeit zurückkam, zeigten sie ihm eine Flasche Bier und eine Flasche Wein. Da er gerade eine lange Schicht hinter sich hatte, deutete er mit einer Handbewegung an, dass ihm in diesem Moment nach einem schönen kalten Bier war. Von da an servierten sie ihm zu jeder Gelegenheit nichts anderes als Bier: nach der Arbeit, zum Mittagessen und zum Abendessen.
 
-Da er sich auf Französisch nicht ausdrücken konnte und um künftige Missverständnisse zu vermeiden, nahm er schließlich einfach das an, was man ihm servierte.
+Da er sich auf Französisch nicht verständigen konnte und um künftige Missverständnisse zu vermeiden, nahm er schließlich einfach hin, was ihm vorgesetzt wurde.
 
-**Und so trank er während der gesamten Saison nur Bier.**
+**Und so trank er während der gesamten Arbeitssaison nur Bier.**
 
 ---
+
+#### Im Staatsdienst mit „Kuhkarren“
 
 Tatsächlich übernahm er sogar Transportarbeiten, um die Strommasten mit seinem Ochsenkarren zu befördern. Ich glaube, die Strecke führte von Decermilo nach Vila Boa – etwa drei Kilometer –, da die schweren Lastwagen die unbefestigten ländlichen Wege nicht passieren konnten.
 
@@ -105,7 +107,7 @@ Nas poucas conversas que tive com ele, contou-me muitas coisas sobre a vida na a
 
 Uma cerveja fresca depois do trabalho e um bom vinho francês da adega ao almoço ou ao jantar – mas como é que se explicaria isso ao casal italiano com os quais ele tomava as suas refeições?
 
-Um dia, depois de regressar do trabalho, mostraram-lhe uma garrafa de cerveja e outra de vinho. Como vinha de um dia de trabalho, fez um gesto com a mão para indicar que, naquele momento, o que realmente lhe apetecia era uma cervejinha fresca. A partir daí, passaram a servir-lhe exclusivamente cerveja em todas as ocasiões: depois do trabalho, ao almoço e ao jantar.
+Um dia, ao regressar do trabalho, mostraram-lhe uma garrafa de cerveja e uma garrafa de vinho. Tendo acabado de terminar um longo turno, fez um gesto com a mão para indicar que, naquele momento, o que lhe apetecia mesmo era uma boa cerveja fresca. A partir daí, não lhe serviram outra coisa senão cerveja em todas as ocasiões: depois do trabalho, ao almoço e ao jantar.
 
 Como não conseguia expressar-se em francês e para evitar futuros mal-entendidos, acabou por aceitar simplesmente o que lhe serviram.
 
@@ -113,9 +115,11 @@ Como não conseguia expressar-se em francês e para evitar futuros mal-entendido
 
 ---
 
+#### Em missão do Estado com "carro de vacas"
+
 Chegou mesmo a fazer alguns fretes, transportando os postes de eletricidade no seu carro de vacas. Penso que o percurso era de Decermilo até Vila Boa – cerca de três quilómetros –, uma vez que os camiões pesados não conseguiam passar pelos caminhos rurais de terra batida.
 
-Só quem conheceu, nos anos 80, a estrada que vai de Vila Boa a Fraga e que, daí, continua para Pinheiro ou Senhor dos Caminhos consegue imaginar como seria o caminho entre Decermilo e Vila Boa naquela época.
+Só quem conheceu, nos anos 80, a estrada que vai de Vila Boa à Fraga e que, daí, continua para Pinheiro ou Senhor dos Caminhos consegue imaginar como seria o caminho entre Decermilo e Vila Boa naquela época.
 
 Quem carregava os reboques "até ao topo, alto " até cima com pinheiros, lenha ou feno tinha de conduzir muito devagar, devido às inclinações e ao piso irregular. Os buracos, os sulcos e as poças de lama, provocados pela passagem dos tratores e dos carros de gado, tornavam os caminhos particularmente difíceis, sobretudo quando chovia.
 
@@ -137,19 +141,23 @@ Quando o meu pai regressou definitivamente a Portugal, estava firmemente decidid
 ##### ES
 #### 🇪🇸 La electricidad llegó antes que el asfalto
 
+#### Tio agostinho
+
 Viví aquel mundo y fui testigo de él.
 
-En las pocas conversaciones que mantuve con él, me contó muchas cosas sobre la vida de antaño en el pueblo. También me contó una anécdota sobre los malentendidos entre culturas durante la época en que trabajó en Francia.
+En las pocas conversaciones que tuve con él, me contó muchas cosas sobre la vida en el pueblo en los viejos tiempos. También compartió una anécdota sobre los malentendidos entre diferentes culturas durante la época en que trabajó en Francia.
 
 Una cerveza fresquita después del trabajo y un buen vino francés de la bodega para comer o cenar… pero, ¿cómo se lo explicaría a la pareja italiana con la que solía comer?
 
-Un día, al regresar del trabajo, le mostraron una botella de cerveza y otra de vino. Como acababa de terminar su jornada laboral, hizo un gesto con la mano para indicar que, en aquel momento, lo que realmente le apetecía era una cerveza bien fría. A partir de entonces, empezaron a servirle exclusivamente cerveza en todas las ocasiones: después del trabajo, en la comida y en la cena.
+Un día, al regresar del trabajo, le mostraron una botella de cerveza y otra de vino. Como acababa de terminar su jornada laboral, hizo un gesto con la mano para indicar que, en aquel momento, lo que realmente le apetecía era una cerveza bien fría. A partir de entonces, empezaron a servirle exclusivamente cerveza en todas las ocasiones: después del trabajo, en el almuerzo y en la cena.
 
 Como no podía expresarse en francés y para evitar futuros malentendidos, al final se limitó a aceptar lo que le sirvieron.
 
-**Y así, durante toda la temporada de trabajo, solo bebió cerveza.**
+**Y así, durante toda la temporada de trabajo, bebió solo cerveza.**
 
 ---
+
+#### En misión de Estado con «carro de vacas»
 
 Incluso llegó a realizar algunos portes, transportando los postes de electricidad con su carro de bueyes. Creo que el recorrido iba desde Decermilo hasta Vila Boa – unos tres kilómetros –, ya que los camiones pesados no podían circular por aquellos caminos rurales sin asfaltar.
 
@@ -177,19 +185,26 @@ Cuando mi padre regresó definitivamente a Portugal, estaba firmemente decidido 
 ##### GB
 #### 🇬🇧 Electricity arrived before the tarmac
 
+#### Tio agostinho
+
 I lived through that world and witnessed it firsthand.
 
 In the few conversations I had with him, he told me many things about village life in the old days. He also shared an anecdote about the misunderstandings between different cultures during the time he worked in France.
 
 A cold beer after work and a good French wine from the cellar with lunch or dinner – but how could he explain that to the Italian couple with whom he was having his meals?
 
-One day, after returning from work, they showed him a bottle of beer and a bottle of wine. Having just finished a day's work, he gestured with his hand to indicate that, at that moment, what he really fancied was a nice cold beer. From then on, they served him nothing but beer on every occasion: after work, at lunch and at dinner.
+One day, after returning from work, they showed him a bottle of beer and a bottle of wine. Having just finished a long shift, he gestured with his hand to indicate that, at that moment, what he really fancied was a nice cold beer. From then on, they served him nothing but beer on every occasion: after work, at lunch, and at dinner.
 
 As he was unable to express himself in French, and to avoid any future misunderstandings, he eventually just accepted whatever was served to him.
 
-**And so, for the entire working season, he drank nothing but beer.**
+**And so, throughout the working season, he drank only beer.**
+
 
 ---
+
+#### On a government mission with the ‘cow lorries’
+
+ - On government mission with ‘cattle carts’
 
 He even took on some transport work, using his ox cart to carry electricity poles. I believe the route ran from Decermilo to Vila Boa – about three kilometres – because the heavy lorries couldn't get through the unpaved rural roads.
 
@@ -221,6 +236,7 @@ Gerade der Gegensatz zwischen der Ankunft der Elektrizität und dem späteren As
 
 
 ---
+
 [Top](#Top)
 ### 3.
 #### Expo98
@@ -230,6 +246,7 @@ Gerade der Gegensatz zwischen der Ankunft der Elektrizität und dem späteren As
 **..., ... .**
 
 ---
+
 [Top](#Top)
 ### 4.
 ### 🇵🇹 «Acidente ferroviário de Eschede»
@@ -276,7 +293,7 @@ Sei o que as pessoas pensavam; expliquei que não era assim, mas elas mantiveram
 
 Fiquei a saber do acidente na quinta-feira de manhã. Estava a viajar de carro algures no distrito da Guarda e procurava no mapa uma pequena aldeia cujo nome já me escapou.
 
-Partimos de manhã para visitar o Sr. Pinto — ou, melhor dizendo, para o procurar — e, como eles falavam com a Elke todas as noites, ficaram a saber do acidente e informaram-me disso na quinta-feira de manhã, enquanto eu conduzia.
+Partimos de manhã para visitar o Sr. Pinto — ou, melhor dizendo, para o procurar — e, como eles falavam com a sobrinha Elke todas as noites, ficaram a saber do acidente e informaram-me disso na quinta-feira de manhã, enquanto eu conduzia.
 
 **..., ... .** 
 
@@ -862,7 +879,9 @@ Quem vivia aqui conseguia ainda poupar algum dinheiro, mas quem tinha um apartam
 
 ### Recusaram
 
-Em 1993, o meu pai arranjou trabalho aos meus cunhados numa empresa de jardinagem não muito longe daqui; no entanto, eles não aceitaram a oferta e, como tudo já estava organizado e se esperavam dois trabalhadores, foram, em vez deles, o Carlos, o primo do meu cunhado, e outro senhor de Lamas. Não ganhavam tanto quanto esperavam e viviam numa casa que partilhavam com outros trabalhadores de outros países e que era regularmente inspecionada por uma senhora idosa, para garantir que não se empilhassem montes de panelas na cozinha. Como o estilo de vida e o que ganhavam não correspondiam às suas expectativas, trabalharam lá apenas durante uma época.
+Em 1993, o meu pai arranjou trabalho aos meus cunhados numa empresa de jardinagem não muito longe daqui; no entanto, eles não aceitaram a oferta e, como tudo já estava organizado e se esperavam dois trabalhadores, foram, em vez deles, o Carlos, o primo do meu cunhado, e outro senhor de Lamas. Não ganhavam tanto quanto esperavam e viviam numa casa que partilhavam com outros trabalhadores de outros países e que era regularmente inspecionada por uma senhora idosa, para garantir que não se empilhassem montes de panelas na cozinha. [🇵🇹 Comportamento e confiança](https://github.com/GomesDeSa-JA/X-Projekte/blob/main/Outros-Temas/Behaviour-and-Trust.md)
+
+Como o estilo de vida e o que ganhavam não correspondiam às suas expectativas, trabalharam lá apenas durante uma época.
 
 ---
 
@@ -883,7 +902,9 @@ Wer hier wohnte, konnte noch etwas Geld sparen, aber wer eine Wohnung in der Uni
 
 ### Sie lehnten ab
 
-1993 vermittelte mein Vater meinen Schwägern eine Stelle bei einer Gartenbaufirma unweit von hier; sie nahmen das Angebot jedoch nicht an, und da bereits alles organisiert war und zwei Arbeiter erwartet wurden, gingen stattdessen Carlos, der Cousin meines Schwagers, und ein weiterer Herr aus Lamas. Sie verdienten nicht so viel, wie sie erwartet hatten, und wohnten in einem Haus, das sie sich mit anderen Arbeitern aus anderen Ländern teilten und das regelmäßig von einer älteren Dame kontrolliert wurde, um sicherzustellen, dass sich in der Küche keine Berge von Töpfen stapelten. Da der Lebensstil und das, was sie verdienten, nicht ihren Erwartungen entsprachen, arbeiteten sie dort nur eine Saison lang.
+1993 vermittelte mein Vater meinen Schwägern eine Stelle bei einer Gartenbaufirma unweit von hier; sie nahmen das Angebot jedoch nicht an, und da bereits alles organisiert war und zwei Arbeiter erwartet wurden, gingen stattdessen Carlos, der Cousin meines Schwagers, und ein weiterer Herr aus Lamas. Sie verdienten nicht so viel, wie sie erwartet hatten, und wohnten in einem Haus, das sie sich mit anderen Arbeitern aus anderen Ländern teilten und das regelmäßig von einer älteren Dame kontrolliert wurde, um sicherzustellen, dass sich in der Küche keine Berge von Töpfen stapelten. [🇩🇪 Verhalten und Vertrauen](https://github.com/GomesDeSa-JA/X-Projekte/blob/main/Outros-Temas/Behaviour-and-Trust.md)
+
+Da der Lebensstil und das, was sie verdienten, nicht ihren Erwartungen entsprachen, arbeiteten sie dort nur eine Saison lang.
 
 
 ![](Muenster-Roxelerstr340.webp)

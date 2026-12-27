@@ -16,7 +16,6 @@
 ![](media-0/20220505-07_Braga_Rossio-da-Se.webp)
 Googlemaps-Foto **↑**
 ![](media-0/20220506-215540.webp)
-
 ### Braga
 
 - 🇬🇧 I looked for a quiet spot, sat down on a stone at the corner of St Mary’s Cathedral, waited and let the moment unfold – there was nothing else; it was a lovely and surprising moment that I could never have planned.
