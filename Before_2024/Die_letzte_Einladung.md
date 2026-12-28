@@ -10,7 +10,7 @@
 <details>
 <summary>✰</summary>
 
-![](media-00/20220330_O-último-dia_Nico_e_Melanie_Catrina-Hotel-Disentis.webp)
+![](media-00/20220330_O-ultimo-dia_Nico_e_Melanie_Catrina-Hotel-Disentis.webp)
 </details>
 
 Melanie trank einen Espresso, Nico ein 3-dl-Glas Panaché und ich ebenfalls ein 3-dl-Glas Panaché sowie einen Espresso.
@@ -199,7 +199,7 @@ Dabei würde ich vier Aspekte auseinanderhalten:
 <details>
 <summary>✰</summary>
 
-![](media-00/20220330_O-último-dia_Nico_e_Melanie_Catrina-Hotel-Disentis.webp)
+![](media-00/20220330_O-ultimo-dia_Nico_e_Melanie_Catrina-Hotel-Disentis.webp)
 </details>
 
 A Melanie bebeu um café expresso, o Nico um copo de Panaché de 3 dl e eu também um copo de Panaché de 3 dl, além de um café expresso.
@@ -283,7 +283,7 @@ Será o dinheiro que se ganha, o carro que se conduz e as coisas que se podem co
 <details>
 <summary>✰</summary>
 
-![](media-00/20220330_O-último-dia_Nico_e_Melanie_Catrina-Hotel-Disentis.webp)
+![](media-00/20220330_O-ultimo-dia_Nico_e_Melanie_Catrina-Hotel-Disentis.webp)
 </details>
 
 Melanie tomó un espresso, Nico un vaso de Panaché de 3 dl y yo también un vaso de Panaché de 3 dl, además de un espresso.
@@ -359,7 +359,7 @@ Quizá parte de la respuesta esté en que las personas tienen prioridades difere
 <details>
 <summary>✰</summary>
 
-![](media-00/20220330_O-último-dia_Nico_e_Melanie_Catrina-Hotel-Disentis.webp)
+![](media-00/20220330_O-ultimo-dia_Nico_e_Melanie_Catrina-Hotel-Disentis.webp)
 </details>
 
 Melanie had an espresso, Nico had a 300 ml glass of Panaché, and I also had a 300 ml glass of Panaché as well as an espresso.
