@@ -206,7 +206,7 @@ A Melanie bebeu um café expresso, o Nico um copo de Panaché de 3 dl e eu tamb�
 
 Os funcionários do Catriana Resort pagam apenas 50% do preço normal das bebidas não alcoólicas. Este desconto permite-lhes conviver e tomar alguma coisa juntos sem terem de pedir um empréstimo ao banco. No entanto, as bebidas alcoólicas não beneficiam de qualquer comparticipação. Afinal, na manhã seguinte, temos de estar bem-dispostos e em boas condições para enfrentar mais um agradável dia de trabalho.
 
-*Imaginem que se aproxima uma tempestade de neve e que têm de se levantar às quatro ou cinco da manhã para desobstruir os caminhos destinados aos hóspedes. E, para piorar a situação, na noite anterior beberam demasiado e estão de ressaca.*
+***Imaginem que se aproxima uma tempestade de neve e que têm de se levantar às quatro ou cinco da manhã para desobstruir os caminhos destinados aos hóspedes. E, para piorar a situação, na noite anterior beberam demasiado e estão de ressaca.***
 
 ---
 
@@ -290,7 +290,7 @@ Melanie tomó un espresso, Nico un vaso de Panaché de 3 dl y yo también un vas
 
 Los empleados del Catriana Resort solo pagan el 50 % del precio habitual de las bebidas sin alcohol. Este descuento les permite reunirse y tomar algo juntos sin tener que pedir un préstamo al banco. Sin embargo, las bebidas alcohólicas no están subvencionadas. Al fin y al cabo, a la mañana siguiente tenemos que estar de buen humor y en buenas condiciones para afrontar otra agradable jornada de trabajo.
 
-*Imaginad que se acerca una tormenta de nieve y tenéis que levantaros a las cuatro o cinco de la mañana para despejar los caminos destinados a los huéspedes. Y, para colmo, la noche anterior os habéis tomado unas copas de más y tenéis resaca.*
+***Imaginad que se acerca una tormenta de nieve y tenéis que levantaros a las cuatro o cinco de la mañana para despejar los caminos destinados a los huéspedes. Y, para colmo, la noche anterior os habéis tomado unas copas de más y tenéis resaca.***
 
 ---
 
@@ -366,7 +366,9 @@ Melanie had an espresso, Nico had a 300 ml glass of Panaché, and I also had a 3
 
 Employees at the Catriana Resort pay only 50% of the regular price for non-alcoholic drinks. This discount allows them to get together for a drink without having to take out a bank loan. Alcoholic drinks, however, are not subsidised. After all, we need to be in good spirits and feeling fit the following morning so that we can enjoy another pleasant day at work.
 
-Just imagine a snowstorm approaching and having to get up at four or five in the morning to clear the paths for the guests – all after having had a few too many drinks the previous evening and waking up with a hangover.
+***Just imagine a snowstorm approaching and having to get up at four or five in the morning to clear the paths for the guests – all after having had a few too many drinks the previous evening and waking up with a hangover.***
+
+---
 
 The regular price of this bill would have been **16.80 Swiss francs**.
 
@@ -428,7 +430,7 @@ Is it the money you earn, the car you drive and the things you can afford? Or is
 
 [Top](#Top)
 
-↪ [Sabugueiro](20220518-20_Sabugueiro.md)
+↪ [Sabugueiro](../202205-202206_O-processo/20220518-20_Sabugueiro.md)
 
 ↪ [Index](../Index.md)
 

@@ -50,7 +50,7 @@ Eine Woche später erlitt meine Nichte  auf einem Bauernhof in Münster einen sc
 <details>
 <summary>LWM</summary>
 
-![](19930422_Carta-do-LVM-Seguro.jpg)
+![](Before_2000/media01/19930422_Carta-do-LVM-Seguro.jpg)
 
 #### **🇩🇪 Deutsche Fassung**
 
@@ -215,7 +215,7 @@ Na Alemanha: Nós – a minha irmã F., o meu irmão A., a minha sobrinha M. e u
 <details>
 <summary>LWM</summary>
 
-![](19930422_Carta-do-LVM-Seguro.jpg)
+![](Before_2000/media01/19930422_Carta-do-LVM-Seguro.jpg)
 
 **🇵🇹 Versão traduzida:**
 
@@ -329,7 +329,7 @@ Al cabo de aproximadamente un mes, mi hermana dijo que quería regresar a Portug
 <details>
 <summary>✰</summary>
 
-![](19930422_Carta-do-LVM-Seguro.jpg)
+![](Before_2000/media01/19930422_Carta-do-LVM-Seguro.jpg)
 
 **🇪🇸 Versión traducida:**
 
@@ -450,7 +450,7 @@ During that time, I constantly had to commute back and forth between Wuppertal a
 <details>
 <summary>LWM</summary>
 
-![](19930422_Carta-do-LVM-Seguro.jpg)
+![](Before_2000/media01/19930422_Carta-do-LVM-Seguro.jpg)
 
 **🇬🇧 Translation:**
 
