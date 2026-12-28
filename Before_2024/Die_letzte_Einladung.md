@@ -134,7 +134,12 @@ Ich würde drei Ebenen deiner Beobachtung unterscheiden:
     
 - **Die soziale Ebene:** In Portugal ist das gegenseitige Einladen auf eine Runde Bier oder Kaffee häufig Teil des gesellschaftlichen Miteinanders. Deine Beobachtung in Sedrun zeigt eine andere Form des gemeinsamen Ausgehens.
     
-- **Die arbeitskulturelle Ebene:** Die Länge der Mittagspause und die Möglichkeit, vor der Arbeit noch einen Kaffee zu trinken, sagen auch etwas über den jeweiligen Tagesrhythmus und die Organisation der Arbeit aus.
+- **Die arbeitskulturelle Ebene:** Die Länge der Mittagspause und die Möglichkeit, vor der Arbeit noch einen Kaffee zu trinken, sagen auch etwas über den **jeweiligen Tagesrhythmus und die Organisation der Arbeit aus.**
+
+**Die Ebene der Unternehmenskultur:** Die Dauer der Mittagspause und die Möglichkeit, vor Arbeitsbeginn einen Kaffee zu trinken, sagen ebenfalls etwas über den **Tagesrhythmus und die Arbeitsorganisation** aus.
+
+***Ein gut formulierter Satz der KI, der jedoch nicht alles aussagt. Wie oft stehe ich in der langen Schlange an der Supermarktkasse und sehe, wie eine Mitarbeiterin ihren Kollegen zu verstehen gibt, dass sie, wenn möglich, ihre Schicht übernehmen sollen, weil sie auch andere wichtige Kleinigkeiten im Leben zu erledigen hat, und verschiebt dies schließlich auf später.*** 
+
 
 ---
 
@@ -237,7 +242,15 @@ Já nos anos noventa fazia contas sobre estas diferenças. Sobretudo durante a c
 
 O nosso ritmo de trabalho, pelo contrário, é muitas vezes diferente. No meu caso, a pausa para almoço era de apenas 30 minutos e, em vez de uma refeição demorada, como normalmente apenas uma sandes.
 
-**Não se trata apenas dos custos do café, da cerveja ou da comida. Trata-se também da forma como as pessoas podem organizar o seu tempo livre, do significado que tem o facto de comerem e beberem em conjunto e das possibilidades que existem para isso no âmbito da respetiva cultura social.**
+*Não se trata apenas dos custos do café, da cerveja ou da comida. Trata-se também da forma como as pessoas podem organizar o seu tempo livre, do significado que tem o facto de comerem e beberem em conjunto e das possibilidades que existem para isso no âmbito da respetiva cultura social.* 
+
+----
+
+> ##### IA: 
+**O nível da cultura empresarial:** A duração da pausa para o almoço e a possibilidade de tomar um café antes de começar a trabalhar também dizem algo sobre o **ritmo diário e a organização do trabalho**.
+
+> ##### Eu:
+**Uma frase bem formulada pela IA, mas que não diz nada. Quantas vezes fico na longa fila da caixa do supermercado e vejo uma funcionária a dar a entender aos seus colegas que, se possível, devem assumir o seu turno, porque ela também tem outras pequenas coisas importantes para tratar na vida, e acaba por adiar isso para mais tarde. 
 
 ---
 
