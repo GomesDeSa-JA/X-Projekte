@@ -67,11 +67,16 @@
 	-  Los hombres buenos
 	-  Die guten Männer
 	-  The Good Men
-- 
+
+
+-  [As  Cegonhas ou as Picotas](Before_1980/Cegonhas_ou_Picotas.md)
+
 -  [Coimbra  – Santa Clara – ](Before_1990/19880303_Coimbra_Santa-Clara.md)
 - 
--  [As  Cegonhas ou as Picotas](Before_1980/Cegonhas_ou_Picotas.md)
-- 
+- [O último convite](Before_2024/Die_letzte_Einladung.md)
+	- Die letzte Einladung
+	- La última invitación
+	- The Last Invitation
 
 ---
 #### Os_Caminhos
@@ -103,11 +108,6 @@
 - ↪ [Camino Inglés ](../08_Camino-Inglés_2025/Camino-Ingles_Etapas.md)
 
 </details>
-
----
--  
--  
--  
 
 ---
 #### D

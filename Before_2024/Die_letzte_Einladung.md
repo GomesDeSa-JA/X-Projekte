@@ -1,7 +1,7 @@
  - [Index](../Index.md)
 ##### Top
 
-### **🇩🇪Die letzte Einladung**
+### **🇩🇪 Die letzte Einladung**
 > 30 März 2022
 
 <details>
@@ -19,11 +19,7 @@ Die Mitarbeiter des Catriana Resorts bezahlen für alkoholfreie Getränke nur 50
 
 Stellt euch einmal vor, ein Schneesturm zieht auf und ihr müsst bereits um vier oder fünf Uhr morgens aufstehen, um den Gästen den Weg freizuräumen – und am Abend zuvor habt ihr euch einen ordentlichen Kater eingefangen.
 
-**„Zwischen ständiger Verfügbarkeit und literarischen Träumen – zwei unterschiedliche Wirklichkeiten“**.
-
----
-
-Der reguläre Preis für diese Rechnung hätte sich auf **16,80 Schweizer Franken** belaufen.
+- Der reguläre Preis für diese Rechnung hätte sich auf **16,80 Schweizer Franken** belaufen.
 
 Ich habe jedoch nur **12,60 Franken** bezahlt. Ohne den Mitarbeiterrabatt hätte die gesamte Rechnung also 16,80 Franken betragen.
 
@@ -139,6 +135,8 @@ Ich würde drei Ebenen deiner Beobachtung unterscheiden:
 - **Die soziale Ebene:** In Portugal ist das gegenseitige Einladen auf eine Runde Bier oder Kaffee häufig Teil des gesellschaftlichen Miteinanders. Deine Beobachtung in Sedrun zeigt eine andere Form des gemeinsamen Ausgehens.
     
 - **Die arbeitskulturelle Ebene:** Die Länge der Mittagspause und die Möglichkeit, vor der Arbeit noch einen Kaffee zu trinken, sagen auch etwas über den jeweiligen Tagesrhythmus und die Organisation der Arbeit aus.
+
+---
 
 </details>
 
@@ -416,6 +414,8 @@ Is it the money you earn, the car you drive and the things you can afford? Or is
 ### ➢
 
 [Top](#Top)
+
+↪ [Sabugueiro](20220518-20_Sabugueiro.md)
 
 ↪ [Index](../Index.md)
 
