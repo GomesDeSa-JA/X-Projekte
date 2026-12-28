@@ -12,15 +12,15 @@
 
 ----
 
- - [September 1989–März 1990](#Sp1989–Mz1990)
+ - [September 1989–März 1990](#Sp1989_Mz1990)
 
--  [März 1990 ̣– Mai 1992](#Mz1990–M1992)
+-  [März 1990 ̣– Mai 1992](#Mz1990_M1992)
 
--  [1992 – 1994 ](#1992–1994)
+-  [1992 – 1994 ](#1992_1994)
 
--  [1994 – 1997 ](#1994–1997)
+-  [1994 – 1997 ](#1994_1997)
 
--  [1997 – 2011 ](#1997–2011)
+-  [1997 – 2011 ](#1997_2011)
 
 - [Der Weg war das Beste](#Der-Weg_war_das-Beste)
 
@@ -31,7 +31,7 @@
 - [The journey was the best part](#The-journey_was_the-best-part)
 
 ---
-#### Sp1989–Mz1990
+#### Sp1989_Mz1990
 
 - **🇩🇪 Wohnort → Arbeitsort:**  Zu Fuß (5 Minuten)
 - **🇬🇧 Residence → Work:**  On foot (5 minutes)
@@ -39,7 +39,7 @@
  - **🇪🇸 Residencia → Trabajo:**   A pie (5 minutos)
 
 ---
-#### Mz1990–M1992 
+#### Mz1990_M1992 
 
 -  🇩🇪 **Wohnort → Arbeitsort:**   Zu Fuß (18 Minuten) → S8 (18 Minuten) → Zu Fuß (18 – 22 Minutes ) 
 - **🇬🇧 Residence → Work:**  On foot (18 minutes) → S8 (18 minutes) → On foot (18–22 minutes)
@@ -48,7 +48,7 @@
 
 ---
 
-#### 1992–1994 
+#### 1992_1994 
 
 -  🇩🇪 **Wohnort → Arbeitsort:**  Zu Fuß (ca. 8 Minuten) → S8 (20 Minuten) → Zu Fuß (18–22 Minuten)
 - **Residence → Work:** On foot (ca. 8 minutes) → S8 (20 minutes) → On foot (18–22 minutes)
@@ -60,7 +60,7 @@
 [Top](#Top)
 ### **Arbeitsweg und Zeit**
 
-#### **1994–1997**
+#### **1994_1997**
 
 - Von Wuppertal-Langerfeld, Pommernstraße, nach Wuppertal-Vohwinkel, Vohwinkeler Straße 268.
 
@@ -158,7 +158,7 @@ Perhaps it was through observing him that I began to realise that physical disco
 [Top](#Top)
 ### **🇵🇹 Percurso para o trabalho e horários**
 
-#### **1994–1997**
+#### **1994_1997**
 
 - De Wuppertal-Langerfeld, Pommernstraße, até Wuppertal-Vohwinkel, Vohwinkeler Straße 268.
 
@@ -207,7 +207,7 @@ Talvez tenha sido precisamente através desta observação que comecei a percebe
 [Top](#Top)
 ### **🇪🇸 Trayecto al trabajo y horarios**
 
-#### **1994–1997**
+#### **1994_1997**
 
 - Desde Wuppertal-Langerfeld, Pommernstraße, hasta Wuppertal-Vohwinkel, Vohwinkeler Straße 268.
 
@@ -312,13 +312,12 @@ An dieser kleinen Episode finde ich drei Dinge bemerkenswert:
 ---
 
 [Top](#Top)
-#### 1997–2011
+#### 1997_2012
 
 -  🇩🇪 **Wohnort → Arbeitsort:**  Zu Fuß (ca. 8 Minuten) → S8 (20 Minuten) → Zu Fuß (18–22 Minuten)
 - **Residence → Work:** On foot (ca. 8 minutes) → S8 (20 minutes) → On foot (18–22 minutes)
 - **Residência → Trabalho:** A pé (ca. 8 minutos) → S8 (20 minutos) → A pé (18–22 minutos)
 - **Residencia → Trabajo:**  A pie (ca. 8 minutos) → S8 (20 minutos) → A pie (18-22 minutos)
-
 
 ![](1996-2011-07h30-07h52-1_1558.webp)
 
@@ -335,7 +334,6 @@ An dieser kleinen Episode finde ich drei Dinge bemerkenswert:
 ![](1996-2011-07h30-07h52-7.webp)
 
 ![](1996-2011-07h52-entre-as-15h30e17h30_2012-05h50-ou-15h00e17h30ate-2021.webp)
-
 
 ---
 

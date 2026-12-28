@@ -25,13 +25,13 @@ Im Tarifgebiet Westfalen-Lippe (zuständig für das Münsterland) galten 1993 f�
 - Tariflicher Ecklohn (Facharbeiter): Für einen ausgebildeten Landwirt bzw. qualifizierten Landarbeiter (Lohngruppe 4) lag der tarifliche Stundenlohn 1993 bei rund 14,20 bis 14,80 DM brutto (der ungelernte Einstiegslohn in Lohngruppe 1 lag bei etwa 11,00 bis 11,50 DM).
 - Monatsverdienst (Brutto): Bei der damals in der Landwirtschaft üblichen tariflichen Wochenarbeitszeit von 40 bis 42 Stunden ergab das ein monatliches Grundgehalt von rund 2.450 bis 2.750 DM brutto (umgerechnet ca. 1.250 bis 1.405 €).
 
-**Das entsprach 1993 einem Nettogehalt von 1.825 DM in Nordrhein-Westfalen – was etwa 182.500 Escudos entsprach –, im Vergleich zu den 53.400 Escudos, die man in Viseu verdiente – wenn man dort überhaupt Arbeit fand.**
+**Das entsprach 1993 einem Nettogehalt von 1.600 DM (ca. 800 €)  in Nordrhein-Westfalen – was etwa 182,500 escudos (910 €) entsprach –, im Vergleich zu den 53,400 escudos(ca. 267 €) , die man in Viseu verdiente – wenn man dort überhaupt Arbeit fand.**
 
 #### 1993: Der lang ersehnte Tag
 
-Ich vermittelte meiner Schwester eine Stelle als ungelernte Arbeitskraft im Münsterland bei einem Landwirtsehepaar. Während der Probezeit wohnte sie bei ihnen im Haus und erhielt 2.400 DM pro Monat. Auf die Arbeitsbedingungen und -zeiten möchte ich nicht näher eingehen, doch es herrschte ein familiäres Umfeld. [20anos](Before_2000/20anos_Muito-mais-que-duas_Semanas_na_vida.md)
+Ich vermittelte meiner Schwester eine Stelle als ungelernte Arbeitskraft im Münsterland bei einem Landwirtsehepaar. Während der Probezeit wohnte sie bei ihnen im Haus und erhielt 2.400 DM (ca. 1200 €)  pro Monat. Auf die Arbeitsbedingungen und -zeiten möchte ich nicht näher eingehen, doch es herrschte ein familiäres Umfeld. [20anos](Before_2000/20anos_Muito-mais-que-duas_Semanas_na_vida.md)
 
-1993 verdiente ich selbst als gelernter Kommunikationselektroniker etwa 1.900 - 2000 DM netto. Die Nichte des Landwirts verdiente als gelernte Facharbeiterin 1.600 DM netto inklusive Verpflegung, und ich glaube, das Zimmer im Obergeschoss – neben den an Studenten vermieteten Zimmern – war darin bereits inbegriffen.
+1993 verdiente ich selbst als gelernter Kommunikationselektroniker etwa 1.900 - 2000 DM netto. Die Nichte des Landwirts verdiente als gelernte Facharbeiterin 1.600 DM (ca. 800 €) netto inklusive Verpflegung, und ich glaube, das Zimmer im Obergeschoss – neben den an Studenten vermieteten Zimmern – war darin bereits inbegriffen.
 
 Der Grund, warum ich für meine Schwester so viel Geld aushandeln konnte, lag darin, dass sie während dieser Probezeit ihre Krankenversicherung in Portugal bezahlte, in Deutschland kein Kindergeld bezog und hier keine weiteren Sozialabgaben leistete. 
 
@@ -45,7 +45,65 @@ In Portugal: Etwa zwei Jahre später, als ich in Portugal im Urlaub war, beklagt
 
 In Deutschland: Wir – meine Schwester F., mein Bruder A., meine Nichte M. und ein Freund – hatten am 3. April gegen 3:30 Uhr morgens auf der A1 bei Hagen einen Verkehrsunfall. Abgesehen von einer kleinen Schnittwunde an der Stirn meines Bruders, der zwei Tage zur Beobachtung im Krankenhaus in Hagen blieb, wurde niemand von uns verletzt – ebenso wenig wie die beiden polnischen Insassen des anderen Kleinwagens, mit dem wir zusammenstießen und der sich zweimal überschlug. Es entstand lediglich Sachschaden.
 
-Eine Woche später erlitt meine Nichte auf einem Bauernhof in Münster einen schweren Unfall, bei dem zunächst befürchtet wurde, sie könne eine dauerhafte Behinderung davontragen. Dank der schnellen Reaktion und der hervorragenden modernen Kliniken in Münster ging jedoch alles gut aus. Als die Versicherung des Landwirts erfuhr, dass keine Ansprüche auf Invaliditätsrente geltend gemacht wurden, übernahm sie die Krankenhauskosten ohne weitere Fragen.
+Eine Woche später erlitt meine Nichte  auf einem Bauernhof in Münster einen schweren Unfall, bei dem zunächst befürchtet wurde, sie könne eine dauerhafte Behinderung davontragen. Dank der schnellen Reaktion und der hervorragenden modernen Kliniken in Münster ging jedoch alles gut aus. Als die Versicherung des Landwirts erfuhr, dass keine Ansprüche auf Invaliditätsrente geltend gemacht wurden, übernahm sie die Krankenhauskosten ohne weitere Fragen.
+
+<details>
+<summary>LWM</summary>
+
+![](19930422_Carta-do-LVM-Seguro.jpg)
+
+#### **🇩🇪 Deutsche Fassung**
+
+> Vorsorglich möchten wir darauf hinweisen, dass gemäß den Versicherungsbedingungen Ansprüche ohne Genehmigung des Versicherers weder anerkannt noch befriedigt werden dürfen.
+
+#### **Bedeutung und Erklärung auf Deutsch**
+
+Der Satz bedeutet:
+
+Eine versicherte Person darf nicht eigenständig entscheiden, einen gegen sie erhobenen Anspruch anzuerkennen oder eine entsprechende Forderung zu bezahlen, ohne vorher die Zustimmung ihrer Versicherung einzuholen.
+
+Das betrifft beispielsweise folgende Situationen:
+
+- Jemand fordert Schadenersatz von einer versicherten Person.
+    
+- Die versicherte Person erklärt eigenständig, dass sie für den Schaden verantwortlich ist.
+    
+- Sie verspricht, den Schaden zu bezahlen, oder begleicht die Forderung bereits.
+    
+- Die Versicherung hat dem vorher nicht zugestimmt.    
+
+**Warum gibt es diese Regelung?**
+
+Die Versicherung möchte selbst prüfen, ob der geltend gemachte Anspruch berechtigt ist, ob tatsächlich eine Haftung besteht und in welcher Höhe sie gegebenenfalls zahlen muss.
+
+Eine eigenmächtige Anerkennung oder Zahlung könnte die Position der Versicherung beeinträchtigen.
+
+Wichtig: Das bedeutet nicht automatisch, dass der Versicherte einen berechtigten Schadenersatzanspruch ignorieren darf. Vielmehr soll er die Forderung an seine Versicherung weiterleiten und deren Entscheidung abwarten.
+
+Zwei wichtige Begriffe aus dem ursprünglichen Satz**
+
+|Begriff|Bedeutung|
+|---|---|
+|**Ansprüche anerkennen**|Zugeben, dass eine Forderung oder eine Verpflichtung berechtigt ist.|
+|**Ansprüche befriedigen**|Eine Forderung erfüllen, beispielsweise durch Zahlung einer Entschädigung.|
+|**Versicherer**|Das Versicherungsunternehmen.|
+|**Gemäß den Versicherungsbedingungen**|Entsprechend den vertraglich vereinbarten Regeln.|
+|**Vorsorglich**|Um Missverständnisse oder mögliche Nachteile von vornherein zu vermeiden.|
+
+**Eine sprachliche Besonderheit:**
+
+Die Formulierung „Ansprüche anerkennen oder befriedigen“ ist eine typische juristische Ausdrucksweise. Sie unterscheidet zwischen zwei Handlungen:
+
+1. Einer Forderung rechtlich oder tatsächlich zustimmen.
+    
+2. Einer solchen Forderung anschließend nachkommen.
+    
+
+Das ist nicht dasselbe.
+
+**Mein Fazit:** Die Versicherung möchte verhindern, dass der Versicherungsnehmer durch eigenmächtige Zusagen oder Zahlungen Entscheidungen trifft, die möglicherweise finanzielle oder rechtliche Folgen für den Versicherer haben. Es handelt sich also um eine Schutzregelung zugunsten der Versicherung, die gleichzeitig auch die Interessen des Versicherten koordinieren soll.
+
+</details>
 
 In dieser Zeit musste ich ständig zwischen Wuppertal sowie den Krankenhäusern in Münster und Roxel hin- und herpendeln und dafür immer wieder um Freistellung bitten. Mein Vorgesetzter, Herr Schr., sagte mir, ich könne nicht ständig freinehmen, schließlich sei ich nicht der Einzige in der Familie, der sich um Probleme kümmern könne. Tatsächlich sprach jedoch niemand aus meiner Familie Deutsch, sodass ich der Einzige war, der all das regeln konnte.
 
@@ -54,7 +112,7 @@ Nachdem alle gesundheitlichen Probleme überstanden waren, ging ich zu meiner Ba
 In Portugal schienen die Banken selbst zehn Jahre später noch keine solche Haushaltsprüfung vorzunehmen: Als mein Vater nicht für einen Renovierungskredit meiner mittleren Schwester bürgte, wandelte die Bank diesen Kredit über 35.000 Euro in einen teuren Verbraucherkredit um – am Ende hatte sie über 70.000 Euro Schulden.
 
 
-- Was meine ältere Schwester, viele Portugiesen und viele andere Migranten betrifft, so betrachten sie die Dinge oft auf eine einfache, verträumte Weise: Weil sie als Ungelernte 2.400 DM verdiente, gingen sie davon aus, dass jede Fachkraft in Deutschland automatisch 5.000 DM verdient – Punkt, ohne jedes „Wenn“ und „Aber“.
+- Was meine ältere Schwester, viele Portugiesen und viele andere Migranten betrifft, so betrachten sie die Dinge oft auf eine einfache, verträumte Weise: Weil sie als Ungelernte 2.400 DM (ca. 1200 €) verdiente, gingen sie davon aus, dass jede Fachkraft in Deutschland automatisch 5.000 DM (ca. 2500 €) verdient – Punkt, ohne jedes „Wenn“ und „Aber“.
 
 ---
 
@@ -134,13 +192,13 @@ Na área de negociação coletiva de Westfalen-Lippe (responsável pela região 
 - Salário-base convencional (trabalhador qualificado): Para um agricultor com formação ou trabalhador agrícola qualificado (grupo salarial 4), o salário-hora convencional em 1993 situava-se entre 14,20 e 14,80 DM brutos (o salário inicial para não qualificados, no grupo 1, rondava os 11,00 a 11,50 DM).
 - Rendimento mensal (bruto): Com o horário semanal habitual na agricultura à época (40 a 42 horas), isso correspondia a um salário-base mensal de cerca de 2.450 a 2.750 DM brutos (aproximadamente 1.250 a 1.405 €).
 
-**Isto correspondia, em 1993, a um salário líquido de 1.825 DM na Renânia do Norte-Vestfália – o que equivalia a cerca de 182.500 escudos –, em comparação com os 53.400 escudos que se ganhavam em Viseu – quando sequer se conseguia trabalho.**
+**Isto correspondia, em 1993, a um salário líquido de 1.600 DM (ca. 800 €)  na Renânia do Norte-Vestfália – o que equivalia a cerca de 182,500 escudos (910 €) –, em comparação com os 53,400 escudos(ca. 267 €)  que se ganhavam em Viseu – quando sequer se conseguia trabalho.**
 
 #### 1993: O dia tão ansiado
 
-Consegui colocar a minha irmã como trabalhadora não qualificada em Münsterland, junto de um casal de agricultores. Durante o período experimental, ela viveu na casa deles e recebia 2.400 DM por mês. Não vou entrar em detalhes sobre as condições e horários de trabalho, mas havia um ambiente familiar.  [20anos](Before_2000/20anos_Muito-mais-que-duas_Semanas_na_vida.md)
+Consegui colocar a minha irmã como trabalhadora não qualificada em Münsterland, junto de um casal de agricultores. Durante o período experimental, ela viveu na casa deles e recebia 2.400 DM (ca. 1200 €) por mês. Não vou entrar em detalhes sobre as condições e horários de trabalho, mas havia um ambiente familiar.  [20anos](Before_2000/20anos_Muito-mais-que-duas_Semanas_na_vida.md)
 
-Em 1993, eu próprio, como técnico formado em eletrónica de comunicações, ganhava cerca de 1.900 - 2000 DM líquidos. A sobrinha do agricultor, como trabalhadora qualificada, ganhava 1.600 DM líquidos com alimentação incluída, e creio que o quarto no andar de cima – ao lado dos quartos alugados a estudantes – também já estava incluído.
+Em 1993, eu próprio, como técnico formado em eletrónica de comunicações, ganhava cerca de 1.900 - 2000 DM líquidos. A sobrinha do agricultor, como trabalhadora qualificada, ganhava 1.600 DM (ca. 800 €) líquidos com alimentação incluída, e creio que o quarto no andar de cima – ao lado dos quartos alugados a estudantes – também já estava incluído.
 
 A razão pela qual consegui negociar tanto dinheiro para a minha irmã foi o facto de, durante esse período experimental, ela pagar o seu seguro de saúde em Portugal, não receber abono de família na Alemanha e não descontar outras contribuições sociais aqui. 
 
@@ -154,6 +212,26 @@ Em Portugal: Cerca de dois anos mais tarde, quando eu estava de férias em Portu
 
 Na Alemanha: Nós – a minha irmã F., o meu irmão A., a minha sobrinha M. e um amigo – tivemos um acidente de viação no dia 3 de abril de 1993 , por volta das 3h30 da madrugada, na autoestrada A1 perto de Hagen. Além de um pequeno corte na testa do meu irmão, que ficou dois dias em observação no hospital de Hagen, nenhum de nós ficou ferido – tal como os dois ocupantes polacos do outro automóvel ligeiro com que colidimos e que capotou duas vezes. Houve apenas danos materiais.
 
+<details>
+<summary>LWM</summary>
+
+![](19930422_Carta-do-LVM-Seguro.jpg)
+
+**🇵🇹 Versão traduzida:**
+
+> Por precaução, gostaríamos de salientar que, de acordo com as condições do seguro, nenhuma reclamação ou pretensão poderá ser reconhecida ou satisfeita sem a autorização da seguradora.
+
+**Explicação:**
+
+Esta cláusula significa que a pessoa segurada não pode reconhecer por iniciativa própria uma responsabilidade perante terceiros, nem aceitar ou pagar uma indemnização, sem autorização prévia da companhia de seguros.
+
+A seguradora pretende analisar primeiro a situação, verificar se existe efetivamente responsabilidade e determinar se há lugar ao pagamento de uma indemnização.
+
+Por outras palavras, o segurado deve comunicar a reclamação à seguradora e aguardar as respetivas instruções.
+
+
+</details>
+
  Uma semana depois, a minha sobrinha sofreu um acidente grave na quinta em Münster; inicialmente, temeu-se que ficasse com uma incapacidade permanente. Contudo, graças à rápida intervenção e aos  excelentes Médicos e clínicas modernas de Münster, tudo correu bem. Quando a seguradora do agricultor soube que não tinham sido apresentados pedidos de pensão por invalidez, assumiu as despesas hospitalares sem fazer mais perguntas.
 
 Nessa altura, tive de andar constantemente de um lado para o outro entre Wuppertal e os hospitais de Münster e Roxel, pedindo repetidamente dispensa do trabalho. O meu chefe, o Sr. Schr., disse-me que eu não podia pedir dispensa a toda a hora, pois não era o único na família a poder tratar dos problemas. Na verdade, porém, ninguém na minha família falava alemão, pelo que eu era o único que conseguia resolver tudo aquilo.
@@ -162,7 +240,7 @@ Depois de resolvidos todos os problemas de saúde, fui ao meu banco pedir um emp
 
 Em Portugal, mesmo dez anos depois, os bancos pareciam ainda não fazer esse tipo de avaliação: como o meu pai não foi fiador de um crédito para obras na casa da minha irmã do meio, **o banco converteu esse empréstimo de 35.000 euros num crédito ao consumo – e, no final, ela ficou com uma dívida superior a 70.000 euros.**
 
-- Quanto à minha irmã mais velha, a muitos portugueses e a muitos outros imigrantes em Portugal, veem as coisas de uma forma simples e sonhadora: como ela ganhou 2.400 DM sem qualificação, achavam que qualquer profissional qualificado na Alemanha ganhava automaticamente 5.000 DM – ponto final, sem «mas» nem «poréns».
+- Quanto à minha irmã mais velha, a muitos portugueses e a muitos outros imigrantes em Portugal, veem as coisas de uma forma simples e sonhadora: como ela ganhou 2.400 DM (ca. 1200 €) sem qualificação, achavam que qualquer profissional qualificado na Alemanha ganhava automaticamente 5.000 DM (ca. 2500 €) – ponto final, sem «mas» nem «poréns».
 
 ---
 
@@ -230,13 +308,13 @@ Tampoco les resultó fácil adaptarse a la nueva cultura de vida. Además, los s
 En el área de convenio colectivo de Westfalia-Lippe (competente para la región de Münsterland), regían en 1993 los siguientes datos de referencia para la agricultura y la silvicultura:
 - Salario base de convenio (trabajador cualificado): Para un agricultor con formación o trabajador agrícola cualificado (grupo salarial 4), el salario por hora de convenio en 1993 se situaba en torno a los 14,20 a 14,80 DM brutos (el salario inicial para no cualificados, en el grupo 1, rondaba los 11,00 a 11,50 DM).
 - Ingresos mensuales (brutos): Con la jornada semanal habitual en la agricultura en aquella época (de 40 a 42 horas), esto daba como resultado un sueldo base mensual de unos 2.450 a 2.750 DM brutos (al cambio, aprox. de 1.250 a 1.405 €).
-Esto equivalía en 1993 a un sueldo neto de 1.825 DM en Renania del Norte-Westfalia – lo que correspondía a unos 182.500 escudos –, frente a los 53.400 escudos que se ganaban en Viseu, cuando siquiera se encontraba trabajo.
+Esto equivalía en 1993 a un sueldo neto de 1.600 DM (ca. 800 €)  en Renania del Norte-Westfalia – lo que correspondía a unos 182,500 escudos (910 €) –, frente a los 53,400 escudos(ca. 267 €)  que se ganaban en Viseu, cuando siquiera se encontraba trabajo.
 
 #### 1993: El día tan esperado
 
-Conseguí colocar a mi hermana como trabajadora no cualificada en Münsterland, con un matrimonio de agricultores. Durante el periodo de prueba vivió en su casa y cobraba 2.400 DM al mes. No entraré en detalles sobre las condiciones y los horarios de trabajo, pero reinaba un ambiente familiar. [20anos](Before_2000/20anos_Muito-mais-que-duas_Semanas_na_vida.md)
+Conseguí colocar a mi hermana como trabajadora no cualificada en Münsterland, con un matrimonio de agricultores. Durante el periodo de prueba vivió en su casa y cobraba 2.400 DM (ca. 1200 €) al mes. No entraré en detalles sobre las condiciones y los horarios de trabajo, pero reinaba un ambiente familiar. [20anos](Before_2000/20anos_Muito-mais-que-duas_Semanas_na_vida.md)
 
-En 1993, yo mismo ganaba como técnico titulado en electrónica de comunicaciones unos 1.900 - 2000 DM netos. La sobrina del agricultor ganaba como trabajadora cualificada 1.600 DM netos con manutención incluida, y creo que la habitación en el piso superior – junto a las habitaciones alquiladas a estudiantes – también estaba ya incluida.
+En 1993, yo mismo ganaba como técnico titulado en electrónica de comunicaciones unos 1.900 - 2000 DM netos. La sobrina del agricultor ganaba como trabajadora cualificada 1.600 DM (ca. 800 €) netos con manutención incluida, y creo que la habitación en el piso superior – junto a las habitaciones alquiladas a estudiantes – también estaba ya incluida.
 
 El motivo por el que pude conseguir tanto dinero para mi hermana fue que, durante ese periodo de prueba, ella pagaba su seguro médico en Portugal, no percibía prestaciones por hijos en Alemania y no cotizaba aquí por otros conceptos sociales. Si se hubiera llegado a firmar un contrato regular, el sueldo neto habría sido muy distinto.
 
@@ -248,6 +326,25 @@ Al cabo de aproximadamente un mes, mi hermana dijo que quería regresar a Portug
 
 **En Alemania:** Nosotros – mi hermana F., mi hermano A., mi sobrina M. y un amigo – sufrimos un accidente de tráfico el 3 de abril, hacia las 3:30 de la madrugada, en la autopista A1 cerca de Hagen. Aparte de un pequeño corte en la frente de mi hermano, que permaneció dos días en observación en el hospital de Hagen, ninguno de nosotros resultó herido, como tampoco los dos ocupantes polacos del otro utilitario con el que chocamos y que dio dos vueltas de campana. Solo hubo daños materiales.
 
+<details>
+<summary>✰</summary>
+
+![](19930422_Carta-do-LVM-Seguro.jpg)
+
+**🇪🇸 Versión traducida:**
+
+> Por precaución, queremos señalar que, de conformidad con las condiciones del seguro, ninguna reclamación podrá ser reconocida ni satisfecha sin la autorización de la aseguradora.
+
+**Explicación:**
+
+Esta cláusula significa que la persona asegurada no puede reconocer por iniciativa propia una responsabilidad frente a terceros ni aceptar o pagar una indemnización sin la autorización previa de la compañía de seguros.
+
+La aseguradora quiere examinar primero el caso, comprobar si existe responsabilidad y determinar si corresponde pagar una indemnización.
+
+En otras palabras, el asegurado debe comunicar la reclamación a la aseguradora y esperar sus instrucciones.
+
+</details>
+
 Una semana después, mi sobrina sufrió un grave accidente en una granja de Münster; al principio se temió que pudiera quedarle una discapacidad permanente. Sin embargo, gracias a la rápida actuación y a las excelentes y modernas clínicas de Münster, todo salió bien. Cuando el seguro del agricultor supo que no se habían presentado reclamaciones de pensión por invalidez, asumió los gastos hospitalarios sin hacer más preguntas.
 
 Durante ese tiempo tuve que desplazarme constantemente entre Wuppertal y los hospitales de Münster y Roxel, pidiendo permiso en el trabajo una y otra vez. Mi jefe, el Sr. Schr., me dijo que no podía pedir permiso constantemente, ya que no era el único en la familia que podía ocuparse de los problemas. En realidad, sin embargo, nadie de mi familia hablaba alemán, de modo que yo era el único capaz de gestionar todo aquello.
@@ -256,7 +353,7 @@ Una vez superados todos los problemas de salud, acudí a mi banco y solicité un
 
 En Portugal, los bancos parecían no realizar todavía este tipo de evaluación ni siquiera diez años después: como mi padre no avaló un crédito para reformar la casa de mi hermana mediana, el banco convirtió aquel préstamo de 35.000 euros en un crédito al consumo, y al final acabó con una deuda de más de 70.000 euros.
 
-- En cuanto a mi hermana mayor, muchos portugueses y muchos otros extranjeros ven las cosas de una manera sencilla y soñadora: como ella ganó 2.400 DM siendo trabajadora no cualificada, daban por hecho que cualquier profesional cualificado en Alemania ganaba automáticamente 5.000 DM, punto, sin ningún «pero».
+- En cuanto a mi hermana mayor, muchos portugueses y muchos otros extranjeros ven las cosas de una manera sencilla y soñadora: como ella ganó 2.400 DM (ca. 1200 €) siendo trabajadora no cualificada, daban por hecho que cualquier profesional cualificado en Alemania ganaba automáticamente 5.000 DM (2500 €), punto, sin ningún «pero».
 
 ---
 
@@ -328,13 +425,13 @@ In the collective bargaining area of Westphalia-Lippe (covering the Münsterland
 - Standard Collective Hourly Wage (Skilled Worker): For a trained farmer or qualified agricultural worker (wage group 4), the collective hourly wage in 1993 was around 14.20 to 14.80 DM gross (the unskilled entry-level wage in wage group 1 was roughly 11.00 to 11.50 DM).
 - Monthly Gross Earnings: Based on the standard agricultural workweek of 40 to 42 hours at the time, this resulted in a monthly base salary of roughly 2,450 to 2,750 DM gross (equivalent to approx. €1,250 to €1,405).
 
-In 1993, this corresponded to a net salary of 1,825 DM in North Rhine-Westphalia – roughly equivalent to 182,500 escudos – compared to the 53,400 escudos one earned in Viseu – if one could find work at all.
+In 1993, this corresponded to a net salary of 1,600 DM (ca. 800€)  in North Rhine-Westphalia – roughly equivalent to 182,500 escudos (910 €) – compared to the 53,400 escudos(ca. 267 €)  one earned in Viseu – if one could find work at all.
 
 #### 1993: The long-awaited day
 
-I placed my sister as an unskilled worker in Münsterland with a farming couple. During her probationary period, she lived in their home and received 2,400 DM per month. I will not go into detail about the working conditions and hours, though the atmosphere was family-like.  [20anos](Before_2000/20anos_Muito-mais-que-duas_Semanas_na_vida.md)
+I placed my sister as an unskilled worker in Münsterland with a farming couple. During her probationary period, she lived in their home and received 2,400 DM (ca. 1200 €) per month. I will not go into detail about the working conditions and hours, though the atmosphere was family-like.  [20anos](Before_2000/20anos_Muito-mais-que-duas_Semanas_na_vida.md)
 
-In 1993, I myself earned about 1,900 - 2000 DM net as a trained communications electronics technician. The farmer’s niece earned 1,600 DM net as a skilled worker, including board, and I believe the upstairs room—next to the rooms rented out to students—was already included.
+In 1993, I myself earned about 1,900 - 2000 DM (950 - 1000€) net as a trained communications electronics technician. The farmer’s niece earned 1,600 DM (ca. 800 €) net as a skilled worker, including board, and I believe the upstairs room—next to the rooms rented out to students—was already included.
 
 The reason I was able to secure so much money for my sister was that during this probationary period, she paid her health insurance in Portugal, received no child benefits in Germany, and paid no other social security contributions here. Had a regular employment contract been signed, her net pay would have looked very different.
 
@@ -350,11 +447,30 @@ A week later, my niece suffered a serious accident on a farm in Münster, and at
 
 During that time, I constantly had to commute back and forth between Wuppertal and the hospitals in Münster and Roxel, repeatedly asking for time off work. My supervisor, Mr. Schr., told me I couldn't keep asking for time off, as I wasn't the only one in the family who could deal with problems. In reality, however, no one in my family spoke German, so I was the only one able to handle all of this.
 
+<details>
+<summary>LWM</summary>
+
+![](19930422_Carta-do-LVM-Seguro.jpg)
+
+**🇬🇧 Translation:**
+
+> As a precautionary measure, we would like to point out that, in accordance with the terms and conditions of the insurance policy, no claims may be admitted or settled without the insurer's authorisation.
+
+**Explanation:**
+
+This clause means that the insured person must not independently admit liability towards a third party or agree to pay compensation without first obtaining the insurer's approval.
+
+The insurance company wants to investigate the circumstances, determine whether the insured is legally liable and establish whether compensation is payable.
+
+In other words, the insured should forward any claim to the insurer and await its instructions before admitting liability or making any payment.
+
+</details>
+
 Once all the medical issues were resolved, I went to my bank and applied for a loan to cover the damage to the car, the higher insurance premium tier, and other expenses. I planned to pay it back within three years, but the bank clerk asked about all my income and expenses and told me I needed to leave myself enough money to live on. As a result, the loan was ultimately paid off over 4 to 4.5 years instead of the three I had planned. 
 
 In Portugal, banks still didn't seem to conduct such affordability checks even ten years later: when my father declined to act as guarantor for a home renovation loan for my middle sister, the bank converted that €35,000 loan into a high-interest consumer loan, and she ended up with over €70,000 in debt.
 
-***As for my older sister, many Portuguese people, and many other immigrants, they view things in a simple, dreamy way: because she earned 2,400 DM as an unskilled worker, they assumed every skilled worker in Germany automatically earned 5,000 DM—period, with no "ifs" or "buts."***
+***As for my older sister, many Portuguese people, and many other immigrants, they view things in a simple, dreamy way: because she earned 2,400 DM (ca. 1200 €) as an unskilled worker, they assumed every skilled worker in Germany automatically earned 5,000 DM—period, with no "ifs" or "buts."***
 
 ---
 
