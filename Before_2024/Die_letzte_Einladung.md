@@ -83,7 +83,7 @@ In der Schweiz sieht die Rechnung etwas anders aus. Ein Espresso kostet dort zwi
 
 Wer jeden Morgen in einer Bar einen Espresso trinkt, gibt für sieben Espressi pro Woche zwischen 21 und 30,80 Franken aus. Sieben Bier würden hingegen bereits 35 Franken kosten.
 
-Allerdings gibt es auch Menschen, die nur einmal pro Woche ausgehen und dann meistens in angenehmer Gesellschaft ein Bier trinken. Genau das habe ich in Sedrun erlebt, als ich wegen Vorstellungsgesprächen die Bahnhofsbar besuchte. Dort hatte sich eine Gruppe Portugiesen versammelt, um gemeinsam ein Bier zu trinken. Nachdem sie ihr Bier ausgetrunken hatten, verabschiedeten sich einige, und jeder bezahlte seine eigene Rechnung.
+Allerdings gibt es auch Menschen, die nur einmal pro Woche ausgehen und dann meistens in angenehmer Gesellschaft ein Bier trinken. Genau das ist mir in der Bahnhofsbar in Sedrun aufgefallen, als ich dort auf dem Weg zu einem Vorstellungsgespräch Halt machte. Dort hatte sich eine Gruppe Portugiesen versammelt, um gemeinsam ein Bier zu trinken. Nachdem sie ihr Bier ausgetrunken hatten, verabschiedeten sich einige, und jeder bezahlte seine eigene Rechnung.
 
 Es gab keinen Wettstreit darum, wer die nächste Runde bezahlt, wie man ihn in Portugal häufig beobachten kann: Der eine übernimmt die erste Runde, der nächste die zweite und so weiter.
 
@@ -234,7 +234,7 @@ Na Suíça, as contas são um pouco diferentes. Um café expresso custa entre 3 
 
 Quem tomar um café expresso todas as manhãs num café gastará entre 21 e 30,80 francos por semana, considerando sete cafés. Sete cervejas, por sua vez, custariam 35 francos.
 
-No entanto, também há pessoas que só saem uma vez por semana e que aproveitam a ocasião para beber uma cerveja em boa companhia. Foi precisamente isso que observei em Sedrun, quando me deslocava ao bar da estação para entrevistas de emprego. Ali encontrava-se um grupo de portugueses reunidos para beber uma cerveja. Depois de a beberem, alguns despediram-se e cada um pagou a sua própria conta.
+No entanto, também há pessoas que só saem uma vez por semana e que aproveitam a ocasião para beber uma cerveja em boa companhia. Foi exatamente isso que reparei no bar da estação de Sedrun, quando lá parei a caminho de uma entrevista de emprego. Ali encontrava-se um grupo de portugueses reunidos para beber uma cerveja. Depois de a beberem, alguns despediram-se e cada um pagou a sua própria conta.
 
 Não havia aquela espécie de competição para ver quem pagava a próxima rodada, como tantas vezes acontece em Portugal: um paga a primeira, outro paga a seguinte e assim sucessivamente.
 
@@ -318,7 +318,7 @@ En Suiza, las cuentas son algo diferentes. Un espresso cuesta entre 3 y 4,40 fra
 
 Quien tome un espresso cada mañana en un bar gastará entre 21 y 30,80 francos semanales por siete cafés. En cambio, siete cervezas costarían 35 francos.
 
-Sin embargo, también hay personas que solo salen una vez por semana y aprovechan la ocasión para disfrutar de una cerveza en buena compañía. Eso es precisamente lo que viví en Sedrun cuando acudía al bar de la estación para realizar entrevistas de trabajo. Allí se reunía un grupo de portugueses para tomar una cerveza juntos. Después de terminarla, algunos se despedían y cada uno pagaba su propia cuenta.
+Sin embargo, también hay personas que solo salen una vez por semana y aprovechan la ocasión para disfrutar de una cerveza en buena compañía. Eso fue precisamente lo que me llamó la atención en el bar de la estación de Sedrun, cuando paré allí de camino a una entrevista de trabajo. Allí se reunía un grupo de portugueses para tomar una cerveza juntos. Después de terminarla, algunos se despedían y cada uno pagaba su propia cuenta.
 
 No existía aquella especie de competición por ver quién pagaba la siguiente ronda, algo que se observa con frecuencia en Portugal: uno paga la primera, otro la siguiente y así sucesivamente.
 
@@ -392,7 +392,7 @@ In Switzerland, the figures are somewhat different. An espresso costs between 3 
 
 Someone who has an espresso at a café every morning would spend between 21 and 30.80 francs a week on seven coffees. Seven beers, on the other hand, would cost 35 francs.
 
-However, there are also people who only go out once a week, usually to enjoy a beer in good company. That is exactly what I experienced in Sedrun when I visited the railway station bar for job interviews. A group of Portuguese people had gathered there to enjoy a beer together. After finishing their drinks, some said their goodbyes, and everyone paid their own bill.
+However, there are also people who only go out once a week, usually to enjoy a beer in good company. That was exactly what I noticed at the bar in Sedrun station when I stopped there on my way to a job interview. A group of Portuguese people had gathered there to enjoy a beer together. After finishing their drinks, some said their goodbyes, and everyone paid their own bill.
 
 There was none of that competition over who would pay for the next round, which is often seen in Portugal: one person pays for the first round, another for the next, and so on.
 
