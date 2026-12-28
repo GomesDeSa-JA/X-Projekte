@@ -3,8 +3,6 @@
 ---
 ### 
 
-
-
 - Quanto ganhavam os trabalhadores da construção civil em Portugal, em maio de 1993?
 
 - Wie viel verdienten die Bauarbeiter in Portugal im Mai 1993?
@@ -16,11 +14,9 @@ Der gesetzliche Mindestlohn in Portugal lag im Mai 1993 bei **47.400 Escudos (ca
 
 - **Qualifikation und Zuschläge.** Facharbeiter wie Maurer (_Pedreiros_), Zimmerer oder Eisenflechter erhielten nach den damaligen Tarifverträgen höhere Grundlöhne sowie häufig steuerfreie Essenszuschüsse (_Subsídio de refeição_).
 
-
 E isso coincide com o que me lembro. Pois, em 1992, muitos trabalhadores do norte de Portugal foram para o Algarve para lá trabalhar e ganhavam entre 60 000 e 80 000 escudos, enquanto no interior do país ganhavam cerca de 40 000 escudos.
 
 47.400 Escudos (ca. 236,43 € bzw. etwa 470 DM).  Das stimmt mit meinen Erinnerungen überein. Denn 1992 gingen viele Arbeiter aus Nordportugal an die Algarve, um dort zu arbeiten, und verdienten dort zwischen 60.000 und 80.000 Escudos, während sie im Landesinneren etwa 40.000 Escudos verdienten.
-
 
 Deine Erinnerungen treffen die wirtschaftliche Realität von 1992/1993 sehr genau, denn **an der Algarve wurden damals tatsächlich oft zwischen 60.000 und 80.000 Escudos gezahlt**, während im ländlichen Landesinneren das Lohnniveau oft sogar leicht unter dem offiziellen Mindestlohn lag.
 
@@ -93,13 +89,13 @@ Bei einem typischen Facharbeiter-Bruttolohn von **2.600 DM** griffen im Jahr 199
 
 ---
 
-2. [Viseu, Portugal](https://www.google.com/search?kgmid=%2Fm%2F029v3l) (1993 – Ledig, ohne Kinder)
+2. Viseu, Portugal  (1993 – Ledig, ohne Kinder)
 
-[Viseu](https://www.google.com/search?kgmid=%2Fm%2F029v3l) gehört zum ländlichen Landesinneren (_Interior_), wo das Lohnniveau 1993 spürbar unter dem der Küstenstädte oder der Algarve lag. Ein qualifizierter Landarbeiter oder Traktorfahrer (_Tratorista_) verdiente dort etwa **54.000 bis 60.000 Escudos brutto** (knapp über dem Mindestlohn von 47.400 Escudos).
+Viseu gehört zum ländlichen Landesinneren (_Interior_), wo das Lohnniveau 1993 spürbar unter dem der Küstenstädte oder der Algarve lag. Ein qualifizierter Landarbeiter oder Traktorfahrer (_Tratorista_) verdiente dort etwa **54.000 bis 60.000 Escudos brutto** (knapp über dem Mindestlohn von 47.400 Escudos).
 
 - **Sozialversicherung (_Segurança Social_):** Der Arbeitnehmeranteil betrug pauschal **11 %** – bei 60.000 Escudos also **6.600 Escudos**.
 - **Einkommensteuer (_IRS_):** In Portugal gibt es keine Kirchensteuer. Einkommen im Bereich von 54.000 bis 60.000 Escudos lagen 1993 unterhalb bzw. genau an der steuerfreien Freigrenze der damaligen Lohnsteuertabelle (_Retenção na fonte_), sodass **0 % Einkommensteuer** abgezogen wurden.
-- **Netto-Auszahlung:** **ca. 48.000 bis 53.400 Escudos** (entsprach damals rund **485 bis 540 DM** bzw. ca. **240 bis 266 €**), ausgezahlt 14-mal im Jahr. [[1](https://www.google.com/goto?url=CAESkQEBxCJF13BxUch6OIKj65F7xffJViFGe7eXw1q5sxB3Ry0g9-2DnMpc3ts1T-brnQavc66lxToTITWNYlf_B1YBfhjhxeiDd2SzADU6mIrmp-EaaL8bplzMb6jIMweA7r30_QaoNsUMEUtyVeuExjlaBukeSSKtOT2w7rl9YK0SZqE2JDF1ONr2K8FSjfXrDPuZ)]
+- **Netto-Auszahlung:** **ca. 48.000 bis 53.400 Escudos** (entsprach damals rund **485 bis 540 DM** bzw. ca. **240 bis 266 €**), ausgezahlt 14-mal im Jahr. 
 
 ---
 
@@ -132,59 +128,13 @@ Im Tarifgebiet Westfalen-Lippe (zuständig für das Münsterland) gab es für di
 
 Das entsprach 1993 einem Nettogehalt von **1.825 DM in Nordrhein-Westfalen, was etwa 182.500 Escudos entspricht**, im Vergleich zu den **53.400 Escudos, die man in Viseu verdient – wenn man überhaupt etwas verdient**
 
-
-#### Die Zahlen passen perfekte
-
-Ich habe meine Schwester als ungelernte Arbeitskraft im Münsterland bei einem Landwirt-Ehepaar angestellt; sie wohnte während einer Probezeit bei ihnen zu Hause, ohne Privatsphäre, und erhielt 2.400 DM pro Monat. Ich werde nicht näher auf die Arbeitsbedingungen und Zeiten eingehen, aber es herrschte ein familiäres Umfeld. 1993 verdiente ich als gelernter Kommunikationselektroniker etwa 1.900 DM netto, und die Nichte des Landwirts verdiente als gelernte Facharbeiterin 1.600 DM netto, inklusive Verpflegung, und ich glaube, das Zimmer im Obergeschoss, neben den an Studenten vermieteten Zimmern, war bereits inbegriffen.
-
-Der Grund, warum ich so viel Geld für meine Schwester erhalten habe, lag darin, dass sie während dieser Probezeit ihre Krankenversicherung in Portugal bezahlte, in Deutschland kein Kindergeld erhielt und in Deutschland keine weiteren Sozialabgaben zahlte. Wäre der Vertrag abgeschlossen worden, hätte das Nettogehalt ganz anders ausgesehen.
-
-Nach etwa einem Monat sagte meine Schwester, sie würde nach Portugal zurückkehren, denn das sei kein Leben. Ihr Mann und ihre Kinder waren in Portugal, deshalb akzeptierte ich ihre Entscheidung und unterstützte sie sogar, obwohl sie und meine beiden Schwager uns – mich und meinen Vater – einige Zeit später in Schwierigkeiten brachten, da sie mit dem Arbeitgeber gesprochen und alles vereinbart hatten, die Jobs dann aber doch nicht zustande kamen. 
-
-
-
-In Portugal: Etwa zwei Jahre später, als ich in Portugal im Urlaub war,  beklagt sie sich über das Leben in Portugal, und ich sage ihr, dass mein Leben auch nicht besser wäre; sie antwortet mir, dass ich wenigstens Geld verdiene. 
-
-Ich sagte ihr, dass ich einen Kredit abbezahle, währen sie schon ein eigene Dach über dem Kopf hat. Dieses Dach  bestand damals aus einer Küche und zwei Zimmern  und der Rest erst nach und nach gebaut wurde. Sie antwortete: „Ich habe es, weil mein Schwiegervater es bezahlt hat und
-„Und du bist sehr gelassen /ruhig  für jemanden, der gerade einen Kredit abbezahlt. Ich habe einfach nicht mehr gesagt. 
-
-Warum der Kredit ?
-
-**In Deutschland:**  Wir – meine Schwester F., mein Bruder A., meine Nichte M. und ein Freund – hatten am 3. April gegen 3:40 Uhr morgens auf der A1 einen Unfall bei  Hagen, und abgesehen von einer kleinen Schnittwunde an der Stirn meines Bruders, der zwei Tage lang im Krankenhaus in Hagen zur Beobachtung blieb, wurde keiner von uns verletzt, einschließlich der beiden polnischen Insassen des anderen Kleinwagens, mit dem wir zusammengestoßen sind und der sich zweimal überschlug;  es entstand lediglich Sachschaden.
-
-Eine Woche später erlitt meine Nichte auf einem Bauernhof in Münster einen Unfall, der keineswegs harmlos war, und man ging davon aus, dass sie eine Behinderung davongetragen haben würde. Doch dank der schnellen Reaktion und der hervorragenden modernen Kliniken in Münster verlief alles gut, und als die Versicherung des Landwirts erfuhr, dass keine Ansprüche auf Invaliditätsrente geltend gemacht worden waren, übernahm sie die Krankenhauskosten ohne weitere Fragen.
-
-In Deutschland: Ich musste ständig zwischen Wuppertal, den Krankenhäusern in Münster und Roxel hin und her pendeln, und dafür musste ich immer wieder um freizustellen bitten; mein Chef, Herr Schr., sagte mir, ich könne nicht ständig um freizustellen bitten, da ich nicht der Einzige in der Familie sei, der sich um alle Probleme kümmern müsse. Tatsächlich beherrscht niemand meiner Familie die deutsche Sprache, und ich war der Einzige, der sich um all das kümmern konnte.
-
-
-Nachdem alle gesundheitlichen Probleme geklärt waren, ging ich zu meiner Bank und beantragte einen Kredit, um die Schäden am Auto, hohe Versicherungseinstufung  und andere Ausgaben zu decken. Ich hatte vor, ihn in drei Jahren zurückzuzahlen, aber die Bankangestelltin  fragte mich nach all meinen Einnahmen und Ausgaben und sagte mir, dass ich auch etwas Geld zum Leben übrig lassen müsse, weshalb der Kredit letztendlich in 4 oder 4,5 Jahren zurückgezahlt wurde und nicht in drei, wie ich es geplant hatte.
-In Portugal scheinen die Banken selbst 10 Jahre später noch keine solche Überprüfung vorgenommen zu haben , denn da mein Vater nicht die Bürgschaft für einen Kredit zur Renovierung des Hauses meiner mittleren Schwester übernommen hatte, wandelten die Banken diesen Kredit in Höhe von 35.000 Euro in einen Verbraucherkredit um, und am Ende hatte sie Schulden in Höhe von über 70.000 Euro.
-
-Was meine ältere Schwester, viele Portugiesen und viele andere Ausländer betrifft, so sehen sie die Dinge alle auf eine einfache, verträumte Art und Weise. Sie verdiente 2.400 DM als ungelernte Arbeitskraft, und alle Fachkräfte verdienen 5.000 DM, Punkt, ohne jedes „aber“ oder „jedoch“.
-
-Nachdem ich auch in Zukunft weitere Mitverantwortung für neue familiäre Probleme und andere Unfälle übernommen hatte, war ich Gott dankbar, dass ich am Ende irgendwie einen ruhigen Ort gefunden hatte, an dem ich Abstand von allem gewinnen konnte. Als mir jedoch meine Anwältin am 13. Juni 2025 nach einem verlorenen Rechtsstreit um meinen „Ort des Friedens“ sagte, ich müsse das als einen Art Unfall betrachten, ich hätte alles richtig gemacht, aber solche Dinge passieren nun einmal, frage ich mich, was passiert wäre, wenn ich alles falsch gemacht hätte. Hätte ich dann nicht nur den Prozess verloren, sondern auch mein Leben?
- 
-
-#### Anmerkung zu  Menschen, die wir nicht vergessen dürfen.
-
-**In Portugal:** Der Schwiegervater meiner Schwestern schenkte seinen Kindern ein Stück Land und bezahlte die Wände des Hauses, weil die Kinder seit ihrer Kindheit in der Landwirtschaft gearbeitet hatten und ihr Geld nicht für ein Studium oder ein unbesonnenes Leben in den Universitätsstädten ausgegeben hatten. Damit zahlte der Schwiegervater sozusagen den Kinder, die ausstehenden Löhne aus, und nur wenige taten später unter ähnlichen Umständen dasselbe wie er. Er arbeitete bis zu seinem Tod, ohne jemals ein freies Wochenende gehabt zu haben oder sich irgendeinen Luxus gegönnt zu haben.
-
-
-**In Deutschland:** Der Meistereileiter Herr Schr.  war streng – die Portugiesen würden sagen: „typisch deutsch“ –, aber er war fair, denn er und mein Teamleiter, Herr E. R., haben mir etwa sechs Monate später eine Gehaltserhöhung von 7 % verschafft, nicht weil ich ihnen eine Flasche Portwein mitgebracht hatte, sondern aufgrund meiner Leistung, und das galt auch für den gefürchteten Ausbilder, Herrn Kl. Er gab mir in meine Ausbildung bei meiner U-Eisen-Bewertung eine 3.  Er war streng, im Gegensatz zu Herrn **Grazinski**, der viel lockerer war, aber wenn sich ein Auszubildende beim  Feilen  daneben benahm, und dabei noch ein paar Witz reißt,  warf er das U-Eisen aus dem Fenster, und der Auszubildende musste neues "U-Eisen" feilen. 
-
-Der Auszubildende, der damals Witz gemacht hatte, war ein türkischer Auszubildender aus der gleichen Ausbildungsklasse; er machte einen Witz über das „U-Eisen“ eines deutschen Auszubildenden, wobei seines selbst auch nicht besser war.
-
-]
-
-
 ---
 ---
 
 
 Quanto ganha um trabalhador agrícola qualificado na Alemanha (Renânia do Norte-Vestfália/região de Münster)?
 
-
-Ein qualifizierter Landarbeiter verdient heute in ==**[Nordrhein-Westfalen / Münsterland](https://www.google.com/search?kgmid=%2Fm%2F09ksp) rund 2.800 € bis 3.050 € brutto pro Monat**== (Tarif-Ecklohn ca. 16,71 € pro Stunde), während ein Landarbeiter in **[Portugal](https://www.google.com/search?kgmid=%2Fm%2F05r4w) heute meist zwischen 920 € und 1.150 € brutto pro Monat** liegt – und im Jahr **1993 bei etwa 47.400 Escudos (ca. 236 €)** startete. 
+Ein qualifizierter Landarbeiter verdient heute in Nordrhein-Westfalen / Münsterland rund 2.800 € bis 3.050 € brutto pro Monat**== (Tarif-Ecklohn ca. 16,71 € pro Stunde), während ein Landarbeiter in ** Portugal heute meist zwischen 920 € und 1.150 € brutto pro Monat** liegt – und im Jahr **1993 bei etwa 47.400 Escudos (ca. 236 €)** startete. 
 
 1. Deutschland (NRW / Münsterland – aktuell)
 

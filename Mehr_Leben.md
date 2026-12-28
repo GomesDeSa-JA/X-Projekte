@@ -137,7 +137,7 @@ Damals, zwischen 1993 und 2007, war ich noch jung oder zumindest relativ jung; h
 
 #### Anmerkung zu Menschen, die wir nicht vergessen dürfen
 
-**In Portugal:** Der Schwiegervater schenkte seinen Kindern ein Stück Land und bezahlte die Mauern des Hauses, weil sie seit ihrer Kindheit in der Landwirtschaft mitgearbeitet und ihr Geld nicht für ein Studium oder ein unbeschwertes Leben in den Universitätsstädten ausgegeben hatten. Damit zahlte er seinen Kindern sozusagen den ausstehenden Lohn aus – etwas, das später unter ähnlichen Umständen nur wenige taten. 
+**In Portugal:** (Die Schwiegereltern) Der Schwiegervater schenkte seinen Kindern ein Stück Land und bezahlte die Mauern des Hauses, weil sie seit ihrer Kindheit in der Landwirtschaft mitgearbeitet und ihr Geld nicht für ein Studium oder ein unbeschwertes Leben in den Universitätsstädten ausgegeben hatten. Damit zahlte er seinen Kindern sozusagen den ausstehenden Lohn aus – etwas, das später unter ähnlichen Umständen nur wenige taten. 
 
 > **Er arbeitete bis zu seinem Tod, ohne jemals ein freies Wochenende gehabt oder sich irgendeinen Luxus gegönnt zu haben.**
 
@@ -212,6 +212,8 @@ Em Portugal: Cerca de dois anos mais tarde, quando eu estava de férias em Portu
 
 Na Alemanha: Nós – a minha irmã F., o meu irmão A., a minha sobrinha M. e um amigo – tivemos um acidente de viação no dia 3 de abril de 1993 , por volta das 3h30 da madrugada, na autoestrada A1 perto de Hagen. Além de um pequeno corte na testa do meu irmão, que ficou dois dias em observação no hospital de Hagen, nenhum de nós ficou ferido – tal como os dois ocupantes polacos do outro automóvel ligeiro com que colidimos e que capotou duas vezes. Houve apenas danos materiais.
 
+ Uma semana depois, a minha sobrinha sofreu um acidente grave na quinta em Münster; inicialmente, temeu-se que ficasse com uma incapacidade permanente. Contudo, graças à rápida intervenção e aos  excelentes Médicos e clínicas modernas de Münster, tudo correu bem. Quando a seguradora do agricultor soube que não tinham sido apresentados pedidos de pensão por invalidez, assumiu as despesas hospitalares sem fazer mais perguntas.
+
 <details>
 <summary>LWM</summary>
 
@@ -231,8 +233,6 @@ Por outras palavras, o segurado deve comunicar a reclamação à seguradora e ag
 
 
 </details>
-
- Uma semana depois, a minha sobrinha sofreu um acidente grave na quinta em Münster; inicialmente, temeu-se que ficasse com uma incapacidade permanente. Contudo, graças à rápida intervenção e aos  excelentes Médicos e clínicas modernas de Münster, tudo correu bem. Quando a seguradora do agricultor soube que não tinham sido apresentados pedidos de pensão por invalidez, assumiu as despesas hospitalares sem fazer mais perguntas.
 
 Nessa altura, tive de andar constantemente de um lado para o outro entre Wuppertal e os hospitais de Münster e Roxel, pedindo repetidamente dispensa do trabalho. O meu chefe, o Sr. Schr., disse-me que eu não podia pedir dispensa a toda a hora, pois não era o único na família a poder tratar dos problemas. Na verdade, porém, ninguém na minha família falava alemão, pelo que eu era o único que conseguia resolver tudo aquilo.
 
@@ -259,7 +259,7 @@ Naquela época, entre 1993 e 2007, eu ainda era jovem, ou pelo menos relativamen
 
 #### Nota sobre pessoas que não devemos esquecer
 
-- **Em Portugal:** O sogro deu aos filhos um terreno e pagou as paredes da casa, porque eles tinham trabalhado na agricultura desde crianças e não tinham gasto o seu dinheiro em estudos ou numa vida despreocupada nas cidades universitárias. Desta forma, o sogro pagou-lhes, por assim dizer, os salários em atraso – algo que poucos fizeram mais tarde em circunstâncias semelhantes. Trabalhou até morrer, sem nunca ter tido um fim de semana livre ou se ter permitido qualquer luxo.
+- **Em Portugal:**  (Os sogros) O sogro deu aos filhos um terreno e pagou as paredes da casa, porque eles tinham trabalhado na agricultura desde crianças e não tinham gasto o seu dinheiro em estudos ou numa vida despreocupada nas cidades universitárias. Desta forma, o sogro pagou-lhes, por assim dizer, os salários em atraso – algo que poucos fizeram mais tarde em circunstâncias semelhantes. Trabalhou até morrer, sem nunca ter tido um fim de semana livre ou se ter permitido qualquer luxo.
 
 **Na Alemanha:** O chefe de oficina, Sr. Schr., era rigoroso – os portugueses diriam «tipicamente alemão» –, mas era justo. Juntamente com o meu chefe de equipa, Sr. E. R., conseguiu-me cerca de seis meses depois um aumento salarial de 7 % – não por eu lhes ter oferecido uma garrafa de vinho do Porto, mas apenas pelo meu desempenho. O mesmo se aplicava ao temido formador, Sr. Klug: deu-me nota 3 (satisfaz) na avaliação de uma peça em perfil U limada durante a formação. 
 
@@ -327,7 +327,7 @@ Al cabo de aproximadamente un mes, mi hermana dijo que quería regresar a Portug
 **En Alemania:** Nosotros – mi hermana F., mi hermano A., mi sobrina M. y un amigo – sufrimos un accidente de tráfico el 3 de abril, hacia las 3:30 de la madrugada, en la autopista A1 cerca de Hagen. Aparte de un pequeño corte en la frente de mi hermano, que permaneció dos días en observación en el hospital de Hagen, ninguno de nosotros resultó herido, como tampoco los dos ocupantes polacos del otro utilitario con el que chocamos y que dio dos vueltas de campana. Solo hubo daños materiales.
 
 <details>
-<summary>✰</summary>
+<summary>LWM</summary>
 
 ![](Before_2000/media01/19930422_Carta-do-LVM-Seguro.jpg)
 
@@ -375,7 +375,7 @@ En aquella época, entre 1993 y 2007, yo aún era joven, o al menos relativament
 
 #### Nota sobre personas que no debemos olvidar
 
-**En Portugal:** El suegro regaló a sus hijos un terreno y pagó las paredes de la casa porque habían trabajado en el campo desde niños y no habían gastado su dinero en estudios ni en una vida despreocupada en las ciudades universitarias. De ese modo, el suegro les pagó, por así decirlo, los salarios pendientes, algo que muy pocos hicieron después en circunstancias similares. 
+**En Portugal:** (Los suegros) El suegro regaló a sus hijos un terreno y pagó las paredes de la casa porque habían trabajado en el campo desde niños y no habían gastado su dinero en estudios ni en una vida despreocupada en las ciudades universitarias. De ese modo, el suegro les pagó, por así decirlo, los salarios pendientes, algo que muy pocos hicieron después en circunstancias similares. 
 
 **Trabajó hasta su muerte sin haber tenido jamás un fin de semana libre ni haberse permitido lujo alguno.**
 
@@ -493,7 +493,7 @@ Back then, between 1993 and 2007, I was still young, or at least relatively youn
 
 ####  A Note on People We Must Not Forget
 
-In Portugal: The father-in-law gave his children a plot of land and paid for the walls of the house because they had worked in agriculture since childhood and had not spent their money on university studies or a carefree life in university towns. In doing so, he essentially paid his children their owed back wages—something very few people did later under similar circumstances. 
+In Portugal: (The in-laws) The father-in-law gave his children a plot of land and paid for the walls of the house because they had worked in agriculture since childhood and had not spent their money on university studies or a carefree life in university towns. In doing so, he essentially paid his children their owed back wages—something very few people did later under similar circumstances. 
 
 **He worked until his death without ever having had a free weekend or treating himself to any luxury.**
 

@@ -75,7 +75,7 @@ Da er sich auf Französisch nicht verständigen konnte und um künftige Missvers
 
 #### Im Staatsdienst mit „Kuhkarren“
 
-Tatsächlich übernahm er sogar Transportarbeiten, um die Strommasten mit seinem Ochsenkarren zu befördern. Ich glaube, die Strecke führte von Decermilo nach Vila Boa – etwa drei Kilometer –, da die schweren Lastwagen die unbefestigten ländlichen Wege nicht passieren konnten.
+Tatsächlich übernahm er sogar Transportarbeiten, um die Strommasten mit seinem Ochsenkarren zu befördern. Ich glaube, die Strecke führte von Decermilo nach Vila Boa – etwa drei Kilometer –, da die schweren Lastwagen die unbefestigten, holprigen  ländlichen Feldwege nicht passieren konnten.
 
 Nur wer in den 1980er-Jahren die Straße von Vila Boa nach Fraga und von dort weiter nach Pinheiro oder Senhor dos Caminhos kannte, kann sich vorstellen, wie der Weg von Decermilo nach Vila Boa damals ausgesehen haben muss.
 
@@ -117,7 +117,7 @@ Como não conseguia expressar-se em francês e para evitar futuros mal-entendido
 
 #### Em missão do Estado com "carro de vacas"
 
-Chegou mesmo a fazer alguns fretes, transportando os postes de eletricidade no seu carro de vacas. Penso que o percurso era de Decermilo até Vila Boa – cerca de três quilómetros –, uma vez que os camiões pesados não conseguiam passar pelos caminhos rurais de terra batida.
+Chegou mesmo a fazer alguns fretes, transportando os postes de eletricidade no seu carro de vacas. Penso que o percurso era de Decermilo até Vila Boa – cerca de três quilómetros –, uma vez que os camiões pesados não conseguiam passar pelos caminhos rurais acidentadas e cheios de sulcos.
 
 Só quem conheceu, nos anos 80, a estrada que vai de Vila Boa à Fraga e que, daí, continua para Pinheiro ou Senhor dos Caminhos consegue imaginar como seria o caminho entre Decermilo e Vila Boa naquela época.
 
@@ -159,7 +159,7 @@ Como no podía expresarse en francés y para evitar futuros malentendidos, al fi
 
 #### En misión de Estado con «carro de vacas»
 
-Incluso llegó a realizar algunos portes, transportando los postes de electricidad con su carro de bueyes. Creo que el recorrido iba desde Decermilo hasta Vila Boa – unos tres kilómetros –, ya que los camiones pesados no podían circular por aquellos caminos rurales sin asfaltar.
+Incluso llegó a realizar algunos portes, transportando los postes de electricidad con su carro de bueyes. Creo que el recorrido iba desde Decermilo hasta Vila Boa – unos tres kilómetros –, ya que los camiones pesados no podían circular por los caminos rurales, accidentados y llenos de baches.
 
 Solo quien conoció en los años ochenta la carretera que va de Vila Boa a Fraga y que, desde allí, continúa hacia Pinheiro o Senhor dos Caminhos puede imaginar cómo debía de ser el camino entre Decermilo y Vila Boa en aquella época.
 
@@ -206,7 +206,7 @@ As he was unable to express himself in French, and to avoid any future misunders
 
  - On government mission with ‘cattle carts’
 
-He even took on some transport work, using his ox cart to carry electricity poles. I believe the route ran from Decermilo to Vila Boa – about three kilometres – because the heavy lorries couldn't get through the unpaved rural roads.
+He even took on some transport work, using his ox cart to carry electricity poles. I believe the route ran from Decermilo to Vila Boa – about three kilometres – because heavy lorries were unable to travel on the rural roads, which were in bad condition and full of potholes.
 
 Only those who knew the road from Vila Boa to Fraga in the 1980s, continuing from there towards Pinheiro or Senhor dos Caminhos, can imagine what the road between Decermilo and Vila Boa must have been like back then.
 

@@ -23,9 +23,9 @@ Portugal ist eine Katastrophe! In Frankreich kann man gut und schnell fahren. Hi
 
 „Wie geht es dir?“
 
-„So leben wir nun mal in diesem harten Leben.“ ; „Cá vamos/andamos nesta vida dura.“
+**„So leben wir nun mal in diesem harten Leben.“ ; „Cá vamos/andamos nesta vida dura.“**
 
-„Schau mal, du hast aber ein schönes Auto mitgebracht!“
+**„Schau mal, du hast aber ein schönes Auto mitgebracht!“**
 
 „Ja, der hat schon 100 Pferde.“
 
@@ -35,9 +35,11 @@ Boaventura warf einen verstohlenen Blick auf das Auto und versuchte herauszufind
 
 Nachdem der Franzose sich ausgiebig über den erbärmlichen Zustand der portugiesischen Straßen beklagt, die herzliche Wiedersehensbegrüßung hinter sich gebracht und von seinen Erfolgen berichtet hatte, sagte er: „Komm, wir trinken einen!“ Und um zu zeigen, dass er inzwischen auch das Französische beherrschte, fügte er hinzu: **„Avec moi.“**
 
-Boaventura bedankte sich für die Einladung und antwortete: „Jetzt kann ich leider nicht, aber am Sonntag, nach der Messe, werde ich dir diesen Gefallen tun.“
+Boaventura bedankte sich für die Einladung und antwortete: 
 
-**Dann ging jeder seiner Wege.**
+**„Jetzt kann ich leider nicht, aber am Sonntag, nach der Messe, werde ich dir diesen Gefallen tun.“**
+
+> **Dann ging jeder seiner Wege.**
 
 Als der Franzose schließlich im Dorf ankam, zwang er mehrmals andere Bauern mit ihren „Ochsenkarren“, in die Seitenstraßen auszuweichen, damit er die Hauptstraße entlangfahren und stolz sein neues Fahrzeug vorführen konnte. Dabei hielt er hier und da an, um Bekannte zu begrüßen.
 
@@ -47,7 +49,7 @@ Der Franzose gab ordentlich Gas, um zu zeigen, was sein Auto leisten konnte. Doc
 
 Genau in diesem Moment kam Boaventura vom Feld zurück. Als er das Auto sah, dessen Vorderteil im Wasser steckte, fragte er trocken:
 
-**„Gibst du den Pferden Wasser?“**
+****„Gibst du den Pferden Wasser?“****
 
 > Er wollte dabei nicht stören und ging weiter.
 
@@ -141,9 +143,9 @@ Portugal é uma desgraça! Em França, conduz-se bem e depressa. Aqui, nas estra
 
 «Como estás?»
 
-«Cá vamos andando nesta vida dura.»
+**«Cá vamos andando nesta vida dura.»**
 
-«Olha, pá, trouxeste um bom carro!»
+**«Olha, pá, trouxeste um bom carro!»**
 
 «Sim, este já tem 100 cavalos.»
 
@@ -153,11 +155,11 @@ Depois de se ter queixado longamente do estado lamentável das estradas portugue
 
 «Vem, beber um copo!» E, querendo mostrar que já dominava o francês, acrescentou: **«Avec moi.»**
 
-**Boaventura agradeceu o convite e respondeu:**
+Boaventura agradeceu o convite e respondeu:
 
-«Agora não posso, mas no domingo, depois da missa, vou fazer-te esse favor.»
+**«Agora não posso, mas no domingo, depois da missa, vou fazer-te esse favor.»**
 
-Depois, cada um seguiu o seu caminho.
+> **Depois, cada um seguiu o seu caminho.**
 
 Quando finalmente chegou à aldeia, o francês obrigou por várias vezes outros lavradores, que seguiam nos seus carros de bois, a desviar-se para os caminhos laterais, para que ele pudesse percorrer a rua principal e exibir orgulhosamente o seu novo automóvel. Pelo caminho, ia parando aqui e ali para cumprimentar os conhecidos.
 
@@ -263,9 +265,9 @@ se detuvo para saludar a Boaventura, que se había quedado en la tierra y se dir
 
 «¿Cómo estás?»
 
-«Aquí vamos, en esta vida dura.» ;  «Así viveamos, en esta dura vida».
+**«Aquí vamos, en esta vida dura.» ;  «Así viveamos, en esta dura vida».**
 
-«¡Vaya, hombre, has traído un buen coche!»
+**«¡Vaya, hombre, has traído un buen coche!»**
 
 «Sí, este ya tiene 100 caballos.»
 
@@ -277,9 +279,9 @@ Después de quejarse largamente del lamentable estado de las carreteras portugue
 
 Boaventura agradeció la invitación y respondió:
 
-«Ahora no puedo, pero el domingo, después de misa, te haré ese favor».
+**«Ahora no puedo, pero el domingo, después de misa, te haré ese favor».**
 
-Después, cada uno siguió su camino.
+> **Después, cada uno siguió su camino.**
 
 Cuando finalmente llegó al pueblo, el francés obligó en varias ocasiones a otros campesinos que circulaban con sus carros de bueyes a apartarse por los caminos laterales, para poder recorrer la calle principal y exhibir orgullosamente su nuevo vehículo. Por el camino, se detenía aquí y allá para saludar a los conocidos.
 
@@ -317,7 +319,7 @@ Si, por el contrario, el francés no se detenía a saludar a nadie ni invitaba a
 
 «Este ya ni siquiera se para, solo porque tiene un coche elegante y no quiere invitar a nada. Ya no habla con nosotros y se cree mejor que los demás.»
 
-**Nota:** «Carro de vacas» significa literalmente un carro tirado por vacas, y no por bueyes.
+**Nota:** «Carro de vacas» significa literalmente un carro puxado por vacas, y no por bueyes.
 
 </details>
 
@@ -382,9 +384,9 @@ Portugal is a disaster! In France, you can drive comfortably and fast. Here, on 
 
 “How are you?”
 
-“Getting by in this hard life.”
+**“Getting by in this hard life.”**
 
-“Look at you! You've brought yourself a fine car!”
+**“Look at you! You've brought yourself a fine car!”**
 
 “Yes, this one already has 100 horsepower.”
 
@@ -398,7 +400,7 @@ After complaining at length about the appalling state of Portuguese roads, excha
 
 Boaventura thanked him for the invitation and replied:
 
-“I can't just now, but on Sunday, after Mass, I'll do you that favour.”
+**“I can't just now, but on Sunday, after Mass, I'll do you that favour.”**
 
 Then they each went their separate ways.
 
@@ -410,7 +412,7 @@ The Frenchman put his foot down to show what his car could do. But then he hit a
 
 Just at that moment, Boaventura was returning from the fields. Seeing the car with its front end in the water, he asked quite calmly:
 
-“Are you giving the horses a drink?”
+**“Are you giving the horses a drink?”**
 
 > He didn’t want to disturb them, so he carried on on his way.
 

@@ -23,7 +23,7 @@ Stellt euch einmal vor, ein Schneesturm zieht auf und ihr müsst bereits um vier
 
 Ich habe jedoch nur **12,60 Franken** bezahlt. Ohne den Mitarbeiterrabatt hätte die gesamte Rechnung also 16,80 Franken betragen.
 
-Das ist wirklich teuer! Ein Espresso kostet in der Schweiz 4,40 Franken. Allerdings habe ich, wie ich einer Dame in der Pousada da Juventude am 14. und 15. Februar 2023 erklärte, auch eine etwas andere Rechnung aufgestellt:
+Das ist wirklich teuer! Ein Espresso kostet in der Schweiz 4,40 Franken. Allerdings habe ich, wie ich einer Dame in der Pousada da Juventude am 14. und 15. Februar 2023 in Viana do Castelo erklärte, auch eine etwas andere Rechnung aufgestellt:
 
 In der Schweiz geht man vielleicht einmal pro Woche einen Espresso trinken und gibt dafür 4,40 Franken aus. In Portugal hingegen trinke ich ungefähr acht bis zehn Espressi pro Woche, die jeweils zwischen 80 Cent und einem Euro kosten. Das ergibt wöchentliche Ausgaben von etwa 6,40 bis 10 Euro.
 
@@ -149,7 +149,7 @@ Ich würde drei Ebenen deiner Beobachtung unterscheiden:
 
 ### **Wohlstand, Lebensqualität und die Rechnung des Lebens**
 
-Auch ich und viele andere Menschen aus Mitteleuropa sind erstaunt darüber, wie schwierig das Leben in Portugal im Vergleich zu Mitteleuropa auf den ersten Blick erscheint. Gleichzeitig haben viele Menschen in Mitteleuropa kaum noch Zeit, sich frühmorgens einen Espresso zu gönnen oder nach der Arbeit noch kurz in einer Bar einzukehren. Das liegt nicht nur an den Arbeitszeiten, sondern zu einem erheblichen Teil auch an den vielen anderen notwendigen Ausgaben, die mit einem höheren Lebensstandard und den damit verbundenen Verpflichtungen einhergehen.
+Auch ich und viele andere Menschen aus Mitteleuropa sind erstaunt darüber, wie schwierig das Leben in Portugal im Vergleich zu Mitteleuropa auf den ersten Blick erscheint. Gleichzeitig haben viele Menschen in Mitteleuropa kaum noch Zeit, sich frühmorgens einen Espresso zu gönnen oder nach der Arbeit noch kurz in einer Bar einzukehren. Das liegt nicht nur an den Arbeitszeiten, sondern zu einem erheblichen Teil auch an den vielen anderen notwendigen Ausgaben, die mit einem höheren Lebenshaltungskosten einhergehen.
 
 Im August 2022 lernte ich in São Pedro da Torre einen Portugiesen kennen, der drei Monate lang in den Niederlanden gearbeitet hatte. Er hatte dort relativ gut verdient, zog jedoch mit seinem alten Auto von Herberge zu Herberge, weil er kein eigenes Zuhause hatte.
 
@@ -258,7 +258,7 @@ O nosso ritmo de trabalho, pelo contrário, é muitas vezes diferente. No meu ca
 
 Também eu, tal como muitas outras pessoas da Europa Central, fico surpreendido com as dificuldades que, à primeira vista, parecem caracterizar a vida em Portugal quando comparada com a da Europa Central.
 
-Ao mesmo tempo, muitas pessoas na Europa Central já quase não têm tempo para tomar calmamente um café expresso logo de manhã ou passar brevemente por um café depois do trabalho. Isso não se deve apenas aos horários de trabalho, mas também, em grande medida, às muitas outras despesas necessárias que acompanham um nível de vida mais elevado e as obrigações que lhe estão associadas.
+Ao mesmo tempo, muitas pessoas na Europa Central já quase não têm tempo para tomar calmamente um café expresso logo de manhã ou passar brevemente por um café depois do trabalho. Isso não se deve apenas aos horários de trabalho, mas também, em grande parte, às muitas outras despesas necessárias que acompanham um custo de vida mais elevado.
 
 Em agosto de 2022, conheci em São Pedro da Torre um português que tinha trabalhado durante três meses nos Países Baixos. Tinha ganho relativamente bem, mas andava de albergue em albergue no seu carro velho, porque não tinha casa própria.
 
@@ -334,7 +334,7 @@ Nuestro ritmo de trabajo, en cambio, suele ser diferente. En mi caso, la pausa p
 
 También yo, al igual que muchas otras personas de Europa Central, me sorprendo de las dificultades que, a primera vista, parecen caracterizar la vida en Portugal en comparación con la de Europa Central.
 
-Al mismo tiempo, muchas personas en Europa Central apenas tienen tiempo para tomarse tranquilamente un espresso a primera hora de la mañana o pasar un rato por un bar después del trabajo. Esto no se debe únicamente a los horarios laborales, sino también, en gran medida, a los numerosos gastos necesarios que acompañan a un nivel de vida más elevado y a las obligaciones que conlleva.
+Al mismo tiempo, muchas personas en Europa Central apenas tienen tiempo para tomarse tranquilamente un espresso a primera hora de la mañana o pasar un rato por un bar después del trabajo. Esto no se debe solo a los horarios de trabajo, sino también, en gran medida, a los numerosos gastos adicionales que conlleva un mayor coste de la vida.
 
 En agosto de 2022 conocí en São Pedro da Torre a un portugués que había trabajado durante tres meses en los Países Bajos. Allí había ganado relativamente bien, pero iba de albergue en albergue con su viejo coche porque no tenía un hogar propio.
 
@@ -406,11 +406,12 @@ Our working routines, by contrast, are often quite different. In my case, the lu
 
 ---
 
+##### _‘You earn more, but does that mean you live better?’_
 ### **Prosperity, Quality of Life and the Cost of Living**
 
 I, like many other people from Central Europe, am also surprised by how difficult life in Portugal appears to be at first glance compared with life in Central Europe.
 
-At the same time, many people in Central Europe hardly have time anymore to enjoy an espresso early in the morning or stop by a bar for a quick drink after work. This is not just because of working hours, but also, to a considerable extent, because of the many other essential expenses associated with a higher standard of living and the financial commitments that come with it.
+At the same time, many people in Central Europe hardly have time anymore to enjoy an espresso early in the morning or stop by a bar for a quick drink after work. This is not just because of working hours, but also, to a large extent, to the many other necessary expenses that come with a higher cost of living.
 
 In August 2022, I met a Portuguese man in São Pedro da Torre who had spent three months working in the Netherlands. He had earned a relatively good income there, but was travelling from hostel to hostel in his old car because he had no home of his own.
 
