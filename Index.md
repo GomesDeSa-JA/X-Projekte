@@ -265,10 +265,11 @@
 - 
 -  [Muedigkeit im Gesundheitssystem](Outros-Temas/Muedigkeit-im-Gesundheitssystem.md)
 - 
-- [Montreux-DE](Before_2024/Montreux-DE.md)
-	- [Montreux-ES](Before_2024/Montreux-ES.md)
-	- [Montreux-GB](Before_2024/Montreux-GB.md)
-	- [Montreux-PT](Before_2024/Montreux-PT.md)
+- [Montreux](Before_2024/Montreux-DE.md)
+	- **Oder 700–800 Francs und ein kleines Haus im Alentejo**
+	- **O 700-800 francos y una casita en el Alentejo**
+	- **Or 700–800 francs and a little house in the Alentejo**
+	- **Ou 700-800 francos e uma casinha no Alentejo**
 
 ---
 #### N
