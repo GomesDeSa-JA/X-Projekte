@@ -66,11 +66,11 @@
 **Wohnort → Arbeitsort:** Etwa 40 Minuten mit dem Auto, wenn man vor 6:20 Uhr losfuhr. Mit etwas strategischem Beschleunigen ließ sich dabei an ungefähr 24 Ampeln die Grünphase erwischen. Wer hingegen erst ab 6:20 Uhr losfuhr, musste mit etwas mehr als einer Stunde Fahrzeit rechnen. Danach versperrten immer mehr notorische „50-km/h-Fahrer“, die konsequent auf der linken Spur fuhren, den Weg. Da half selbst die beste Strategie nichts mehr. Die einzige Lösung bestand darin, sich zurückzulehnen, zu entspannen und während des unvermeidlichen Stop-and-Go 1LIVE, SWR3 oder WDR 2 zu hören.
 
 <details>
-<summary>©</summary>
+<summary>Die 🇫ahrgemeinschaft</summary>
 
 #### **Die Fahrgemeinschaft**
 
-Dirk H. aus Breckerfeld, ein weiterer Kollege aus der Verwaltung, dessen Name mir inzwischen entfallen ist und der für die interne Kostenrechnung zuständig war, und ich gründeten eine Fahrgemeinschaft. Ein weiterer Grund dafür war, dass ich selbst kein Auto besaß und ebenfalls in Wuppertal-Langerfeld wohnte.
+Dirk H. aus Breckerfeld, ein weiterer Kollege (Langerfeld) aus der Verwaltung, dessen Name mir inzwischen entfallen ist und der für die interne Kostenrechnung zuständig war, und ich gründeten eine Fahrgemeinschaft. Ein weiterer Grund dafür war, dass ich selbst kein Auto besaß und ebenfalls in Wuppertal-Langerfeld wohnte.
 
 Ich beteiligte mich an den Benzinkosten, was für mich etwa 50 % günstiger war als die Fahrt mit dem Bus. Bevor die Arbeitszeiten flexibler gestaltet wurden und man zwischen 6:00 und 8:00 Uhr anfangen konnte, begann die offizielle Arbeitszeit bereits um 6:50 Uhr.
 
@@ -120,11 +120,11 @@ Vielleicht erkannte ich gerade durch diese Beobachtung, dass sich körperliche B
 **Home → Workplace:** Around 40 minutes by car, provided you left before 6:20 a.m. With a little strategic acceleration, it was possible to catch the green lights at approximately 24 traffic lights along the way. Anyone leaving at or after 6:20 a.m., on the other hand, had to allow for a journey of just over an hour. From that point onwards, more and more habitual 50-km/h drivers, stubbornly occupying the left-hand lane, blocked the way. At that stage, even the best strategy was useless. The only solution was to sit back, relax and listen to 1LIVE, SWR3 or WDR 2 during the inevitable stop-and-go traffic.
 
 <details>
-<summary>©</summary>
+<summary>The 🇨arpool</summary>
 
 #### **The carpool**
 
-Dirk H. from Breckerfeld, another colleague from the administration department whose name I can no longer recall and who was responsible for internal cost accounting, and I decided to organise a carpool. There was another reason for this arrangement: I did not own a car and also lived in Wuppertal-Langerfeld.
+Dirk H. from Breckerfeld, another colleague (Langerfeld)  from the administration department whose name I can no longer recall and who was responsible for internal cost accounting, and I decided to organise a carpool. There was another reason for this arrangement: I did not own a car and also lived in Wuppertal-Langerfeld.
 
 I contributed towards the petrol costs, which worked out about 50% cheaper for me than travelling by bus. Before working hours became more flexible, allowing employees to start between 6:00 and 8:00 a.m., the official starting time was already 6:50 a.m.
 
@@ -174,11 +174,11 @@ Perhaps it was through observing him that I began to realise that physical disco
 **Local de residência → Local de trabalho:** Cerca de 40 minutos de carro, desde que se saísse antes das 6h20. Com alguma aceleração estratégica, era possível apanhar o sinal verde em aproximadamente 24 semáforos. Quem, pelo contrário, só saísse a partir das 6h20, tinha de contar com uma viagem de pouco mais de uma hora. A partir dessa hora, cada vez mais condutores típicos dos «50 km/h», que insistiam em circular pela faixa da esquerda, bloqueavam o caminho. Nessa altura, nem a melhor estratégia resultava. A única solução era recostar-se, descontrair e ouvir a 1LIVE, a SWR3 ou a WDR 2 durante o inevitável trânsito de pára-arranca.
 
 <details>
-<summary>©</summary>
+<summary>A 🇧oleia partilhada</summary>
 
 #### **A boleia partilhada**
 
-O Dirk H., de Breckerfeld, outro colega da administração, cujo nome entretanto me escapou e que era responsável pela contabilidade analítica interna, e eu decidimos organizar uma boleia partilhada. Havia ainda uma razão adicional: eu não tinha carro e também vivia em Wuppertal-Langerfeld.
+O Dirk H., de Breckerfeld, outro colega (Langerfeld) da administração, cujo nome entretanto me escapou e que era responsável pela contabilidade analítica interna, e eu decidimos organizar uma boleia partilhada. Havia ainda uma razão adicional: eu não tinha carro e também vivia em Wuppertal-Langerfeld.
 
 Contribuía para as despesas de combustível, o que me ficava cerca de 50 % mais barato do que fazer o percurso de autocarro. Antes de os horários de trabalho se tornarem mais flexíveis, permitindo começar entre as 6h00 e as 8h00, a hora oficial de entrada era já às 6h50.
 
@@ -228,15 +228,16 @@ Talvez tenha sido precisamente através desta observação que comecei a percebe
 **Lugar de residencia → Lugar de trabajo:** Unos 40 minutos en coche, siempre que se saliera antes de las 6:20. Con un poco de aceleración estratégica, era posible encontrar en verde aproximadamente 24 semáforos. Quien, por el contrario, salía a partir de las 6:20, tenía que contar con algo más de una hora de trayecto. A partir de esa hora, cada vez más conductores habituales de los «50 km/h», que circulaban obstinadamente por el carril izquierdo, bloqueaban el camino. En esas circunstancias, ni la mejor estrategia servía de nada. La única solución consistía en recostarse, relajarse y escuchar 1LIVE, SWR3 o WDR 2 durante el inevitable tráfico de paradas y arranques.
 
 <details>
-<summary>©</summary>
+<summary>El coche 🇨ompartido</summary>
 
 #### **El coche compartido**
 
-Dirk H., de Breckerfeld, otro compañero del departamento de administración, cuyo nombre ya no recuerdo y que se encargaba de la contabilidad analítica interna, y yo decidimos organizar un sistema de coche compartido. Había además otra razón: yo no tenía coche y también vivía en Wuppertal-Langerfeld.
+Dirk H., de Breckerfeld, otro compañero (Langerfeld) del departamento de administración, cuyo nombre ya no recuerdo y que se encargaba de la contabilidad analítica interna, y yo decidimos organizar un sistema de coche compartido. Había además otra razón: yo no tenía coche y también vivía en Wuppertal-Langerfeld.
 
 Contribuía a los gastos de gasolina, lo que me suponía un ahorro de aproximadamente el 50 % respecto al autobús. Antes de que los horarios laborales se flexibilizaran y se pudiera empezar a trabajar entre las 6:00 y las 8:00, la hora oficial de entrada era ya a las 6:50.
 
 Además, asistía a una escuela nocturna de formación técnica (_Technikerschule_). De no haber contado con esta posibilidad, habría tenido que coger el S8 y autobús (o ir andando, lo que me habría llevado bastante más tiempo). Por eso estaba muy agradecido a mis compañeros por ofrecerme esta posibilidad de compartir el coche: así podía dormir un poco más por las mañanas. De lo contrario, habría tenido que salir de casa unos 30 minutos antes.
+
 #### **La B7: 15 kilómetros a través del valle**
 
 Esta es la irónica realidad cotidiana de la B7 en Wuppertal cuando se recorren los aproximadamente 15 kilómetros de carretera que atraviesan el valle por el que se extiende la ciudad. Tanto mis antiguos compañeros como otros colegas turcos, portugueses y griegos comentaban a veces la situación sin demasiados rodeos:
@@ -244,6 +245,7 @@ Esta es la irónica realidad cotidiana de la B7 en Wuppertal cuando se recorren 
 «¡Eh, idiotas, id por la derecha y dejad de bloquear la carretera!»
 
 En 2005 y 2006 también recorría ya este trayecto con mi propio coche. Quería disponer de algo más de margen de tiempo y dejar de ir siempre con prisas para coger el tren de cercanías de las 7:08. Sin embargo, al final comprobé que, a esas horas, tardaba más en llegar al destino en coche que combinando el tren con el trayecto a pie.
+
 #### **El final del coche compartido y un nuevo ritmo de trabajo**
 
 La razón por la que finalmente dejé de compartir el coche con mis compañeros fue que ellos empezaban a trabajar ya a las 6:00, mientras que yo, hasta que me mudé a Gruiten, comenzaba mi jornada entre las 7:48 y las 7:52 en aproximadamente el 80 % de los días laborables.
@@ -280,6 +282,7 @@ Das ergänzt die Erinnerung um eine wichtige Nuance: Die Bemerkung über die not
 ----
 
 #### **Eine interessante autobiografische Pointe:** 
+
 Du hast zweimal unterschiedliche Lösungen für dasselbe Problem ausprobiert: zuerst die Fahrgemeinschaft, später das eigene Auto. Am Ende war ausgerechnet die Kombination aus öffentlichem Verkehr und Fußweg die zeitsparendere Variante. Das passt auch gut zu deinem späteren Verhältnis zum Gehen: Nicht immer ist das Verkehrsmittel mit den vier Rädern das schnellste.
 
 Der Grund warrum ich die Fahrgemeinschaft verlassen habe, war das die Kollegen, dann schon um 6 h00 anfingen und ich bis zu meine Umzug nach Gruiten in 80% der Tag  um 7:48-7.52 zu arbeiten anfing. Wäre damals die Nordbahntrasse fertig gewesen, wäre ich mit dem Fahrad, wie viele meine ehemalige Kolegen getan haben,  gefahren, da durch die flexible Arbeitszeit man viel entspannte am morgen fahren könnte.
@@ -287,7 +290,6 @@ Der Grund warrum ich die Fahrgemeinschaft verlassen habe, war das die Kollegen, 
 Nach meine Umzug nach Gruiten, habe ich Aufgrund interne betreibliche Angelengenheiten in 90% der Fälle um 5:50 angefangen. 
 
 Das erklärt sehr gut, weshalb die Fahrgemeinschaft irgendwann nicht mehr sinnvoll war. Es lag nicht daran, dass du mit ihr unzufrieden warst, sondern schlicht daran, dass sich eure Arbeitszeiten auseinanderentwickelt hatten. Hinzu kommt ein interessanter Wechsel der Lebensumstände: erst die flexibleren Arbeitszeiten, dann der Umzug nach Gruiten und schließlich der deutlich frühere Arbeitsbeginn.
-
 
 **Eine kleine chronologische Überlegung für dein autobiografisches Kapitel:** Hier zeichnen sich drei unterschiedliche Phasen ab:
 

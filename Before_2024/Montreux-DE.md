@@ -183,6 +183,6 @@ Dieser zweite Titel verbindet die drei Ebenen der Geschichte: die persönliche L
 [Top](#Top)
 ### ➢
 
-↪ [Index](../Index.md)
+**↪** [Index](../Index.md)
 
  ...→

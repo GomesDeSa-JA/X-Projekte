@@ -8,13 +8,13 @@
 
 ---
 #####   Advogada(s)
-- Viagens/Acontecimentso
+- Viagens/Acontecimentos
 	-  [Vila Praia de Ancora → Nelas](202205-202506_O-Processo/20221007-000000_Vila-Praia-de-Ancora_Nelas.md)
 	-  [Rechnung ohne Rechtsberatung](202205-202506_O-Processo/20230203_Rechnung-ohne-Rechtsberatung.md)
 	-  [Haan → Viana do Castelo → Nelas](202205-202506_O-Processo/20230211_Haan_Viana-do-Castelo_Nelas.md)
 
 ---
-
+- [Acidente Elevador da Gloria](Outros-Temas/20250903_Acidente_Elevador-da-Gloria.md)
 -  [Akademie Klausenhof Emmerich – Hoppsches Konvikt](Before_1990/19860901_Akademie-Klausenhof_Hoppschen_Konvikt.md)
 -  [A gestão tradicional da paisagem](Before_1960/A-gestao-tradicional-da-paisagem.md)
 -  [O Tio Armando 1930 – ? – 1975 ](Before_1950/1930-1975_O-tio-Armando.md)
@@ -25,9 +25,9 @@
 [🔠](#Index) 
 
 -  [Behaviour-and-Trust](Outros-Temas/Behaviour-and-Trust.md)
-	-  Verhalten und Vertrauen
-	-  Comportamento e confiança
-	-  Comportamiento y confianza
+	- Verhalten und Vertrauen
+	- Comportamento e confiança
+	- Comportamiento y confianza
 
 -  [Belmonte](202205-202506_O-Processo/20220516-18_Belmonte.md)
 	- Uma cerveja e uma quinta
@@ -39,25 +39,24 @@
 -  [Os Bisavós](Before_1950/Meine_Urgroßeltern.md)
 -  [BMI – Body Mass Index ](Outros-Temas/Body-Mass-Index_BMI.md)
 -  [A Bola – Der Fußball](Before_1980/Quando-a-Bola-atravessou-o-rio.md)
-	-  _Once upon a time,_ 
-	-  _Érase una vez un balón_
-	-  _Era uma vez uma bola_
+	- _Once upon a time,_ 
+	- _Érase una vez un balón_
+	- _Era uma vez uma bola_
 	-  _Es war einmal ein Ball,_
 -  [Braga](202205-202506_O-Processo/20220504-07_Haan_Porto_Braga.md)
-
 
 ---
 #### C
 [🔠](#Index) 
 
 -  [Campo Gerês](202205-202506_O-Processo/20220507-10_Campo-Geres.md)
-	-  Os Homens Bons
-	-  Los hombres buenos
-	-  Die guten Männer
-	-  The Good Men
+	- Os Homens Bons
+	- Los hombres buenos
+	- Die guten Männer
+	- The Good Men
 
--  [As  Cegonhas ou as Picotas](Before_1980/Cegonhas_ou_Picotas.md)
--  [Coimbra  – Santa Clara – ](Before_1990/19880303_Coimbra_Santa-Clara.md)
+- [As  Cegonhas ou as Picotas](Before_1980/Cegonhas_ou_Picotas.md)
+- [Coimbra  – Santa Clara – ](Before_1990/19880303_Coimbra_Santa-Clara.md)
 - [O último convite](Before_2024/Die_letzte_Einladung.md)
 	- Die letzte Einladung
 	- La última invitación
@@ -106,11 +105,11 @@
 #### E
  [🔠](#Index) 
 
--  [As Eiras e as lajes](Before_2000/O-Mundo-das-Eiras.md)
--  [Erinnerungsfragmente](Outros-Temas/Erinnerungsfragmente.md)
+- [As Eiras e as lajes](Before_2000/O-Mundo-das-Eiras.md)
+- [Erinnerungsfragmente](Outros-Temas/Erinnerungsfragmente.md)
 -  [Exageración](202205-202506_O-Processo/Exageración.md)
--  [Exagero](202205-202506_O-Processo/Exagero.md)
--  [Exaggeration](202205-202506_O-Processo/Exaggeration.md)
+	-  [Exagero](202205-202506_O-Processo/Exagero.md)
+	-  [Exaggeration](202205-202506_O-Processo/Exaggeration.md)
 
 ---
 #### F
@@ -126,7 +125,6 @@
 	- The French and the foreigners 
 	- Os franceses e os estrangeiros 
 	- Los franceses y los extranjeros 
-
 -  [Fumadinha](202205-202506_O-Processo/20220521-19h00_Fumadinha.md)
 ---
 
@@ -148,7 +146,6 @@
 	-  O Governo paga?
 	-  Does the Government Pay?
 	 
-
 ---
 #### H
  [🔠](#Index) 
@@ -163,13 +160,11 @@
  [🔠](#Index) 
  
 -   [IA – Inteligência Artificial ](Outros-Temas/Artificial-Intelligence.md)
-- 
 -  [Idanha a Nova](202205-202506_O-Processo/20220512-16_Idanha-a-Nova.md)
 	-  This photo isn't fake.
 	-   Dieses Foto ist keine Täuschung.
 	-   Esta fotografia não é uma ilusão.
 	-   Esta foto no es un engaño.
-
 
 ---
 #### J
@@ -178,13 +173,12 @@
 -  [Jakobsweg 🥾](#Os_Caminhos)
 	-  Saint James Way 🥾
 
-- 
 -  [The journey was the best part ](Between1996–2011_2012–2021/2012-2021-Der-Weg-ist-das-Beste.md)
 	- Lo mejor era el camino
 	-  O melhor era o caminho
 	-  Der Weg war das Beste
 
-- 
+
 -  [Juizes  🇩🇪 vs 🇵🇹](Outros-Temas/Richter_DE_vs_PT.md)
 - 
 
@@ -194,29 +188,22 @@
 
 -  [KI – Künstliche Intelligenz ](Outros-Temas/Artificial-Intelligence.md)
 -  
-- 
  
 ---
 #### L
  [🔠](#Index) 
 
 -  [A lagarta ](Outros-Temas/A-lagarta.md)
--  
-- 
 -  [Lima – Madrid](Before_2020/Lima-Madrid.md)
-- 
 -  [Os bons velhos **Lobos** maus](Outros-Temas/Os-Bons-velhos-Lobos-maus.md)
-	-  Die guten alten bösen Wölfe
-	-  Los buenos y viejos Lobos malos
-	-  The Good Old Bad Wolves
--  
+	- Die guten alten bösen Wölfe
+	- Los buenos y viejos Lobos malos
+	- The Good Old Bad Wolves
 -  [Mehr **Leben** und weniger Illusionen](Mehr_Leben.md)
 	- Más vida  y menos des-Ilusión
 	- More life and fewer illusions
 	- Mais vida e menos des-Ilusão
 	
-
-
 
 ---
 ### M – R
@@ -224,14 +211,12 @@
  [🔠](#Index) 
 
 -  [Makabre Momente ](Before_2010/Makabre-Momente_Fragmente-des-Lebens.md)
-- 
 -  [A **Malha** e umas Cervejas frescas](Before_2000/A-Malha-e-Umas-Cervejas-frescas.md)
 	-  Das Dreschen und ein paar kühle Bier
 	-  La trilla e unas cervezas fresquitas
 	-  The Threshing and a few cold beers
 
 - [O Milho,  Der Mais, El Maîz, The Maize ](Before_1990/Experiencias-na-Vida_O-Milho.md)
-
 
 - [Montreux](Before_2024/Montreux-DE.md)
 	- **Oder** 700–800 Francs und ein kleines Haus im Alentejo
@@ -254,7 +239,6 @@
 
 -  
 -  
--  
 
 ---
 #### P
@@ -272,8 +256,8 @@
 		-  Mi navaja suiza
 		-  My Swiss Army Knife
 	- [Anulado](202205-202506_O-Processo/20250515_Tribunal-Anulado.md)
-	-  
-
+	
+-  [Rechnung ohne Rechtsberatung](202205-202506_O-Processo/20230203_Rechnung-ohne-Rechtsberatung.md)
 
 ---
 
@@ -286,20 +270,19 @@
 - [Perdido em Seixas](202205-202506_O-Processo/20220901-130000_Perdido-em-Seixas_Minho.md)
 - [Preparations for the Return](202205-202506_O-Processo/202109-20220505_Preparations_for_the_Return.md)
 	-  Vorbereitungen für die Rückkehr
-	-  **Preparações para o regresso**
+	-  Preparações para o regresso
 	-  Preparativos para el regreso
 	
----
-#### Processo Judicial
-
--  [Rechnung ohne Rechtsberatung](202205-202506_O-Processo/20230203_Rechnung-ohne-Rechtsberatung.md)
+- [Pure-stress-and-incredibly-demotivating](Pure-stress-and-incredibly-demotivating.md)
+	- [Acidente Elevador da Gloria](Outros-Temas/20250903_Acidente_Elevador-da-Gloria.md)
+	-  [Dunkel Fahrt or Newcomer by Dark Run](Outros-Temas/Newcomer-by-Dark-Run.md)
+	-  [Lima-Madrid](Before_2020/Lima-Madrid.md)
 
 ---
 #### Q
  [🔠](#Index) 
 
 - 
--  
 
 ---
 #### R
@@ -310,7 +293,7 @@
 	-   [Readme_Die-Mieten_und-die-erschwinglichen-Preise](Readme_Die-Mieten_und-die-erschwinglichen-Preise.md)
 	-   [Readme_Los-alquileres_y-los-precios-asequibles](Readme_Los-alquileres_y-los-precios-asequibles.md)
 	-   [Readme_Rents_and-affordable-prices](Readme_Rents_and-affordable-prices.md) 
--  [O Rebusco](Before_1980/O_Rebusco.md) 
+-  [O Rebusco](Before_1980/O_Rebusco.md)
 -  [O Regresso –Readme– ](202205-202506_O-Processo/Readme_O-Regresso.md)
 -   [O-Retorno-Index](202109-202205_O-Retorno-Index.md)
 -  [Richter 🇩🇪 vs 🇵🇹](Outros-Temas/Richter_DE_vs_PT.md)
@@ -320,7 +303,6 @@
 	-  Un espresso sin información
 	-  Espresso without any information 
 	-  [Vila Seca e a Crise do Bem-Estar](Outros-Temas/Vila-Seca_e_a-Crise-do-Bem-Estar.md)
-- 
 
 ---
 ###  S – Z
@@ -363,8 +345,6 @@
 	-  No voy a pedir perdón
 	-  I won’t apologise
 	-  Ich entschuldige mich nicht
-- 
-
 
 ---
 #### U
@@ -385,7 +365,7 @@
 	-  Visual Theatre Piece
 	-  Peça de Teatro Visual
 	-  Obra de Teatro Visual
--  
+
 ---
 #### W
  [🔠](#Index) 

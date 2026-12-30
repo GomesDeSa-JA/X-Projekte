@@ -23,7 +23,7 @@ Stellt euch einmal vor, ein Schneesturm zieht auf und ihr müsst bereits um vier
 
 Ich habe jedoch nur **12,60 Franken** bezahlt. Ohne den Mitarbeiterrabatt hätte die gesamte Rechnung also 16,80 Franken betragen.
 
-Das ist wirklich teuer! Ein Espresso kostet in der Schweiz 4,40 Franken. Allerdings habe ich, wie ich einer Dame in der Pousada da Juventude am 14. und 15. Februar 2023 in Viana do Castelo erklärte, auch eine etwas andere Rechnung aufgestellt:
+Das ist wirklich teuer! Ein Espresso kostet in der Schweiz 4,40 Franken. Allerdings habe ich, wie ich einer Dame in der Pousada da Juventude in Viana do Castelo am 14. und 15. Februar 2023 in Viana do Castelo erklärte, auch eine etwas andere Rechnung aufgestellt:
 
 In der Schweiz geht man vielleicht einmal pro Woche einen Espresso trinken und gibt dafür 4,40 Franken aus. In Portugal hingegen trinke ich ungefähr acht bis zehn Espressi pro Woche, die jeweils zwischen 80 Cent und einem Euro kosten. Das ergibt wöchentliche Ausgaben von etwa 6,40 bis 10 Euro.
 
@@ -214,7 +214,7 @@ O preço normal desta conta teria sido de **16,80 francos suíços**.
 
 No entanto, paguei apenas **12,60 francos**. Sem o desconto concedido aos funcionários, o valor total da conta seria, portanto, de 16,80 francos suíços.
 
-É realmente caro! Um café expresso custa 4,40 francos na Suíça. No entanto, como expliquei a uma senhora na Pousada da Juventude, nos dias 14 e 15 de fevereiro de 2023, também podemos fazer as contas de outra maneira:
+É realmente caro! Um café expresso custa 4,40 francos na Suíça. No entanto, como expliquei a uma senhora na Pousada da Juventude em Viana do Castelo, nos dias 14 e 15 de fevereiro de 2023, também podemos fazer as contas de outra maneira:
 
 Na Suíça, talvez se vá tomar um café expresso uma vez por semana, gastando 4,40 francos. Em Portugal, pelo contrário, bebo cerca de oito a dez cafés por semana, cada um a custar entre 80 cêntimos e um euro. Isso representa uma despesa semanal de aproximadamente 6,40 a 10 euros.
 
@@ -298,7 +298,7 @@ El precio normal de esta cuenta habría sido de **16,80 francos suizos**.
 
 Sin embargo, yo pagué solamente **12,60 francos**. Sin el descuento para empleados, el importe total habría ascendido a 16,80 francos suizos.
 
-¡Realmente es caro! Un espresso cuesta 4,40 francos en Suiza. Sin embargo, como le expliqué a una señora en la Pousada da Juventude los días 14 y 15 de febrero de 2023, también se puede plantear el cálculo de otra manera:
+¡Realmente es caro! Un espresso cuesta 4,40 francos en Suiza. Sin embargo, como le expliqué a una señora en la Pousada da Juventude, Viana do Castelo, los días 14 y 15 de febrero de 2023, también se puede plantear el cálculo de otra manera:
 
 En Suiza, quizá se sale a tomar un espresso una vez por semana y se gastan 4,40 francos. En Portugal, en cambio, yo tomo unos ocho o diez cafés por semana, a un precio de entre 80 céntimos y un euro cada uno. Esto supone un gasto semanal de aproximadamente 6,40 a 10 euros.
 
@@ -349,6 +349,7 @@ Quizá parte de la respuesta esté en que las personas tienen prioridades difere
 </details>
 
 ---
+
 [Top](#Top)
 ### **🇬🇧 The Last Invitation**
 > 30 March 2022
@@ -374,7 +375,7 @@ The regular price of this bill would have been **16.80 Swiss francs**.
 
 However, I paid only **12.60 francs**. Without the employee discount, the total bill would therefore have come to 16.80 Swiss francs.
 
-That is really expensive! An espresso costs 4.40 francs in Switzerland. However, as I explained to a lady at the Pousada da Juventude on 14 and 15 February 2023, there is another way of looking at the figures:
+That is really expensive! An espresso costs 4.40 francs in Switzerland. However, as I explained to a lady at the Pousada da Juventude, Viana do Castelo, on 14 and 15 February 2023, there is another way of looking at the figures:
 
 In Switzerland, you might go out for an espresso once a week and spend 4.40 francs. In Portugal, on the other hand, I drink around eight to ten espressos a week, each costing between 80 cents and one euro. That adds up to approximately 6.40 to 10 euros per week.
 

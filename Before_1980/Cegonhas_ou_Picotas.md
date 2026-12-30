@@ -1,14 +1,15 @@
  - [Index](../Index.md)
 
-![](media/A-Cegonha.webp)
-> Foto aus dem Internet **↑** : Ver Facebook: **BAIRRADA LOVERS** 
+### A Gaivota ou o Cavaleiro
 
-Comentários no Facebook
+**Comentários no Facebook** :  BAIRRADA LOVERS 
 
 - Também tirei água com esse aparelho. Na minha aldeia chamava-se **gaivota**.
 - Tirei muita água com este engenho , na minha terra se chamava **cavaleiro.**
 
----
+![](media/A-Cegonha.webp)
+> Foto aus dem Internet **↑** : Ver Facebook: **BAIRRADA LOVERS** 
+
 #### 🇩🇪  Die «Cegonhas» oder «Picotas» 
 – traditionelle Schöpfvorrichtungen
 

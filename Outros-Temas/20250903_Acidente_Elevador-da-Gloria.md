@@ -1,4 +1,7 @@
-
+ - [Index](../Index.md)
+ ###### Top
+ ---
+### Elevador da Gloria, Lisboa
 
 
 <details>
@@ -86,11 +89,15 @@ El informe preliminar de la **GPIAAF** reveló que el accidente del **Elevador d
 
 ---
 
+**↪** [Lima → Madrid](Lima-Madrid.md)
+
 **↪** [Newcomer by Dark Run](Newcomer-by-Dark-Run.md)
 
 **↪** [Pure-stress-and-incredibly-demotivating](Pure-stress-and-incredibly-demotivating.md)
 
 ---
+
+[Top](#Top)
 ### ➢
 
 ↪ [Index](../Index.md)

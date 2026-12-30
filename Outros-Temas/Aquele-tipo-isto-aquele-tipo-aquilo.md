@@ -22,6 +22,7 @@ Não peço desculpa por ser um pouco brusco quando descrevo alguém desta forma.
 <summary>Mas, peço desculpa</summary>
 
 #### Gostaria
+
 de aproveitar esta oportunidade para pedir desculpa aos animais que utilizei para descrever o caráter de algumas pessoas, embora essas pessoas não mereçam, nem de longe, ser comparadas a animais tão úteis.
 
 Ao longo dos milénios, os abutres salvaram a humanidade de muitas pandemias.

@@ -17,7 +17,7 @@ Die Frage, die sich daraus ergibt, geht weit über Vilarinho das Furnas hinaus: 
 ---
 #### 🇵🇹 Os «Homens Bons» – Uma decisão democrática e a ditadura da tradição
 
-A problemática dos «Homens Bons» não é, de modo algum, recente. Lembro-me de um livro que comprei há muitos anos: _Diário de Link_, de Francisco Duarte Mangas.
+A problemática dos «Homens Bons» não é, de modo algum, recente. Lembro-me de um livro que comprei há uns anos: _Diário de Link_, de Francisco Duarte Mangas.
 
 A história passa-se em Vilarinho das Furnas, durante a Guerra Civil Espanhola. A obra mostra como uma comunidade aldeã, que toma decisões coletivamente e segundo regras democráticas, pode acabar por se submeter à ditadura das suas próprias tradições e costumes.
 
@@ -30,7 +30,7 @@ A questão que daqui resulta vai muito além de Vilarinho das Furnas: quem tem o
 
 #### 🇪🇸 Los «Homens Bons» – Una decisión democrática y la dictadura de la tradición
 
-El problema de los «Homens Bons» no es, ni mucho menos, algo nuevo. Recuerdo un libro que compré hace muchos años: _Diário de Link_, de Francisco Duarte Mangas.
+El problema de los «Homens Bons» no es, ni mucho menos, algo nuevo. Recuerdo un libro que compré hace unos años: _Diário de Link_, de Francisco Duarte Mangas.
 
 La historia transcurre en Vilarinho das Furnas, durante la Guerra Civil española. La obra muestra cómo una comunidad rural que toma sus decisiones colectivamente y siguiendo unas normas democráticas puede acabar sometiéndose a la dictadura de sus propias tradiciones y costumbres.
 

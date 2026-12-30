@@ -192,15 +192,12 @@ Allí, la gente se habría dejado entusiasmar por aquellas cifras, habría repet
 
 Así es como algunas afirmaciones aisladas se convierten en historias que, con el tiempo, muchas personas llegan a considerar verdaderas.
 
+---
 
-- [Uebertreibung](Uebertreibung.md)
-
-- [Exagero](Exagero.md)
-
-- [Exaggeration](Exaggeration.md)
-
--  [Campo Gerês](20220507-10_Campo-Geres.md)
-
+- [🇩🇪 Uebertreibung](Uebertreibung.md)
+- [🇵🇹 Exagero](Exagero.md)
+- [🇬🇧 Exaggeration](Exaggeration.md)
+- [Campo Gerês](20220507-10_Campo-Geres.md)
 
 ---
 

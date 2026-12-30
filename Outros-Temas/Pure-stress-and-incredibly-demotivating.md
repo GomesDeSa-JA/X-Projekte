@@ -1,6 +1,11 @@
+ - [Index](../Index.md)
+###### Top
+
+---
+#### 🇩🇪 Reiner Stress und unglaublich demotivierend
 
 <details>
-<summary>🇩🇪 Könntest du bitte nachfragen? </summary>
+<summary>Könntest du bitte nachfragen? </summary>
 
 Ich habe früher in einem Instandhaltungswerk der Deutschen Bahn in der Elektronikabteilung gearbeitet. Wir waren für die Prüfung und Reparatur von Elektronikmodulen der Steuerungs-, Regelungs- und Leittechnik zuständig.
 > 
@@ -13,19 +18,31 @@ Ich habe früher in einem Instandhaltungswerk der Deutschen Bahn in der Elektron
 > Während der Ausbildung mussten wir Probleme noch eigenständig mit allen verfügbaren Komponenten lösen. In der Praxis hingegen muss man sich an den zuständigen Projektingenieur oder Techniker wenden. Wenn man Glück hat, bekommt man innerhalb von 5 bis 10 Tagen eine erste Rückmeldung.
 > 
 > Dieser muss nämlich erst alle technischen Spezifikationen prüfen, ein Angebot einholen und anschließend die Genehmigung der gesamten Dokumentation durch das Eisenbahn-Bundesamt erwirken. Alternativ muss er den jeweiligen Hersteller kontaktieren, um zu klären, ob ein zertifiziertes Ersatzteil existiert.
-> 
-> Aus den ursprünglichen 5 bis 10 Minuten wurden so schnell 5 bis 10 Monate. Ich habe mich zwar immer gefreut, wenn nach so langer Zeit endlich eine Lösung vorlag, aber  oft musste ich eine Baugruppe letztlich unrepariert aussortieren – trotz der vielen Zeit, die ich schon investiert hatte. 
-> 
 
+
+> Aus den ursprünglichen 5 bis 10 Minuten wurden so schnell 5 bis 10 Monate. Ich habe mich zwar immer gefreut, wenn nach so langer Zeit endlich eine Lösung vorlag, aber  oft musste ich eine Baugruppe letztlich unrepariert aussortieren – trotz der vielen Zeit, die ich schon investiert hatte. 
 
 Und dann  immer dieselbe Frage: Was ist mit dies oder das los? Ich weiß es nicht.
 Könntest du bitte nachfragen?
 
-> **Das war extrem stressig und absolut demotivierend.**
+**Das war extrem stressig und absolut demotivierend.**
+
+---
+
 
 </details>
 
+Drei Geschichten, drei Situationen, drei verschiedene Epochen und unterschiedliche Ergebnisse – und doch haben sie alle eines gemeinsam: die Entscheidung über **„wer?“, „wie?“ und „wann?“**
+
+> - [Acidente Elevador da Gloria](20250903_Acidente_Elevador-da-Gloria.md):  Wen hätte ich fragen können, um herauszufinden, welches Stahlseil das richtige wäre?
+
+> - [Lima-Madrid](../Before_2020/Lima-Madrid.md): Wer traf in Madrid die Entscheidung, das Flugzeug am Boden zu halten, den königlichen Passagier sechs Stunden warten zu lassen und eine mögliche Flut von Gerichtsverfahren zu riskieren?
+
+> - [Newcomer-by-Dark-Run](Newcomer-by-Dark-Run.md): Ich war völlig gelassen, denn ich wusste, dass ich alles richtig gemacht hatte. Aber wäre ich auch gelassen gewesen, wenn ich alles richtig gemacht hätte – und wenn trotzdem etwas passiert wäre?
+
 ---
+[Top](#Top)
+#### Puro stress e incrivelmente desmotivador
 
 <details>
 <summary>🇵🇹 Podias perguntar, por favor?</summary>
@@ -49,12 +66,25 @@ Podias perguntar, por favor?
 
 > **Isso era, por vezes, puro stress e muito desmotivador.**
 
+---
+
 </details>
+
+Três histórias, três situações, três épocas diferentes e resultados distintos – e, no entanto, todas têm uma coisa em comum: a decisão sobre **«quem?», «como?» e «quando?»**
+
+> - [Acidente do Elevador da Glória](20250903_Acidente_Elevador-da-Gloria.md): A quem poderia ter perguntado para saber qual seria o cabo de aço adequado?
+
+> - [Lima-Madrid](../Before_2020/Lima-Madrid.md): Quem tomou a decisão em Madrid de manter o avião em terra, fazer o passageiro real esperar seis horas e arriscar uma possível avalanche de processos judiciais?
+
+> - [Newcomer-by-Dark-Run](Newcomer-by-Dark-Run.md):  Eu estava completamente calmo, porque sabia que tinha feito tudo certo. Mas estaria também calmo se tivesse feito tudo certo – e se, mesmo assim, algo tivesse acontecido?
 
 ---
 
+[Top](#Top)
+#### 🇪🇸 Puro estrés e increíblemente desmotivador
+
 <details>
-<summary>🇪🇸 ¿Podrías preguntarlo, por favor? </summary>
+<summary> ¿Podrías preguntarlo, por favor? </summary>
 
 Trabajé en un taller de mantenimiento de la Deutsche Bahn, en el departamento de electrónica. Nos encargábamos de la revisión y reparación de módulos electrónicos de tecnología de control, regulación y señalización.
 > 
@@ -75,12 +105,25 @@ Y luego siempre la misma pregunta: ¿qué pasa con esto o aquello? No lo sé.
 
 > **Eso a veces era puro estrés y resultaba muy desmotivador.**
 
+---
+
 </details>
+
+Tres historias, tres situaciones, tres épocas diferentes y resultados distintos; y, sin embargo, todas tienen algo en común: la decisión sobre **«¿quién?», «¿cómo?» y «¿cuándo?»**
+
+> - [Acidente do Elevador da Glória](20250903_Acidente_Elevador-da-Gloria.md): ¿A quién podría haber preguntado para saber cuál sería el cable de acero adecuado?
+
+> - [Lima-Madrid](../Before_2020/Lima-Madrid.md): ¿Quién tomó la decisión en Madrid de mantener el avión en tierra, hacer esperar seis horas al pasajero real y arriesgarse a una posible avalancha de demandas judiciales?
+
+> - [Newcomer-by-Dark-Run](Newcomer-by-Dark-Run.md): Estaba completamente tranquilo, porque sabía que lo había hecho todo bien. Pero, ¿estaría igual de tranquilo si lo hubiera hecho todo bien y, aun así, hubiera pasado algo?
 
 ---
 
+[Top](#Top)
+#### 🇬🇧 Pure stress and-incredibly demotivating
+
 <details>
-<summary>🇬🇧 Could you please ask? </summary>
+<summary> Could you please ask? </summary>
 
 > I used to work in a Deutsche Bahn maintenance depot within the electronics department. We were responsible for testing and repairing electronic modules for control, regulation, and signaling technology.
 > 
@@ -102,14 +145,25 @@ Could you please ask?
 
 > **That was sometimes pure stress and incredibly demotivating.**
 
+---
+
 </details>
+
+Three stories, three situations, three different eras and different outcomes – and yet they all have one thing in common: the decision regarding **‘who?’, ‘how?’ and ‘when?’**
+
+
+> - [Acidente do Elevador da Glória](20250903_Acidente_Elevador-da-Gloria.md): Who could I have asked to find out which steel cable would be the right one?
+
+> - [Lima-Madrid](../Before_2020/Lima-Madrid.md): Who made the decision in Madrid to ground the aeroplane, make the royal passenger wait six hours and risk a possible avalanche of legal proceedings?
+
+> - [Newcomer-by-Dark-Run](Newcomer-by-Dark-Run.md): I was completely calm, because I knew I’d done everything right. But would I have been just as calm if I’d done everything right – and yet something had still gone wrong?
 
 ---
 
-**↪** 
+[Top](#Top)
+### ➢
 
- 🔁 [Index](../Index.md)
+↪ [Index](../Index.md)
 
  ...→
-
 
