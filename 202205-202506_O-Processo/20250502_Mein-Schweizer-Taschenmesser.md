@@ -1,13 +1,6 @@
  - [Index](../Index.md)
+###### Top
 
-<details>
-<summary>➢</summary>
-
-Ich habe den Text zunächst sprachlich überarbeitet und chronologisch neu geordnet. Dabei habe ich den persönlichen, leicht humorvollen Erzählton beibehalten. Besonders die Begegnung mit den Polizisten in Portela-Sintra sollte ihre etwas ungewöhnlich , aber durchaus bemerkenswerte Wirkung behalten.
-
-Ich habe außerdem Wiederholungen entfernt, unvollständige Sätze ergänzt und die technischen Einzelheiten zur Klingenlänge verständlicher formuliert. Die vier Fassungen sind jeweils eigenständig und möglichst natürlich formuliert.
-
-</details>
 ### 🇩🇪 Mein Schweizer Taschenmesser
 
 Im November oder Dezember 2011 kaufte ich mir für 40 Euro ein Schweizer Taschenmesser. Es gehörte zur Vorbereitung meiner Ausrüstung für meinen ersten Jakobsweg nach Santiago de Compostela im Jahr 2012.
@@ -88,7 +81,10 @@ Eigentlich wäre dieses Messer ein idealer Ersatz für dasjenige gewesen, das ic
 </details>
 
 ---
----
+
+[Top](#Top)
+
+
 ### 🇵🇹 O meu canivete suíço
 
 Em novembro ou dezembro de 2011, comprei um canivete suíço por 40 euros. Fazia parte da preparação do equipamento para o meu primeiro Caminho de Santiago, que faria em 2012, com destino a Santiago de Compostela.
@@ -169,7 +165,8 @@ Na verdade, teria sido uma substituta ideal para a faca que utilizo na cozinha d
 </details>
 
 ---
----
+
+[Top](#Top)
 #### 🇪🇸 Mi navaja suiza
 
 En noviembre o diciembre de 2011 me compré una navaja suiza por 40 euros. Formaba parte de la preparación del equipo que necesitaría para mi primer Camino de Santiago, que realizaría en 2012 con destino a Santiago de Compostela.
@@ -250,7 +247,8 @@ En realidad, habría sido un sustituto ideal del cuchillo que llevo utilizando e
 </details>
 
 ---
----
+
+[Top](#Top)
 #### My Swiss Army Knife
 
 In November or December 2011, I bought myself a Swiss Army knife for €40. It was part of the preparations for the equipment I would need for my first Camino de Santiago in 2012, heading for Santiago de Compostela.
@@ -377,6 +375,8 @@ Gleichzeitig bin ich durchaus dafür, den Umgang mit solchen Gegenständen in de
 </details>
 
 ---
+
+[Top](#Top)
 
 ↪ [Index](../Index.md)
 

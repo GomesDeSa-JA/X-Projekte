@@ -431,7 +431,7 @@ Is it the money you earn, the car you drive and the things you can afford? Or is
 
 [Top](#Top)
 
-↪ [Sabugueiro](../202205-202206_O-processo/20220518-20_Sabugueiro.md)
+↪ [Sabugueiro](202205-202206_O-processo/20220518-20_Sabugueiro.md)
 
 ↪ [Index](../Index.md)
 

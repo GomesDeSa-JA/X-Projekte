@@ -8,7 +8,7 @@
 
 ---
 #####   Advogada(s)
-- Viagens
+- Viagens/Acontecimentso
 	-  [Vila Praia de Ancora → Nelas](202205-202506_O-Processo/20221007-000000_Vila-Praia-de-Ancora_Nelas.md)
 	-  [Rechnung ohne Rechtsberatung](202205-202506_O-Processo/20230203_Rechnung-ohne-Rechtsberatung.md)
 	-  [Haan → Viana do Castelo → Nelas](202205-202506_O-Processo/20230211_Haan_Viana-do-Castelo_Nelas.md)
@@ -30,10 +30,10 @@
 	-  Comportamiento y confianza
 
 -  [Belmonte](202205-202506_O-Processo/20220516-18_Belmonte.md)
-	-  Ein Weizenbier im Angebot und eine „Quinta“ zu verkaufen
-	-  Uma cerveja de trigo em promoção e uma quinta à venda
-	-  Una cerveza de trigo de oferta y una «quinta» en venta
-	-  A Wheat Beer on Special Offer and a Quinta for Sale
+	- Uma cerveja e uma quinta
+	- Ein Bier und ein Landgut
+	- Una cerveza y una finca
+	- A beer and a farm
 
 -  [Bernoulli-Effekt](Outros-Temas/Bernoulli-Effekt.md)
 -  [Os Bisavós](Before_1950/Meine_Urgroßeltern.md)
@@ -112,7 +112,6 @@
 -  [Exagero](202205-202506_O-Processo/Exagero.md)
 -  [Exaggeration](202205-202506_O-Processo/Exaggeration.md)
 
-
 ---
 #### F
  [🔠](#Index) 
@@ -122,7 +121,7 @@
 	-  Facebook – Antes de hoy
 	-  Facebook – Antes de hoje
 	-  Facebook – davor
-- 
+
 - [Die Franzosen und die Ausländer ](Before_1990/Os_Franceses.md)
 	- The French and the foreigners 
 	- Os franceses e os estrangeiros 
@@ -155,7 +154,6 @@
  [🔠](#Index) 
 
 - [Handy Chronik](Outros-Temas/Handy_Telemovel-Chronik.md)
-- 
 -   [Horacio Coimbra Rodrigues](202205-202506_O-Processo/Infos_Horacio-Coimbra-Rodrigues.md)
 >Um  de muitos casos estranhos no processo
 
@@ -207,12 +205,12 @@
 - 
 -  [Lima – Madrid](Before_2020/Lima-Madrid.md)
 - 
--  [Os bons velhos Lobos maus](Outros-Temas/Os-Bons-velhos-Lobos-maus.md)
+-  [Os bons velhos **Lobos** maus](Outros-Temas/Os-Bons-velhos-Lobos-maus.md)
 	-  Die guten alten bösen Wölfe
 	-  Los buenos y viejos Lobos malos
 	-  The Good Old Bad Wolves
 -  
--  [Mehr Leben und weniger Illusionen](Mehr_Leben.md)
+-  [Mehr **Leben** und weniger Illusionen](Mehr_Leben.md)
 	- Más vida  y menos des-Ilusión
 	- More life and fewer illusions
 	- Mais vida e menos des-Ilusão
@@ -227,7 +225,7 @@
 
 -  [Makabre Momente ](Before_2010/Makabre-Momente_Fragmente-des-Lebens.md)
 - 
--  [A Malha e umas Cervejas frescas](Before_2000/A-Malha-e-Umas-Cervejas-frescas.md)
+-  [A **Malha** e umas Cervejas frescas](Before_2000/A-Malha-e-Umas-Cervejas-frescas.md)
 	-  Das Dreschen und ein paar kühle Bier
 	-  La trilla e unas cervezas fresquitas
 	-  The Threshing and a few cold beers
@@ -236,10 +234,10 @@
 
 
 - [Montreux](Before_2024/Montreux-DE.md)
-	- Oder 700–800 Francs und ein kleines Haus im Alentejo
-	- O 700-800 francos y una casita en el Alentejo
-	- Or 700–800 francs and a little house in the Alentejo
-	- Ou 700-800 francos e uma casinha no Alentejo
+	- **Oder** 700–800 Francs und ein kleines Haus im Alentejo
+	- **O** 700-800 francos y una casita en el Alentejo
+	- **Or** 700–800 francs and a little house in the Alentejo
+	- **Ou** 700-800 francos e uma casinha no Alentejo
 
 -  [Muedigkeit im Gesundheitssystem](Outros-Temas/Muedigkeit-im-Gesundheitssystem.md)
 
