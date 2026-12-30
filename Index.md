@@ -133,10 +133,6 @@
 
 ### G – L
 
-<details open>
-<summary>G  ...  →  ...  L</summary>
-
-
 #### G
  [🔠](#Index) 
 
@@ -222,7 +218,7 @@
 	- Mais vida e menos des-Ilusão
 	
 
-</details>
+
 
 ---
 ### M – R
@@ -238,13 +234,19 @@
 	-  The Threshing and a few cold beers
 
 - [O Milho,  Der Mais, El Maîz, The Maize ](Before_1990/Experiencias-na-Vida_O-Milho.md)
+
+<details open>
+<summary>Montreux</summary>
+
 - [Montreux](Before_2024/Montreux-DE.md)
 	- Oder 700–800 Francs und ein kleines Haus im Alentejo
 	- O 700-800 francos y una casita en el Alentejo
 	- Or 700–800 francs and a little house in the Alentejo
 	- Ou 700-800 francos e uma casinha no Alentejo
--  [Muedigkeit im Gesundheitssystem](Outros-Temas/Muedigkeit-im-Gesundheitssystem.md)
 
+</details>
+
+-  [Muedigkeit im Gesundheitssystem](Outros-Temas/Muedigkeit-im-Gesundheitssystem.md)
 
 ---
 #### N
