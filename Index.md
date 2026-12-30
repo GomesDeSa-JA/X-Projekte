@@ -12,7 +12,7 @@
 	-  [Vila Praia de Ancora → Nelas](202205-202506_O-Processo/20221007-000000_Vila-Praia-de-Ancora_Nelas.md)
 	-  [Rechnung ohne Rechtsberatung](202205-202506_O-Processo/20230203_Rechnung-ohne-Rechtsberatung.md)
 	-  [Haan → Viana do Castelo → Nelas](202205-202506_O-Processo/20230211_Haan_Viana-do-Castelo_Nelas.md)
-- 
+
 ---
 
 -  [Akademie Klausenhof Emmerich – Hoppsches Konvikt](Before_1990/19860901_Akademie-Klausenhof_Hoppschen_Konvikt.md)
@@ -28,13 +28,13 @@
 	-  Verhalten und Vertrauen
 	-  Comportamento e confiança
 	-  Comportamiento y confianza
-- 
+
 -  [Belmonte](202205-202506_O-Processo/20220516-18_Belmonte.md)
 	-  Ein Weizenbier im Angebot und eine „Quinta“ zu verkaufen
 	-  Uma cerveja de trigo em promoção e uma quinta à venda
 	-  Una cerveza de trigo de oferta y una «quinta» en venta
 	-  A Wheat Beer on Special Offer and a Quinta for Sale
-- 
+
 -  [Bernoulli-Effekt](Outros-Temas/Bernoulli-Effekt.md)
 -  [Os Bisavós](Before_1950/Meine_Urgroßeltern.md)
 -  [BMI – Body Mass Index ](Outros-Temas/Body-Mass-Index_BMI.md)
@@ -133,7 +133,7 @@
 
 ### G – L
 
-<details>
+<details open>
 <summary>G  ...  →  ...  L</summary>
 
 
