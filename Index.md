@@ -225,10 +225,6 @@
 #### M
  [🔠](#Index) 
 
-
-<details open>
-<summary>🇲</summary>
-
 -  [Makabre Momente ](Before_2010/Makabre-Momente_Fragmente-des-Lebens.md)
 - 
 -  [A Malha e umas Cervejas frescas](Before_2000/A-Malha-e-Umas-Cervejas-frescas.md)
@@ -247,7 +243,6 @@
 
 -  [Muedigkeit im Gesundheitssystem](Outros-Temas/Muedigkeit-im-Gesundheitssystem.md)
 
-</details>
 
 ---
 #### N
@@ -394,19 +389,24 @@
 	-  Que maravilha
 	-  ¡Qué maravilla!
 	-  How wonderful!
-- 
+
 
 ---
+
+<details >
+<summary>🇽 → 🇿</summary>
+
+
 #### X
  [🔠](#Index) 
 
 - 
-- 
+
+
 ---
 #### Y
  [🔠](#Index) 
 
-- 
 - 
 
 ---
@@ -414,13 +414,45 @@
  [🔠](#Index) 
 
 - 
-- 
+
+</details>
+
 ---
 
 <details>
 <summary>  </summary>
 
 🇬🇧 🇪🇸 🇵🇹 🇩🇪 
+<details>
+<summary>🔡</summary>
+
+🇦  
+🇧
+🇨
+🇩
+🇪
+🇫
+🇬
+🇭
+🇮
+🇯
+🇰
+🇱
+🇲
+🇳
+🇴
+🇵
+🇶
+🇷
+🇸
+🇹
+🇺
+🇻
+🇼
+🇽
+🇾
+🇿
+</details>
 
 </details>
 
