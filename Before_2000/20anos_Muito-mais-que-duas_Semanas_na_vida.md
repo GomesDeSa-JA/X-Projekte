@@ -117,9 +117,9 @@ Como não conseguia expressar-se em francês e para evitar futuros mal-entendido
 
 #### Em missão do Estado com "carro de vacas"
 
-Chegou mesmo a fazer alguns fretes, transportando os postes de eletricidade no seu carro de vacas. Penso que o percurso era de Decermilo até Vila Boa – cerca de três quilómetros –, uma vez que os camiões pesados não conseguiam passar pelos caminhos rurais acidentadas e cheios de sulcos.
+Chegou mesmo a fazer alguns fretes, transportando os postes de eletricidade no seu carro de vacas. Penso que o percurso era de Decermilo até Vila Boa – cerca de três quilómetros –, uma vez que os camiões pesados não conseguiam passar pelos caminhos rurais acidentados e cheios de sulcos.
 
-Só quem conheceu, nos anos 80, a estrada que vai de Vila Boa à Fraga e que, daí, continua para Pinheiro ou Senhor dos Caminhos consegue imaginar como seria o caminho entre Decermilo e Vila Boa naquela época.
+Só quem conheceu, nos anos 80, a estrada/o camino que vai de Vila Boa à Fraga e que, daí, continua para Pinheiro ou Senhor dos Caminhos consegue imaginar como seria o caminho entre Decermilo e Vila Boa naquela época.
 
 Quem carregava os reboques "até ao topo, alto " até cima com pinheiros, lenha ou feno tinha de conduzir muito devagar, devido às inclinações e ao piso irregular. Os buracos, os sulcos e as poças de lama, provocados pela passagem dos tratores e dos carros de gado, tornavam os caminhos particularmente difíceis, sobretudo quando chovia.
 

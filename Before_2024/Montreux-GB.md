@@ -17,10 +17,18 @@ A story about age, earnings, pensions, and life choices, along with the expectat
 
 In 2020, I visited someone in Switzerland. While there, I went for a walk from Montreux—a town where many Portuguese people live—toward the vineyards of Saint-Saphorin. Just before Vevey, however, traffic was heavy. Since I had an SBB day pass, I decided to cover that stretch by bus.
 
-- [SBB day pass]](https://www.sbb.ch/de/angebote/spartageskarte)
-- Halbtax See: Preparations_for_the_Return/Switzerland 
----
+<details>
+<summary>See:</summary>
 
+ - [Halbtax :  Schweiz/Affordable day ticket](../202205-202506_O-Processo/202109-20220505_Preparations_for_the_Return.md)
+ 
+- [📜 Die Geschichte meines Pilgerausweises](https://github.com/GomesDeSa-JA/Camino-del-Salvador_2023-2025/blob/main/Camino-del-Salvador_2023-2025/Credenciais_e_Horizontes_por_descobrir.md)
+
+- [SBB-Tageskarte ](https://www.sbb.ch/de/angebote/spartageskarte)
+
+</details>
+
+---
 
 At the next stop, a 65-year-old Portuguese man got on. He greeted a woman sitting right behind the rear door. The two struck up a conversation and talked about life in Portuguese.
 

@@ -1,9 +1,9 @@
  [Index](../Index.md)
  #### Top
 ---
-[🇩🇪 Montreux](Montreux-DE.md)
-[🇬🇧 Montreux-GB](Montreux-GB.md)
-[🇵🇹 Montreux](Montreux-PT.md)
+- [🇩🇪 Montreux](Montreux-DE.md)
+- [🇬🇧 Montreux-GB](Montreux-GB.md)
+- [🇵🇹 Montreux](Montreux-PT.md)
 
 ---
 
@@ -18,8 +18,18 @@ Una historia sobre la edad, los ingresos, las pensiones y las decisiones de vida
 
 En el año 2020 visité a alguien en Suiza. Aproveché la ocasión para dar un paseo desde Montreux —una ciudad en la que viven muchos portugueses— en dirección a los viñedos de Saint-Saphorin. Sin embargo, poco antes de Vevey había mucho tráfico. Como tenía una Tarjeta de un día de los ferrocarriles suizos (SBB), decidí recorrer ese tramo en autobús.
 
-- [SBB-Tarjeta de un día ](https://www.sbb.ch/de/angebote/spartageskarte)
-- Halbtax See: Preparations_for_the_Return/Switzerland 
+
+<details>
+<summary>Véase:</summary>
+
+ - [Halbtax :  Schweiz/Billete de un día económico](../202205-202506_O-Processo/202109-20220505_Preparations_for_the_Return.md)
+ 
+- [📜 Die Geschichte meines Pilgerausweises](https://github.com/GomesDeSa-JA/Camino-del-Salvador_2023-2025/blob/main/Camino-del-Salvador_2023-2025/Credenciais_e_Horizontes_por_descobrir.md)
+
+- [SBB-Tageskarte ](https://www.sbb.ch/de/angebote/spartageskarte)
+
+</details>
+
 ---
 
 En la siguiente parada subió un portugués de 65 años. Saludó a una mujer que se había sentado justo detrás de la puerta trasera. Ambos entablaron conversación y hablaron en portugués sobre la vida.

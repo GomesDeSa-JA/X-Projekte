@@ -9,7 +9,6 @@
 
 -  🇪🇸 **Tiempo de trayecto al trabajo** 
 
-
 ----
 
  - [September 1989–März 1990](#Sp1989_Mz1990)
@@ -66,6 +65,9 @@
 
 **Wohnort → Arbeitsort:** Etwa 40 Minuten mit dem Auto, wenn man vor 6:20 Uhr losfuhr. Mit etwas strategischem Beschleunigen ließ sich dabei an ungefähr 24 Ampeln die Grünphase erwischen. Wer hingegen erst ab 6:20 Uhr losfuhr, musste mit etwas mehr als einer Stunde Fahrzeit rechnen. Danach versperrten immer mehr notorische „50-km/h-Fahrer“, die konsequent auf der linken Spur fuhren, den Weg. Da half selbst die beste Strategie nichts mehr. Die einzige Lösung bestand darin, sich zurückzulehnen, zu entspannen und während des unvermeidlichen Stop-and-Go 1LIVE, SWR3 oder WDR 2 zu hören.
 
+<details>
+<summary>©</summary>
+
 #### **Die Fahrgemeinschaft**
 
 Dirk H. aus Breckerfeld, ein weiterer Kollege aus der Verwaltung, dessen Name mir inzwischen entfallen ist und der für die interne Kostenrechnung zuständig war, und ich gründeten eine Fahrgemeinschaft. Ein weiterer Grund dafür war, dass ich selbst kein Auto besaß und ebenfalls in Wuppertal-Langerfeld wohnte.
@@ -104,6 +106,8 @@ Obwohl er mir gelegentlich sagte, ich sei wohl „mit dem falschen Fuß aufgesta
 
 Vielleicht erkannte ich gerade durch diese Beobachtung, dass sich körperliche Beschwerden nicht immer nur auf das körperliche Wohlbefinden beschränken, sondern auch unsere Stimmung, unser Verhalten und unsere Konzentrationsfähigkeit beeinflussen können.
 
+</details>
+
 ---
 
 [Top](#Top)
@@ -114,6 +118,9 @@ Vielleicht erkannte ich gerade durch diese Beobachtung, dass sich körperliche B
 - From Pommernstraße in Wuppertal-Langerfeld to Vohwinkeler Straße 268 in Wuppertal-Vohwinkel.
 
 **Home → Workplace:** Around 40 minutes by car, provided you left before 6:20 a.m. With a little strategic acceleration, it was possible to catch the green lights at approximately 24 traffic lights along the way. Anyone leaving at or after 6:20 a.m., on the other hand, had to allow for a journey of just over an hour. From that point onwards, more and more habitual 50-km/h drivers, stubbornly occupying the left-hand lane, blocked the way. At that stage, even the best strategy was useless. The only solution was to sit back, relax and listen to 1LIVE, SWR3 or WDR 2 during the inevitable stop-and-go traffic.
+
+<details>
+<summary>©</summary>
 
 #### **The carpool**
 
@@ -153,6 +160,8 @@ Although he occasionally told me that I must have “got out of bed on the wrong
 
 Perhaps it was through observing him that I began to realise that physical discomfort does not always affect just our physical well-being. It can also influence our mood, our behaviour and our ability to concentrate.
 
+</details>
+
 ---
 
 [Top](#Top)
@@ -163,6 +172,9 @@ Perhaps it was through observing him that I began to realise that physical disco
 - De Wuppertal-Langerfeld, Pommernstraße, até Wuppertal-Vohwinkel, Vohwinkeler Straße 268.
 
 **Local de residência → Local de trabalho:** Cerca de 40 minutos de carro, desde que se saísse antes das 6h20. Com alguma aceleração estratégica, era possível apanhar o sinal verde em aproximadamente 24 semáforos. Quem, pelo contrário, só saísse a partir das 6h20, tinha de contar com uma viagem de pouco mais de uma hora. A partir dessa hora, cada vez mais condutores típicos dos «50 km/h», que insistiam em circular pela faixa da esquerda, bloqueavam o caminho. Nessa altura, nem a melhor estratégia resultava. A única solução era recostar-se, descontrair e ouvir a 1LIVE, a SWR3 ou a WDR 2 durante o inevitável trânsito de pára-arranca.
+
+<details>
+<summary>©</summary>
 
 #### **A boleia partilhada**
 
@@ -202,6 +214,8 @@ Embora por vezes me dissesse que eu devia ter acordado «com os pés de fora», 
 
 Talvez tenha sido precisamente através desta observação que comecei a perceber que os problemas físicos nem sempre se limitam ao bem-estar do corpo: também podem influenciar o nosso estado de espírito, o nosso comportamento e a nossa capacidade de concentração.
 
+</details>
+
 ---
 
 [Top](#Top)
@@ -212,6 +226,9 @@ Talvez tenha sido precisamente através desta observação que comecei a percebe
 - Desde Wuppertal-Langerfeld, Pommernstraße, hasta Wuppertal-Vohwinkel, Vohwinkeler Straße 268.
 
 **Lugar de residencia → Lugar de trabajo:** Unos 40 minutos en coche, siempre que se saliera antes de las 6:20. Con un poco de aceleración estratégica, era posible encontrar en verde aproximadamente 24 semáforos. Quien, por el contrario, salía a partir de las 6:20, tenía que contar con algo más de una hora de trayecto. A partir de esa hora, cada vez más conductores habituales de los «50 km/h», que circulaban obstinadamente por el carril izquierdo, bloqueaban el camino. En esas circunstancias, ni la mejor estrategia servía de nada. La única solución consistía en recostarse, relajarse y escuchar 1LIVE, SWR3 o WDR 2 durante el inevitable tráfico de paradas y arranques.
+
+<details>
+<summary>©</summary>
 
 #### **El coche compartido**
 
@@ -249,8 +266,9 @@ Aunque de vez en cuando me decía que seguramente me había levantado «con el p
 
 Quizá fue precisamente a través de esta observación como empecé a comprender que las molestias físicas no siempre se limitan al bienestar del cuerpo, sino que también pueden influir en nuestro estado de ánimo, nuestro comportamiento y nuestra capacidad de concentración.
 
----
+</details>
 
+---
 
 <details>
 <summary>📍</summary>
@@ -319,6 +337,9 @@ An dieser kleinen Episode finde ich drei Dinge bemerkenswert:
 - **Residência → Trabalho:** A pé (ca. 8 minutos) → S8 (20 minutos) → A pé (18–22 minutos)
 - **Residencia → Trabajo:**  A pie (ca. 8 minutos) → S8 (20 minutos) → A pie (18-22 minutos)
 
+<details>
+<summary>✰</summary>
+
 ![](1996-2011-07h30-07h52-1_1558.webp)
 
 ![](1996-2011-07h30-07h52-2.webp)
@@ -329,9 +350,12 @@ An dieser kleinen Episode finde ich drei Dinge bemerkenswert:
 
 ![](1996-2011-07h30-07h52-5.webp)
 
+
 ![](1996-2011-07h30-07h52-6.webp)
 
 ![](1996-2011-07h30-07h52-7.webp)
+
+</details>
 
 ![](1996-2011-07h52-entre-as-15h30e17h30_2012-05h50-ou-15h00e17h30ate-2021.webp)
 
@@ -344,6 +368,9 @@ An dieser kleinen Episode finde ich drei Dinge bemerkenswert:
 #### Der-Weg_war_das-Beste
 
 Das Beste an meinem Arbeitsplatz und meiner Wohnung war der Weg dazwischen. Eine Aussage, die die meisten Menschen nicht verstanden.
+
+<details>
+<summary>©</summary>
 
 - **Wohnort → Arbeitsort:** zu Fuß (35–45 Minuten)
     
@@ -382,14 +409,19 @@ Wer aufgrund fehlender öffentlicher Verkehrsmittel nicht um 4:45 Uhr anfangen k
 
 </details>
 
+</details>
+
 ---
 
 [Top](#Top)
 ### 🇵🇹 Outubro de 2012 – abril de 2020
 
-### O-melhor_era_o-caminho
+#### O-melhor_era_o-caminho
 
 O melhor do meu local de trabalho e do meu apartamento era o caminho que os separava. Uma afirmação que a maioria das pessoas não compreendia.
+
+<details>
+<summary>©</summary>
 
 - **Local de residência → local de trabalho:** a pé (35–45 minutos)
     
@@ -428,6 +460,8 @@ Levantava-me por volta das 4h30, bebia uma ou duas chávenas de café e comia du
 
 </details>
 
+</details>
+
 ---
 
 [Top](#Top)
@@ -436,6 +470,9 @@ Levantava-me por volta das 4h30, bebia uma ou duas chávenas de café e comia du
 #### Lo-mejor_era_el-camino
 
 Lo mejor de mi lugar de trabajo y de mi piso era el camino que los separaba. Una afirmación que la mayoría de la gente no entendía.
+
+<details>
+<summary>©</summary>
 
 - **Lugar de residencia → lugar de trabajo:** a pie (35–45 minutos)
     
@@ -466,6 +503,7 @@ Me levantaba sobre las 4:30, tomaba una o dos tazas de café y comía dos gallet
 La norma de que nadie puede trabajar solo se aplica, sin embargo, hasta cierto punto, con distinto rasero. Necesitaría un capítulo entero para describir esa doble moral. Quizá algún día llegue a escribirlo.
 
 </details>
+</details>
 
 ---
 
@@ -475,6 +513,9 @@ La norma de que nadie puede trabajar solo se aplica, sin embargo, hasta cierto p
 #### The-journey_was_the-best-part
 
 The best thing about my workplace and my home was the journey between them. A statement that most people simply didn't understand.
+
+<details>
+<summary>©</summary>
 
 - **Home → workplace:** on foot (35–45 minutes)
     
@@ -514,6 +555,9 @@ I got up at around 4:30 a.m., drank one or two cups of coffee and ate two Americ
 The rule that nobody is allowed to work alone is, however, applied somewhat inconsistently. I would need an entire chapter to describe this double standard. Perhaps I'll get around to writing it one day.
 
 </details>
+
+</details>
+
 ---
 
 ![](2012-2021-163447.webp)
@@ -521,10 +565,14 @@ The rule that nobody is allowed to work alone is, however, applied somewhat inco
 ![](2012-2021-163627.webp)
 **↑ Im Sommer  | Verão ↑**
 
+<details>
+<summary>✰</summary>
+
 - **↓ Von hier aus im Winter geradeaus weitergehen und im Sommer rechts abbiegen ↓**
 - **↓ From here, go straight on in winter and turn right in summer ↓**
 - **↓ A partir daqui, siga em frente no inverno e vire à direita no verão ↓**
 - **↓ A partir de aquí, sigue recto en invierno y gira a la derecha en verano ↓**
+
 ![](2012-2021-163947.webp)
 
 **↓ Im Winter und Sommer ↓**
@@ -542,9 +590,14 @@ The rule that nobody is allowed to work alone is, however, applied somewhat inco
 
 ![](2012-2021-165229.webp)
 
+</details>
+
 ![](2012-2021-165532.webp)
 
 ![](2012-2021-165842.webp)
+
+<details>
+<summary>✰</summary>
 
 ![](2012-2021-170450.webp)
 
@@ -558,9 +611,14 @@ The rule that nobody is allowed to work alone is, however, applied somewhat inco
 
 ![](2012-2021-171026.webp)
 
+</details>
+
 ![](2012-2021-171134.webp)
 
 ![](2012-2021-171200.webp)
+
+<details>
+<summary>✰</summary>
 
 ![](2012-2021-171327.webp)
 
@@ -571,6 +629,8 @@ The rule that nobody is allowed to work alone is, however, applied somewhat inco
 ![](2012-2021-172350.webp)
 
 ![](2012-2021-172519.webp)
+
+</details>
 
 ---
 

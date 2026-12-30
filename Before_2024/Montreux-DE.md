@@ -9,7 +9,7 @@
 
 ![](media-00/20201008-161700.webp)
 
-#### Alter, Rente und Lebensentscheidungen
+#### 🇩🇪  Alter, Rente und Lebensentscheidungen
 
 Eine Geschichte über das Alter, Einkommen, Renten und Lebensentscheidungen sowie die damit verbundenen Erwartungen – aber auch über zahlreiche Vorurteile.
 
@@ -18,8 +18,17 @@ Eine Geschichte über das Alter, Einkommen, Renten und Lebensentscheidungen sowi
  
 Im Jahr 2020 besuchte ich jemanden in der Schweiz. Bei dieser Gelegenheit unternahm ich einen Spaziergang von Montreux – einer Stadt, in der viele Portugiesen leben – in Richtung der Weinberge von Saint-Saphorin. Kurz vor Vevey herrschte jedoch starker Verkehr. Da ich eine SBB-Tageskarte hatte, beschloss ich, diesen Abschnitt mit dem Bus zurückzulegen.
 
+<details>
+<summary>Siehe:</summary>
+
+ - [Halbtax :  Schweiz/Spartageskarte](../202205-202506_O-Processo/202109-20220505_Preparations_for_the_Return.md)
+ 
+- [📜 Die Geschichte meines Pilgerausweises](https://github.com/GomesDeSa-JA/Camino-del-Salvador_2023-2025/blob/main/Camino-del-Salvador_2023-2025/Credenciais_e_Horizontes_por_descobrir.md)
+
 - [SBB-Tageskarte ](https://www.sbb.ch/de/angebote/spartageskarte)
- - Halbtax See: Preparations_for_the_Return/Switzerland 
+
+</details>
+
 ---
 
 An der nächsten Haltestelle stieg ein 65-jähriger Portugiese ein. Er begrüßte eine Frau, die direkt hinter der hinteren Tür saß. Die beiden kamen ins Gespräch und unterhielten sich auf Portugiesisch über das Leben.

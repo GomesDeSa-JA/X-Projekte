@@ -17,8 +17,17 @@ Uma história sobre a idade, os rendimentos, as reformas e as decisões de vida,
 
 Em 2020, fui visitar alguém na Suíça. Nessa ocasião, fiz uma caminhada desde Montreux – uma cidade onde vivem muitos portugueses – em direção às vinhas de Saint-Saphorin. No entanto, pouco antes de Vevey, havia muito trânsito. Como tinha um passe diário da SBB, decidi fazer esse troço de autocarro.
 
-- [SBB-Passe diário] (https://www.sbb.ch/de/angebote/spartageskarte)
-- Halbtax See: Preparations_for_the_Return/Switzerland 
+<details>
+<summary>Ver:</summary>
+
+ - [Halbtax :  Schweiz/Bilhete diário económico](../202205-202506_O-Processo/202109-20220505_Preparations_for_the_Return.md)
+ 
+- [📜 Die Geschichte meines Pilgerausweises](https://github.com/GomesDeSa-JA/Camino-del-Salvador_2023-2025/blob/main/Camino-del-Salvador_2023-2025/Credenciais_e_Horizontes_por_descobrir.md)
+
+- [SBB-Tageskarte ](https://www.sbb.ch/de/angebote/spartageskarte)
+
+</details>
+
 ---
 
 Na paragem seguinte, entrou um português de 65 anos. Cumprimentou uma mulher que se tinha sentado logo atrás da porta traseira. Os dois meteram conversa e falaram em português sobre a vida.
