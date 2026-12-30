@@ -226,6 +226,9 @@
  [🔠](#Index) 
 
 
+<details open>
+<summary>🇲</summary>
+
 -  [Makabre Momente ](Before_2010/Makabre-Momente_Fragmente-des-Lebens.md)
 - 
 -  [A Malha e umas Cervejas frescas](Before_2000/A-Malha-e-Umas-Cervejas-frescas.md)
@@ -235,8 +238,6 @@
 
 - [O Milho,  Der Mais, El Maîz, The Maize ](Before_1990/Experiencias-na-Vida_O-Milho.md)
 
-<details open>
-<summary>Montreux</summary>
 
 - [Montreux](Before_2024/Montreux-DE.md)
 	- Oder 700–800 Francs und ein kleines Haus im Alentejo
@@ -244,9 +245,9 @@
 	- Or 700–800 francs and a little house in the Alentejo
 	- Ou 700-800 francos e uma casinha no Alentejo
 
-</details>
-
 -  [Muedigkeit im Gesundheitssystem](Outros-Temas/Muedigkeit-im-Gesundheitssystem.md)
+
+</details>
 
 ---
 #### N
