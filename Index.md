@@ -263,10 +263,18 @@
  [🔠](#Index) 
 ##### Processo
 
-- Tribunal/Viagens
+- Tribunal/Viagens/Acontecimentos
 	- [Primeira Audiencia/Tribunal de Sintra](202205-202506_O-Processo/20240507_Tribunal-de-Sintra.md)
+	- [Lo Gobierno paga](202205-202506_O-Processo/20240509_Lo-Gobierno-paga.md)
+		-  Zahlt die Regierung?
+		-  O Governo paga?
+		-  Does the Government Pay?
 	- [Mein Schweizer Taschenmesser](202205-202506_O-Processo/20250502_Mein-Schweizer-Taschenmesser.md)
+		-  O meu canivete suíço
+		-  Mi navaja suiza
+		-  My Swiss Army Knife
 	- [Anulado](202205-202506_O-Processo/20250515_Tribunal-Anulado.md)
+	-  
 
 
 ---
@@ -344,9 +352,8 @@
 	- Die Tradition, die schon immer Tradition war
 	- La tradición que siempre ha sido una tradición
 	- The tradition that has always been a tradition
-- 
--   [Das Taschenmesser](202205-202506_O-Processo/20250502_Mein-Schweizer-Taschenmesser.md)
-	-  Mein Schweizer Taschenmesser
+
+-   [Mein Schweizer Taschenmesser](202205-202506_O-Processo/20250502_Mein-Schweizer-Taschenmesser.md)
 	-  O meu canivete suíço
 	-  Mi navaja suiza
 	-  My Swiss Army Knife
@@ -423,6 +430,7 @@
 <summary>  </summary>
 
 🇬🇧 🇪🇸 🇵🇹 🇩🇪 
+
 <details>
 <summary>🔡</summary>
 
@@ -452,8 +460,8 @@
 🇽
 🇾
 🇿
-</details>
 
+</details>
 </details>
 
 ---
