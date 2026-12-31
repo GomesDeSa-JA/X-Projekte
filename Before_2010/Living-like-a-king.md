@@ -13,7 +13,7 @@ _Before the crisis (2007)_
 
 "Back again? How are you? How about a beer?"
 
-Back then, it was not unusual for the locals to invite us – the foreigners, or those of us who had emigrated and returned – for a beer from time to time. They also no longer made that famous demand quite so often: "Good to see you! Now, how about buying us a beer?" However, one question kept coming up: "So, when are you going to bring a Mercedes over from Germany?"
+Back then, it was not unusual for the locals to invite us – the foreigners, or those of us who had emigrated – for a beer from time to time. They also no longer made that famous demand quite so often: "Good to see you! Now, how about buying us a beer?" However, one question kept coming up: "So, when are you going to bring a Mercedes over from Germany?"
 
 The question of when we were finally going to build ourselves a house, on the other hand, was rarely asked anymore, if at all.
 
@@ -21,7 +21,7 @@ My answer was always the same: "People don't earn as much in Germany as you thin
 
 **O A. ou T. d. "tia" V.** then remarked to the group: "I wouldn't go abroad for €1,000. Anyone who owns a house here in Portugal can live like a king on €1,000, but in Paris you'd have to live under a bridge."
 
-That was an interesting observation, one that I could readily confirm based on my own experiences. During one of my journeys, when I made a long stop at Paris-Nord station, I noticed that even before the turn of the millennium, many people apparently could no longer find room under a bridge and had therefore moved into the railway stations.
+That was an interesting observation, one that I could readily confirm based on my own observations. During one of my journeys, when I made a long stop at Paris-Nord station, I noticed that even before the turn of the millennium, many people apparently could no longer find room under a bridge and had therefore moved into the railway stations.
 
 [Villa Cathala Maison des Arts](20090628-20090717_Villa-Cathala-Maison-des-arts.md)
 #### Paris-Nord Railway Station

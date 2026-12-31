@@ -13,7 +13,7 @@ _Antes de la crisis (2007)_
 
 «¿Otra vez por aquí? ¿Qué tal estás? ¿Qué te parece una cerveza?»
 
-Por aquel entonces, no era extraño que los vecinos del lugar nos invitaran de vez en cuando a una cerveza a nosotros, los extranjeros o emigrantes que habíamos regresado. Tampoco nos repetían tan a menudo aquella famosa exigencia: «¡Qué bien que hayas venido! ¡Pues invita a una cerveza!». Sin embargo, había una pregunta que volvía una y otra vez: «¿Y cuándo vas a traer un Mercedes de Alemania?».
+Por aquel entonces, no era extraño que los vecinos del lugar nos invitaran de vez en cuando a una cerveza a nosotros, los extranjeros o emigrantes. Tampoco nos repetían tan a menudo aquella famosa exigencia: «¡Qué bien que hayas venido! ¡Pues invita a una cerveza!». Sin embargo, había una pregunta que volvía una y otra vez: «¿Y cuándo vas a traer un Mercedes de Alemania?».
 
 La pregunta de cuándo íbamos a construirnos por fin una casa, en cambio, apenas se planteaba ya, o prácticamente había desaparecido.
 
@@ -21,7 +21,7 @@ Yo siempre respondía: «En Alemania no se gana tanto como pensáis. Quienes se 
 
 **O A. ou T. d. «tia» V.** comentó entonces ante los presentes: «Por 1.000 euros yo no me voy al extranjero. Quien tiene una casa aquí en Portugal vive como un rey con 1.000 euros, pero en París tiene que vivir debajo de un puente».
 
-Fue una observación interesante que, basándome en mis propias experiencias, podía confirmar perfectamente. Cuando hice una  parada prolongada en la Gare du Nord de París durante uno de mis viajes, me llamó la atención que, ya antes del cambio de milenio, muchas personas probablemente ni siquiera encontraban sitio debajo de un puente y, por eso, terminaban refugiándose en las estaciones de tren.
+Fue una observación interesante que, basándome en mis propias observaciónes, podía confirmar perfectamente. Cuando hice una  parada prolongada en la Gare du Nord de París durante uno de mis viajes, me llamó la atención que, ya antes del cambio de milenio, muchas personas probablemente ni siquiera encontraban sitio debajo de un puente y, por eso, terminaban refugiándose en las estaciones de tren.
 
 [Villa Cathala Maison des Arts](20090628-20090717_Villa-Cathala-Maison-des-arts.md)
 #### Estación de París-Norte

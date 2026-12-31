@@ -21,7 +21,7 @@ Eu respondia sempre: «Na Alemanha não se ganha tanto como vocês pensam. Quem 
 
 **O A. ou T. d. «tia» V.** comentou então, perante o grupo: «Por 1.000 euros não vou eu para o estrangeiro. Quem tem uma casa aqui em Portugal vive como um rei com 1.000 euros, mas em Paris tem de viver debaixo de uma ponte.»
 
-Foi uma observação interessante, que pude confirmar com base nas minhas próprias experiências. Quando fiz uma paragem prolongada na Gare du Nord, em Paris, durante uma das minhas viagens, reparei que, já antes da viragem do milénio, muitas pessoas provavelmente nem sequer encontravam espaço debaixo de uma ponte e, por isso, acabavam por se refugiar nas estações ferroviárias.
+Foi uma observação interessante, que pude confirmar com base nas minhas próprias observações. Quando fiz uma paragem prolongada na Gare du Nord, em Paris, durante uma das minhas viagens, reparei que, já antes da viragem do milénio, muitas pessoas provavelmente nem sequer encontravam espaço debaixo de uma ponte e, por isso, acabavam por se refugiar nas estações ferroviárias.
 
 [Villa Cathala Maison des Arts](20090628-20090717_Villa-Cathala-Maison-des-arts.md)
 #### Estação de Paris-Nord
