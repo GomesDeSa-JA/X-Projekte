@@ -26,7 +26,7 @@ Unless explicitly stated otherwise, the incomes, salaries and pensions mentioned
 
 #### First situation – A pension of €3,000
 
-The first incident I remember took place in 2019, when I travelled from Lamas de Ferreira de Aves to the dentist.
+The first incident I remember took place in 2019, when I travelled to Lamas de Ferreira de Aves to the dentist.
 
 After finishing my appointment, I went to the café where my niece Marilisa was waiting for me. There I was greeted by a fellow countryman whom I barely knew.
 

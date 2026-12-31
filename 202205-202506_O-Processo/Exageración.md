@@ -26,7 +26,7 @@ Los ingresos, salarios y pensiones mencionados son cantidades netas, salvo que s
 
 #### Primera situación – Una pensión de 3.000 euros
 
-El primer caso que recuerdo ocurrió en 2019, cuando me desplazaba desde Lamas de Ferreira de Aves al dentista.
+El primer caso que recuerdo ocurrió en 2019, cuando me desplazaba a Lamas de Ferreira de Aves al dentista.
 
 Después de terminar la consulta, fui al café donde me esperaba mi sobrina Marilisa. Allí me saludó un compatriota al que apenas conocía.
 

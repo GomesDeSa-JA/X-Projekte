@@ -26,7 +26,7 @@ Os rendimentos, salários e pensões aqui mencionados são valores líquidos, sa
 
 #### Primeira situação – Uma pensão de 3.000 euros
 
-O primeiro caso de que me lembro aconteceu em 2019, quando me desloquei de Lamas de Ferreira de Aves ao dentista.
+O primeiro caso de que me lembro aconteceu em 2019, quando me desloquei a Lamas de Ferreira de Aves à dentista.
 
 Depois de terminar a consulta, fui ao café onde a minha sobrinha Marilisa me esperava. Aí fui cumprimentado por um conterrâneo que mal conhecia.
 

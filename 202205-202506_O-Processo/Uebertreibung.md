@@ -51,7 +51,7 @@ Die folgenden acht Beobachtungen halten solche Momente fest – und fragen danac
 
 #### 1.   Eine Rente von 3.000 Euro
 
-Der erste Fall, an den ich mich erinnere, ereignete sich 2019, als ich von Lamas de Ferreira de Aves zur Zahnärztin fuhr.
+Der erste Fall, an den ich mich erinnere, ereignete sich 2019, als ich nach Lamas de Ferreira de Aves zur Zahnärztin fuhr.
 
 Nachdem ich meinen Zahnarzttermin beendet hatte, ging ich zu meiner Nichte Marilisa ins Café, wo sie auf mich wartete. Dort wurde ich von einem Landsmann begrüßt, den ich kaum kannte.
 

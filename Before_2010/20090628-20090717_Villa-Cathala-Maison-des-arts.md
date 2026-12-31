@@ -48,21 +48,42 @@ The park at the Villa Cathala was also a wonderful place to relax during lunch b
 
 ![](media00/20090623-30_Contrat-de-MissionTemporaire.webp)
 
+ - [🇩🇪 Leben wie ein Koenig](Leben-wie-ein-Koenig.md)
+- [🇬🇧 Living like a king](Living-like-a-king.md)
+- [🇪🇸  Vivir-como-un-Rey](Vivir-como-un-Rey.md)
+- [🇵🇹 Viver como um Rei](Viver-como-um-Rei.md)
 
 
-</details>
+![](media/20090622_Simplon-Bry-Sur-Marne.webp)
+
+- Der Weg / O caminho / El camino /  The path
+
+![](media/20090622_%20a-pé-ate-Villa%20Cathala.jpg)
 
 ### Villa Cathala - Maison des arts
 
 > **2 Allée de Maintenon, 93160 Noisy-le-Grand, Frankreich**
 
+</details>
 
+![](media/20090622-Vil-Cathala.jpg)
+Google Maps-Foto ↑
 ![](media/Villa-Cathala.webp)
 Google Maps-Foto ↑
 ![](media/2009Villa-Cathala-Maison-des-arts.webp)
 Google Maps-Foto ↑
 ![](media/Villa-Cathala-Maison-des-arts9.webp)
 Google Maps-Foto ↑
+
+- After the refurbishment, the grey disappeared and I left, so I never saw these beautiful colours.
+- Tras la reforma, el gris desapareció y yo me fui, así que nunca llegué a ver esos preciosos colores.
+- Nach dem Umbau war das Grau verschwunden, und ich bin weggegangen und habe diese schönen Farben nicht mehr gesehen. 
+- Depois da remodelação, o cinzento desapareceu e eu fui-me embora, por isso nunca cheguei a ver estas belas cores .
+
+![](20090622-Depois-da-renovação-o-cinzento-desapareceu-cores-que-eu-não-vi.webp)
+
+Google Maps-Foto ↑
+
 ![](media/Villa-Cathala-Maison-des-arts5.webp)
 Google Maps-Foto ↑
 ![](media/Villa-Cathala-Maison-des-arts2.webp)

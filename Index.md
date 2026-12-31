@@ -204,7 +204,8 @@
 	- More life and fewer illusions
 	- Mais vida e menos des-Ilusão
 	
-
+- [Living like a king](Living-like-a-king.md)
+	- [Leben-wie-ein-Koenig](Leben-wie-ein-Koenig.md)
 ---
 ### M – R
 #### M
@@ -366,6 +367,8 @@
 	-  Peça de Teatro Visual
 	-  Obra de Teatro Visual
 
+- [Viver como um Rei](Before_2010/Viver-como-um-Rei.md)
+	- [Vivir como un Rey](Before_2010/Vivir-como-un-Rey.md)
 ---
 #### W
  [🔠](#Index) 
