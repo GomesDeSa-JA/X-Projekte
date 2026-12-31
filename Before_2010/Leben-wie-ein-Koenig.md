@@ -1,10 +1,10 @@
  - [Index](../Index.md)
- #### Top
----
-
+ ###### Top
 - [🇵🇹 Viver como um Rei](Viver-como-um-Rei.md)
 - [🇪🇸 Vivir-como-un-Rey](Vivir-como-un-Rey.md)
 - [🇬🇧 Living like a king](Living-like-a-king.md)
+---
+
 ### 🇩🇪 Hier lebe ich wie ein König
 
 **Café Estrela da Meia Noite**
@@ -20,6 +20,8 @@ Ich antwortete immer: „In Deutschland verdient man nicht so viel, wie ihr denk
 **O. A. ou T. d. „tia“ V.** sagte daraufhin in der Runde: „Für 1.000 Euro gehe ich nicht ins Ausland. Wer hier in Portugal ein Haus hat, lebt mit 1.000 Euro wie ein König. Aber in Paris muss man unter einer Brücke leben.“
 
 Das war eine interessante Feststellung, die ich aufgrund meiner eigenen Beobachtungen durchaus bestätigen konnte. Als ich auf einer meiner Reisen einen langen Zwischenstopp am Pariser Nordbahnhof einlegte, fiel mir auf, dass bereits vor der Jahrtausendwende viele Menschen offenbar keinen Platz mehr unter einer Brücke fanden und deshalb auf die Bahnhöfe auswichen.
+
+[Villa Cathala Maison des Arts](20090628-20090717_Villa-Cathala-Maison-des-arts.md)
 
 #### Bahnhof Paris-Nord
 

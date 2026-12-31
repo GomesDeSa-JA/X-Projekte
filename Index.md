@@ -204,8 +204,8 @@
 	- More life and fewer illusions
 	- Mais vida e menos des-Ilusão
 	
-- [Living like a king](Living-like-a-king.md)
-	- [Leben-wie-ein-Koenig](Leben-wie-ein-Koenig.md)
+- [Living like a king](Before_2010/Living-like-a-king.md)
+	- [Leben-wie-ein-Koenig](Before_2010/Leben-wie-ein-Koenig.md)
 ---
 ### M – R
 #### M

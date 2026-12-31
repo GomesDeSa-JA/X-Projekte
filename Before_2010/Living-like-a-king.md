@@ -1,11 +1,10 @@
  - [Index](../Index.md)
  ###### Top
----
 - [🇩🇪 Leben wie ein Koenig](Leben-wie-ein-Koenig.md)
 - [🇵🇹 Viver como um Rei](Viver-como-um-Rei.md)
 - [🇪🇸  Vivir-como-un-Rey](Vivir-como-un-Rey.md)
+---
 
-🇬🇧  🇪🇸   🇵🇹  🇩🇪 
 ### 🇬🇧 Here, I Live Like a King
 
 **Café Estrela da Meia Noite**
@@ -24,6 +23,7 @@ My answer was always the same: "People don't earn as much in Germany as you thin
 
 That was an interesting observation, one that I could readily confirm based on my own experiences. During one of my journeys, when I made a long stop at Paris-Nord station, I noticed that even before the turn of the millennium, many people apparently could no longer find room under a bridge and had therefore moved into the railway stations.
 
+[Villa Cathala Maison des Arts](20090628-20090717_Villa-Cathala-Maison-des-arts.md)
 #### Paris-Nord Railway Station
 
 Back then, some people held out their hands, begging for money to make ends meet. Thanks to the generosity and kindness of travellers, some could even afford the luxury of a beer.

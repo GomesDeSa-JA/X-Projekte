@@ -1,10 +1,10 @@
  - [Index](../Index.md)
  #### Top
- 
----
 - [🇩🇪 Leben wie ein Koenig](Leben-wie-ein-Koenig.md)
 - [🇵🇹 Viver como um Rei](Viver-como-um-Rei.md)
 - [🇬🇧 Living like a king](Living-like-a-king.md)
+---
+
 ### 🇪🇸 Aquí vivo como un rey
 
 **Café Estrela da Meia Noite**
@@ -23,6 +23,7 @@ Yo siempre respondía: «En Alemania no se gana tanto como pensáis. Quienes se 
 
 Fue una observación interesante que, basándome en mis propias experiencias, podía confirmar perfectamente. Cuando hice una  parada prolongada en la Gare du Nord de París durante uno de mis viajes, me llamó la atención que, ya antes del cambio de milenio, muchas personas probablemente ni siquiera encontraban sitio debajo de un puente y, por eso, terminaban refugiándose en las estaciones de tren.
 
+[Villa Cathala Maison des Arts](20090628-20090717_Villa-Cathala-Maison-des-arts.md)
 #### Estación de París-Norte
 
 En aquella época, algunas personas extendían las manos para pedir limosna y conseguir así su sustento diario. Gracias a la generosidad y la solidaridad de los viajeros, algunas incluso podían permitirse el lujo de comprarse una cerveza.
