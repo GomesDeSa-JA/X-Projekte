@@ -313,10 +313,10 @@
 - [Der Sinn des Lebens / O sentido da Vida](Readme.md)
 - [Sul Expresso ](Before_2000/1990-2000_Sud-Express_D-Zug_TGV_Thalys.md)
 - [Sabugueiro](202205-202506_O-Processo/20220518-20_Sabugueiro.md)
-	- Wie komme ich von hier weg?
-	- Como é que saio daqui?
-	- ¿Cómo salgo de aquí?
-	-  How do I get out of here?
+	- How do I get out of here?
+	- Ein Haus irgendwo
+	- Un apartamento en el horizonte
+	- A escritora e o seu velho «**calhambeque**»
 
 ---
 #### T
