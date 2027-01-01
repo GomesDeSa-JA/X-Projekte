@@ -89,7 +89,7 @@ El informe preliminar de la **GPIAAF** reveló que el accidente del **Elevador d
 
 ---
 
-**↪** [Lima → Madrid](Lima-Madrid.md)
+**↪** [Lima → Madrid](../Before_2020/Lima-Madrid.md)
 
 **↪** [Newcomer by Dark Run](Newcomer-by-Dark-Run.md)
 

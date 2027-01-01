@@ -159,7 +159,7 @@ Flixbus und Blabla Bus...,... sind nicht inbegriffen
 
 - O bilhete diário económico é válido em toda a Suíça e abrange, diria eu, 90 % dos meios de transporte, como autocarros, comboios, etc. Seja no vale mais profundo ou na montanha mais alta
 
-O Flixbus e o Blabla Bus...,... não estão incluídos
+O Flixbus e o Blabla Bus...,... não estão incluídos.
 - É necessária uma reserva antecipada; caso contrário, a viagem no dia da viagem custa cerca de 70 a 80 euros ou francos suíços. (Pode consultar os preços atuais na Internet)
 - Um bilhete normal de ida e volta para Disentis/Mustér a partir de Basileia custaria, sem o cartão Halbtax, cerca de 200 euros ou francos suíços.
 
@@ -167,7 +167,7 @@ O Flixbus e o Blabla Bus...,... não estão incluídos
 
 - El billete de un día económico es válido en toda Suiza y cubre, diría yo, el 90 % de los medios de transporte, como autobuses, trenes, etc. Ya sea en el valle más recóndito o en la montaña más alta
 
-Flixbus y Blabla Bus...,... no están incluidos
+Flixbus y Blabla Bus...,... no están incluidos.
 - Es necesario reservar con antelación; de lo contrario, el trayecto el mismo día del viaje cuesta entre 70 y 80 euros o francos suizos. (Puede consultar los precios actuales en Internet)
 
 - Un billete normal de ida y vuelta a Disentis/Mustér desde Basilea costaría, sin la tarjeta Halbtax, algo menos de 200 euros o francos suizos.

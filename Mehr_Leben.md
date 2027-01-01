@@ -10,7 +10,7 @@ Alles begann in den Jahren 1984 bis 1990 mit unzähligen Diskussionen am Küchen
 <summary>©</summary>
 
 #### Hätte er 
-jedoch in Münster nach einer Wohnung für sechs bis acht Personen gesucht, hätte ihm niemand eine vermietet – und selbst wenn ihm das gelungen wäre, hätte er eine Übersetzerin engagieren müssen, die ihm bei der Beantragung von Sozialhilfe geholfen hätte.
+jedoch in Münster nach einer Wohnung für sechs bis acht Personen gesucht, hätte ihm niemand eine vermietet – und selbst wenn ihm das gelungen wäre, hätte er eine Übersetzerin engagieren müssen, die ihm bei der Beantragung von Sozialhilfe geholfen hätte. [1](#1)
 
 Anfang der 1990er-Jahre war es dann endlich so weit – doch kaum hatten sie die Gelegenheit, kehrten sie wieder zurück oder lehnten die Angebote ab, weil sie andere Pläne hatten oder weil das gesellschaftliche Leben in der Fremde voller Dornen war. Das lag jedoch nicht an der Arbeit selbst, denn harte Arbeit war ihnen nicht fremd – auch Wochenendarbeit war für sie nichts Ungewöhnliches –, sondern an den Herausforderungen des gesellschaftlichen Alltags, da viele in der Fremde weder ein Familien- noch ein Sozialleben hatten. 
 
@@ -111,7 +111,6 @@ Nachdem alle gesundheitlichen Probleme überstanden waren, ging ich zu meiner Ba
 
 In Portugal schienen die Banken selbst zehn Jahre später noch keine solche Haushaltsprüfung vorzunehmen: Als mein Vater nicht für einen Renovierungskredit meiner mittleren Schwester bürgte, wandelte die Bank diesen Kredit über 35.000 Euro in einen teuren Verbraucherkredit um – am Ende hatte sie über 70.000 Euro Schulden.
 
-
 - Was meine ältere Schwester, viele Portugiesen und viele andere Migranten betrifft, so betrachten sie die Dinge oft auf eine einfache, verträumte Weise: Weil sie als Ungelernte 2.400 DM (ca. 1200 €) verdiente, gingen sie davon aus, dass jede Fachkraft in Deutschland automatisch 5.000 DM (ca. 2500 €) verdient – Punkt, ohne jedes „Wenn“ und „Aber“.
 
 ---
@@ -135,9 +134,59 @@ Als mir meine Anwältin am 13. Juni 2025 nach dem verlorenen Rechtsstreit sagte,
 
 Damals, zwischen 1993 und 2007, war ich noch jung oder zumindest relativ jung; heute, mit fast 60 Jahren, kann ich solche Rückschläge nicht mehr einfach ausgleichen. Wie mir ein türkischer Kollege einmal sagte: Solange man jung ist, hat man noch viel „Lebensguthaben“ und kann vieles kompensieren – aber mit zunehmendem Alter fehlt uns dieses Guthaben, um weitere Widrigkeiten zu überwinden.
 
+---
+
+<details>
+<summary>📍</summary>
+
+## **Die psychologische Bedeutung dieser Ergänzung**
+
+Ich möchte hier noch etwas tiefer gehen, denn die Metapher deines Kollegen ist bemerkenswert.
+
+**1. Das Lebensguthaben ist mehr als körperliche Energie.**
+
+Es umfasst mehrere Dinge:
+
+- körperliche Regenerationsfähigkeit;
+    
+- psychische Belastbarkeit;
+    
+- verfügbare Zeit;
+    
+- Hoffnung auf bessere Lebensabschnitte;
+    
+- finanzielle und soziale Reserven;
+    
+- die Fähigkeit, nach Rückschlägen wieder von vorne anzufangen.
+    
+
+**2. Junge Menschen können Belastungen häufig zeitlich anders einordnen.**
+
+Mit 25 oder 30 Jahren kann man sich sagen: Das war ein schwieriges Jahr, aber es kommen noch viele andere Jahre.
+
+Mit fast 60 verändert sich diese Perspektive. Die Zeit, in der man die Folgen einer Belastung ausgleichen kann, wird subjektiv knapper. Man möchte nicht mehr ständig auf eine bessere Zukunft vertröstet werden. Man möchte einen Teil dieser Zukunft endlich leben.
+
+**3. Es entsteht eine andere Vorstellung von Gerechtigkeit.**
+
+Vielleicht ist das der entscheidende Punkt deiner Ergänzung.
+
+Du erwartest nicht unbedingt, dass das Leben keine Schwierigkeiten mehr bereithält. Aber du möchtest nicht weiterhin einen unverhältnismäßig großen Teil deiner verbleibenden Zeit und Energie dafür aufwenden müssen, die Folgen fremder Entscheidungen oder unvorhersehbarer Ereignisse zu bewältigen.
+
+**4. Der Ort der nächtlichen Ruhe bekommt dadurch eine noch größere Bedeutung.**
+
+Mit 30 Jahren kann man eine schlechte Wohnsituation vielleicht einige Jahre ertragen und darauf hoffen, später etwas Besseres zu finden.
+
+Mit fast 60 ist nächtliche Ruhe nicht mehr etwas, das man irgendwann einmal haben möchte. Sie gehört zu den grundlegenden Voraussetzungen für die Lebensqualität, die man jetzt und nicht erst in zehn Jahren genießen möchte.
+
+</details>
+
+---
+
+
+
 #### Anmerkung zu Menschen, die wir nicht vergessen dürfen
 
-**In Portugal:** (Die Schwiegereltern) Der Schwiegervater schenkte seinen Kindern ein Stück Land und bezahlte die Mauern des Hauses, weil sie seit ihrer Kindheit in der Landwirtschaft mitgearbeitet und ihr Geld nicht für ein Studium oder ein unbeschwertes Leben in den Universitätsstädten ausgegeben hatten. Damit zahlte er seinen Kindern sozusagen den ausstehenden Lohn aus – etwas, das später unter ähnlichen Umständen nur wenige taten. 
+**In Portugal:** (**Die Schwiegereltern**) Der Schwiegervater schenkte seinen Kindern ein Stück Land und bezahlte die Mauern des Hauses, weil sie seit ihrer Kindheit in der Landwirtschaft mitgearbeitet und ihr Geld nicht für ein Studium oder ein unbeschwertes Leben in den Universitätsstädten ausgegeben hatten. Damit zahlte er seinen Kindern sozusagen den ausstehenden Lohn aus – etwas, das später unter ähnlichen Umständen nur wenige taten. 
 
 > **Er arbeitete bis zu seinem Tod, ohne jemals ein freies Wochenende gehabt oder sich irgendeinen Luxus gegönnt zu haben.**
 
@@ -179,7 +228,7 @@ Tudo começou entre 1984 e 1990, com as muitas discussões à mesa da cozinha, e
 <summary>©</summary>
 
 #### Contudo, 
-se ele tivesse procurado em Münster uma casa para seis a oito pessoas, ninguém lha teria arrendado – e, mesmo que o tivesse conseguido, teria tido de contratar uma tradutora para o ajudar a pedir apoio social.
+se ele tivesse procurado em Münster uma casa para seis a oito pessoas, ninguém lha teria arrendado – e, mesmo que o tivesse conseguido, teria tido de contratar uma tradutora para o ajudar a pedir apoio social. [2](#2)
 
 No início dos anos 90 chegou finalmente a hora – mas mal tiveram a oportunidade, regressaram ou recusaram as ofertas, porque tinham outros planos ou porque a vida social no estrangeiro estava cheia de espinhos. Isso, porém, não se devia ao trabalho em si, pois o trabalho duro não lhes era estranho – trabalhar ao fim de semana também não era nada de extraordinário para eles –, mas sim aos desafios da vida social, já que muitos não tinham lá nem vida familiar nem vida social. Para muitos, a rotina diária era sempre a mesma: levantar, ir trabalhar, fazer depois mais umas horas extraordinárias ou um biscate e regressar a casa para dormir. 
 
@@ -212,7 +261,7 @@ Em Portugal: Cerca de dois anos mais tarde, quando eu estava de férias em Portu
 
 Na Alemanha: Nós – a minha irmã F., o meu irmão A., a minha sobrinha M. e um amigo – tivemos um acidente de viação no dia 3 de abril de 1993 , por volta das 3h30 da madrugada, na autoestrada A1 perto de Hagen. Além de um pequeno corte na testa do meu irmão, que ficou dois dias em observação no hospital de Hagen, nenhum de nós ficou ferido – tal como os dois ocupantes polacos do outro automóvel ligeiro com que colidimos e que capotou duas vezes. Houve apenas danos materiais.
 
- Uma semana depois, a minha sobrinha sofreu um acidente grave na quinta em Münster; inicialmente, temeu-se que ficasse com uma incapacidade permanente. Contudo, graças à rápida intervenção e aos  excelentes Médicos e clínicas modernas de Münster, tudo correu bem. Quando a seguradora do agricultor soube que não tinham sido apresentados pedidos de pensão por invalidez, assumiu as despesas hospitalares sem fazer mais perguntas.
+ Uma semana depois, a minha sobrinha sofreu um acidente grave na quinta em Münster; inicialmente, temeu-se que ficasse com uma incapacidade permanente. Contudo, graças à rápida intervenção,  aos  excelentes Médicos e clínicas modernas de Münster, tudo correu bem. Quando a seguradora do agricultor soube que não tinham sido apresentados pedidos de pensão por invalidez, assumiu as despesas hospitalares sem fazer mais perguntas.
 
 <details>
 <summary>LWM</summary>
@@ -259,7 +308,7 @@ Naquela época, entre 1993 e 2007, eu ainda era jovem, ou pelo menos relativamen
 
 #### Nota sobre pessoas que não devemos esquecer
 
-- **Em Portugal:**  (Os sogros) O sogro deu aos filhos um terreno e pagou as paredes da casa, porque eles tinham trabalhado na agricultura desde crianças e não tinham gasto o seu dinheiro em estudos ou numa vida despreocupada nas cidades universitárias. Desta forma, o sogro pagou-lhes, por assim dizer, os salários em atraso – algo que poucos fizeram mais tarde em circunstâncias semelhantes. Trabalhou até morrer, sem nunca ter tido um fim de semana livre ou se ter permitido qualquer luxo.
+- **Em Portugal:**  (**Os sogros**) O sogro deu aos filhos um terreno e pagou as paredes da casa, porque eles tinham trabalhado na agricultura desde crianças e não tinham gasto o seu dinheiro em estudos ou numa vida despreocupada nas cidades universitárias. Desta forma, o sogro pagou-lhes, por assim dizer, os salários em atraso – algo que poucos fizeram mais tarde em circunstâncias semelhantes. Trabalhou até morrer, sem nunca ter tido um fim de semana livre ou se ter permitido qualquer luxo.
 
 **Na Alemanha:** O chefe de oficina, Sr. Schr., era rigoroso – os portugueses diriam «tipicamente alemão» –, mas era justo. Juntamente com o meu chefe de equipa, Sr. E. R., conseguiu-me cerca de seis meses depois um aumento salarial de 7 % – não por eu lhes ter oferecido uma garrafa de vinho do Porto, mas apenas pelo meu desempenho. O mesmo se aplicava ao temido formador, Sr. Klug: deu-me nota 3 (satisfaz) na avaliação de uma peça em perfil U limada durante a formação. 
 
@@ -296,7 +345,7 @@ Todo comenzó entre 1984 y 1990 con las numerosas discusiones en la mesa de la c
 <summary>©</summary>
 
 #### Sin embargo, 
-si él hubiera buscado en Münster un piso para seis u ocho personas, nadie se lo habría alquilado – y, aunque lo hubiera logrado, habría tenido que contratar a una traductora para que le ayudara a solicitar ayudas sociales.
+si él hubiera buscado en Münster un piso para seis u ocho personas, nadie se lo habría alquilado – y, aunque lo hubiera logrado, habría tenido que contratar a una traductora para que le ayudara a solicitar ayudas sociales. [3](#3)
 
 A principios de los años 90 llegó por fin el momento – pero en cuanto tuvieron la oportunidad, regresaron o rechazaron las ofertas, porque tenían otros planes o porque la vida social en el extranjero estaba llena de espinas. No obstante, eso no se debía al trabajo en sí, pues el trabajo duro no les resultaba ajeno – tampoco era nada raro para ellos trabajar los fines de semana –, sino a los retos de la vida cotidiana y social, ya que muchos no tenían allí ni vida familiar ni vida social. Para muchos, la rutina diaria era siempre la misma: levantarse, ir a trabajar, hacer después unas cuantas horas extra o algún trabajo adicional y volver a casa a dormir. 
 
@@ -367,6 +416,7 @@ Tras darse cuenta de que algunos en la familia esperaban una gran herencia, dej�
 Y después de que yo propusiera que nos sentáramos todos juntos a hablar, él y mi madre me mantuvieron cada vez más a distancia.
 
 Hasta 2003 yo había tenido el control total de las cuentas bancarias y me aparté conscientemente de esas atribuciones, porque si mis hermanos hubieran esperado más de lo que realmente había, habría tenido un grave problema para rendir cuentas.
+
 #### El lugar de paz y el «crédito de vida» (2025)
 
 Después de haber asumido también en años posteriores – especialmente entre 1993 y 2007, cuando ocurrieron tantas cosas – la corresponsabilidad por nuevos problemas familiares y otros accidentes, **di gracias a Dios** por haber encontrado finalmente un lugar tranquilo donde tomar distancia de todo. Sin embargo, el lugar que yo pensaba que me brindaría paz y descanso nocturno finalmente no lo hizo, por lo que llevé el caso ante los tribunales. Cuando el 13 de junio de 2025, tras perder el litigio, mi abogada me dijo que debía tomármelo como una especie de accidente – que yo lo había hecho todo bien, pero que estas cosas pasan –, me pregunté qué habría ocurrido si lo hubiera hecho todo mal. ¿Habría perdido entonces no solo el juicio, sino también la vida?
@@ -375,7 +425,7 @@ En aquella época, entre 1993 y 2007, yo aún era joven, o al menos relativament
 
 #### Nota sobre personas que no debemos olvidar
 
-**En Portugal:** (Los suegros) El suegro regaló a sus hijos un terreno y pagó las paredes de la casa porque habían trabajado en el campo desde niños y no habían gastado su dinero en estudios ni en una vida despreocupada en las ciudades universitarias. De ese modo, el suegro les pagó, por así decirlo, los salarios pendientes, algo que muy pocos hicieron después en circunstancias similares. 
+**En Portugal:** (**Los suegros**) El suegro regaló a sus hijos un terreno y pagó las paredes de la casa porque habían trabajado en el campo desde niños y no habían gastado su dinero en estudios ni en una vida despreocupada en las ciudades universitarias. De ese modo, el suegro les pagó, por así decirlo, los salarios pendientes, algo que muy pocos hicieron después en circunstancias similares. 
 
 **Trabajó hasta su muerte sin haber tenido jamás un fin de semana libre ni haberse permitido lujo alguno.**
 
@@ -412,7 +462,7 @@ It all began between 1984 and 1990 with countless discussions around the kitchen
 <summary>©</summary>
 
 #### Yet if he had 
-looked for an apartment in Münster for six to eight people, no one would have rented to him—and even if he had managed to find one, he would have had to hire a translator to help him apply for social welfare.
+looked for an apartment in Münster for six to eight people, no one would have rented to him—and even if he had managed to find one, he would have had to hire a translator to help him apply for social welfare. [4](#4)
 
 By the early 1990s, the time had finally come—only for them to return or turn down the offers, either because they had other plans or because social life abroad proved to be full of thorns. This had nothing to do with the work itself, as hard work was no stranger to them—working on weekends was nothing unusual for them either—but rather with the challenges of social life, since many had neither family nor a social circle there. For many, the daily routine was always the same: get up, go to work, put in a bit of overtime or a side job afterward, and go home to sleep. Adapting to the new way of life was not easy for them either. 
 
@@ -493,7 +543,7 @@ Back then, between 1993 and 2007, I was still young, or at least relatively youn
 
 ####  A Note on People We Must Not Forget
 
-In Portugal: (The in-laws) The father-in-law gave his children a plot of land and paid for the walls of the house because they had worked in agriculture since childhood and had not spent their money on university studies or a carefree life in university towns. In doing so, he essentially paid his children their owed back wages—something very few people did later under similar circumstances. 
+In Portugal: (**The in-laws**) The father-in-law gave his children a plot of land and paid for the walls of the house because they had worked in agriculture since childhood and had not spent their money on university studies or a carefree life in university towns. In doing so, he essentially paid his children their owed back wages—something very few people did later under similar circumstances. 
 
 **He worked until his death without ever having had a free weekend or treating himself to any luxury.**
 
@@ -518,6 +568,22 @@ His joke about his German colleague’s ‘U-Eisen’ went like this: it wasn’
 </details>
 
 </details>
+
+---
+
+
+[Top](#Top)
+###### 1
+🇩🇪 Als mir im Februar 2023 ein Termin bei Dr. Conceição Lopes (Dr. Graça Leão Moreira) gewährt wurde, schilderte ich ihr nach einem fünf- bis zehnminütigen Gespräch eine Situation, die verdeutlicht, warum es in Deutschland unter bestimmten Umständen schwierig ist, eine Wohnung zu finden. Als wir den Raum verließen, bemerkte Dr. Conceição Lopes beiläufig zwischen zwei Türen, dass die Brasilianer das auch wissen sollten. „Die Brasilianer sollten das wissen.“    
+
+###### 2
+🇵🇹 Quando, em fevereiro de 2023, me foi concedida uma consulta com a Dra. Conceição Lopes (Dra. Graça Leão Moreira), expliquei-lhe, após uma conversa de cinco a dez minutos, uma situação que ilustra por que razão, na Alemanha, em determinadas circunstâncias, é difícil arranjar um apartamento. Em seguida, ao sair da sala, a Dra. Conceição Lopes comentou de passagem, entre duas portas, que os brasileiros também deviam saber disso. «Os brasileiros deviam saber disso.» 
+
+###### 3
+🇪🇸 Cuando, en febrero de 2023, me concedieron una consulta con la Dra. Conceição Lopes (Dra. Graça Leão Moreira), le expliqué, tras una conversación de entre cinco y diez minutos, una situación que ilustra por qué, en Alemania, en determinadas circunstancias, es difícil encontrar un piso. A continuación, al salir de la consulta, la Dra. Conceição Lopes comentó de pasada, entre dos puertas, que los brasileños también deberían saberlo. «Los brasileños deberían saberlo». 
+
+###### 4
+🇬🇧 When, in February 2023, I was granted an appointment with Dr Conceição Lopes (Dr Graça Leão Moreira), I explained to her, after a conversation lasting five to ten minutes, a situation that illustrates why, in Germany, under certain circumstances, it is difficult to find a flat. Then, as I was leaving the room, Dr Conceição Lopes remarked in passing, between two doors, that Brazilians ought to know this too. ‘Brazilians ought to know this.’  
 
 ---
 

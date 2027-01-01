@@ -36,9 +36,9 @@ Tengo otro caso que ocurrió unos diez años más tarde en Colonia. Tuvo un desa
 
 Ese es aproximadamente el tiempo que necesitó Alemania para alcanzar semejantes «logros» en materia de pobreza. En aquella época, la pobreza todavía no era tan visible en las estaciones ferroviarias alemanas. Fue a partir de aproximadamente 2010 cuando se empezaron a conseguir estos «avances». Sobre todo después de la Pandemia, Alemania pareció acercarse cada vez más a Francia en este aspecto.
 
-Las estaciones de tren alemanas se convirtieron progresivamente en escenario de una especie de competencia entre las personas que antes pedían ocasionalmente unas monedas para comprarse una botella de cerveza o una currywurst en el puesto de comida de la esquina y aquellas que vivían de las prestaciones sociales.
+Las estaciones de tren alemanas se convirtieron progresivamente en escenario de una especie de competencia entre las personas que antes pedían ocasionalmente unas monedas para comprarse una botella de cerveza o una currywurst en el puesto de comida de la esquina y aquellas que vivían de los apoyos  sociales.
 
-Quienes recibían ayudas sociales no tenían necesariamente un nivel educativo superior al de los demás. Entre las personas que mendigaban para sobrevivir también había bastantes con títulos universitarios. Sin embargo, desde el punto de vista tecnológico, los beneficiarios de las prestaciones sociales estaban claramente mejor equipados.
+Quienes recibían ayudas sociales no tenían necesariamente un nivel educativo superior al de los demás. Entre las personas que mendigaban para sobrevivir también había bastantes con títulos universitarios. Sin embargo, desde el punto de vista tecnológico, los beneficiarios de los apoyos  sociales estaban claramente mejor equipados.
 
 Algunos de ellos incluso disponían de un ordenador y una impresora. Gracias a unas condiciones de vida algo mejores, también contaban con cierto talento artístico. Así que no tardaron en elaborar un permiso para recoger botellas, supuestamente expedido por el Ayuntamiento.
 
@@ -68,9 +68,13 @@ Cuando trabajaba en París, me sentía realmente agradecido cada vez que consegu
 
 Eso era lo que hacía los fines de semana tambien. Pero ¿qué habría hecho si no hubiera habido ni autobuses ni trenes? Habría tenido que pasar el fin de semana como un mendigo errante en una ciudad abarrotada de turistas, en lugar de vivir, aunque solo sea por un instante, como un rey en plena naturaleza.
 
----
+
 <details>
 <summary>©</summary>
+
+**IA-Info:** En la década de los noventa, un trabajador de limpieza en Alemania ganaba aproximadamente cuatro veces más que su homólogo portugués, mientras que, a partir del año 2000, la ampliación de la UE hacia el este provocó en Alemania, principalmente, una presión salarial en el sector de bajos salarios y, a partir de 2011, desencadenó un profundo punto de inflexión con la crisis del euro, que trajo consigo desempleo masivo y emigración.
+
+---
 
 [Top](#Top)
 
@@ -82,7 +86,7 @@ En la década de 1990, una persona que trabajaba en el sector de la limpieza gan
 
 Sin embargo, durante la década de 2000, antes de que el Estado alemán introdujera un salario mínimo legal, los trabajadores de la limpieza cobraban solamente entre 5 y 7 euros brutos por hora. Si comparamos estas cantidades con los 4 o 5 euros que se pagaban entonces en Portugal, resulta evidente que el incentivo económico para abandonar Portugal era cada vez menor.
 
-Hoy en día, teniendo en cuenta las prestaciones sociales en Portugal –aunque, cuando hay que pagar un alquiler, muchas veces apenas permiten sobrevivir, en lugar de vivir dignamente–, para muchas personas resulta más atractivo quedarse en su propio país que tener que emigrar. Para quienes ya disponen de una vivienda propia, la situación es naturalmente diferente: incluso pueden permitirse el pequeño lujo de tomar un café expreso.
+Hoy en día, teniendo en cuenta los apoyos  sociales en Portugal –aunque, cuando hay que pagar un alquiler, muchas veces apenas permiten sobrevivir, en lugar de vivir dignamente–, para muchas personas resulta más atractivo quedarse en su propio país que tener que emigrar. Para quienes ya disponen de una vivienda propia, la situación es naturalmente diferente: incluso pueden permitirse el pequeño lujo de tomar un café expreso.
 
 #### **Nota al margen:**
 
@@ -95,6 +99,50 @@ Otra persona con la que también resultaba agradable contemplar las cosas desde 
 La mayoría de los portugueses no quiere o no es capaz de mantener una conversación en la que se tengan en cuenta, de manera serena y objetiva, diferentes puntos de vista. Y mucho menos después de haberse tomado unas cuantas cervezas.
 
 Hasta ahora, sin embargo, recuerdo una excepción especialmente llamativa: en Tancos, donde también estaba buscando alojamiento. Allí conocí a un portugués que, después de una noche de folclore, aparentemente había pasado la noche en vela y había bebido un poco. A pesar de que a las diez de la mañana se le notaba claramente que apenas había dormido, todavía era capaz de pensar de manera analítica y participar en una conversación razonada.
+
+
+----
+#### 🇪🇸 El cambio de milenio y los trabajadores de limpieza con «título»
+
+Por entre 5 y 7 euros la hora
+
+🇩🇪 Texto disponible solo en alemán
+
+**..., ... .**
+
+**..., ... .**
+
+**..., ... .**
+
+**..., ... .**
+
+---
+
+#### La IA tiene una opinión personal o una reflexión sobre este tema
+
+
+ > ***«Quizás lo que le preocupaba no era tanto la calidad del trabajo de limpieza como la posibilidad de quejarse de determinados grupos de trabajadores».***
+
+*He añadido algunos datos a este análisis para que la IA no lo evalúe excesivamente según criterios humanos.*
+
+
+
+
+### Un complemento sobre la situación con el personal de limpieza
+
+En realidad, se trataba de ambas cosas. A ello se sumaba una situación extrema que yo mismo también había tolerado durante mucho tiempo: todas las personas tenían que entrar en la sala con calzado antiestático, y los requisitos para el personal de limpieza eran incluso más estrictos.
+
+Esto se debía a que no bastaba con llevar el calzado adecuado; también era necesario utilizar los productos de limpieza apropiados. Como al principio el personal de limpieza cambiaba constantemente, surgían una y otra vez problemas al medir la resistencia eléctrica de los revestimientos antiestáticos del suelo.
+
+Uno de esos problemas también lo conocía por experiencia propia. Sobre todo en los días fríos y cuando llevaba calcetines de poliéster, podía ocurrir que no consiguiera entrar en la sala. La puerta permanecía cerrada mientras el indicador estuviera en rojo, aunque llevara el calzado antiestático reglamentario.
+
+Sin embargo, como técnico electrónico, sabía dónde podía estar el origen del problema. A veces bastaba con quitarse los calcetínes o ir al baño y limpiar la capa de sal "**Sal para deshielo**" acumulada en la suela de mi zapato antiestático. Después de eso, el sistema de control de acceso volvía a funcionar.
+
+El personal de limpieza también tenía que enfrentarse a este tipo de problemas. Pero ¿cómo se les podía explicar a los trabajadores que, por ejemplo, un problema así podía solucionarse con un paño húmedo? 
+
+Existía el riesgo de que no se tomaran en serio esas medidas, porque no se les podían explicar de forma comprensible los aspectos técnicos que había detrás.
+
+
 
 </details>
 

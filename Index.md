@@ -263,21 +263,21 @@
 ---
 
 -  [Die Pandemie des Denkens](Before_2024/Die_Pandemie-des_Denkens.md)
-	-   A pandemia do pensamento
-	-   La pandemia del pensamiento
-	-   The Pandemic of Thinking
+	- A pandemia do pensamento
+	- La pandemia del pensamiento
+	- The Pandemic of Thinking
 - 
 - [Praia Ancora –Termin– ver Quarto ](202205-202506_O-Processo/20220904-150000_Praia-Ancora_Termin_ver-um-Quarto.md)
 - [Perdido em Seixas](202205-202506_O-Processo/20220901-130000_Perdido-em-Seixas_Minho.md)
 - [Preparations for the Return](202205-202506_O-Processo/202109-20220505_Preparations_for_the_Return.md)
-	-  Vorbereitungen für die Rückkehr
-	-  Preparações para o regresso
-	-  Preparativos para el regreso
+	- Vorbereitungen für die Rückkehr
+	- Preparações para o regresso
+	- Preparativos para el regreso
 	
 - [Pure-stress-and-incredibly-demotivating](Pure-stress-and-incredibly-demotivating.md)
 	- [Acidente Elevador da Gloria](Outros-Temas/20250903_Acidente_Elevador-da-Gloria.md)
-	-  [Dunkel Fahrt or Newcomer by Dark Run](Outros-Temas/Newcomer-by-Dark-Run.md)
-	-  [Lima-Madrid](Before_2020/Lima-Madrid.md)
+	- [Dunkel Fahrt or Newcomer by Dark Run](Outros-Temas/Newcomer-by-Dark-Run.md)
+	- [Lima-Madrid](Before_2020/Lima-Madrid.md)
 
 ---
 #### Q

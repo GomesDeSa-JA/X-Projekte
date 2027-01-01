@@ -49,15 +49,15 @@
 
 #### 1992_1994 
 
--  🇩🇪 **Wohnort → Arbeitsort:**  Zu Fuß (ca. 8 Minuten) → S8 (20 Minuten) → Zu Fuß (18–22 Minuten)
-- **Residence → Work:** On foot (ca. 8 minutes) → S8 (20 minutes) → On foot (18–22 minutes)
-- **Residência → Trabalho:** A pé (ca. 8 minutos) → S8 (20 minutos) → A pé (18–22 minutos)
-- **Residencia → Trabajo:**  A pie (ca. 8 minutos) → S8 (20 minutos) → A pie (18-22 minutos)
+- **🇩🇪 Wohnort → Arbeitsort:**  Zu Fuß (ca. 8 Minuten) → S8 (20 Minuten) → Zu Fuß (18–22 Minuten)
+- **🇬🇧 Residence → Work:** On foot (ca. 8 minutes) → S8 (20 minutes) → On foot (18–22 minutes)
+- **🇵🇹 Residência → Trabalho:** A pé (ca. 8 minutos) → S8 (20 minutos) → A pé (18–22 minutos)
+- **🇪🇸 Residencia → Trabajo:**  A pie (ca. 8 minutos) → S8 (20 minutos) → A pie (18-22 minutos)
 
 ---
 
 [Top](#Top)
-### **Arbeitsweg und Zeit**
+### **🇩🇪 Arbeitsweg und Zeit**
 
 #### **1994_1997**
 

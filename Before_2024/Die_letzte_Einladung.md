@@ -42,7 +42,6 @@ Ich würde drei Ebenen deiner Beobachtung unterscheiden:
     
 - **Die arbeitskulturelle Ebene:** Die Länge der Mittagspause und die Möglichkeit, vor der Arbeit noch einen Kaffee zu trinken, sagen auch etwas über den jeweiligen Tagesrhythmus und die Organisation der Arbeit aus.
 
-
 Eine kleine inhaltliche Besonderheit**
 
 Der humorvolle Hinweis auf den fehlenden Alkoholzuschuss und den Schneesturm gefällt mir besonders. Er verbindet die betriebliche Rabattregelung mit der tatsächlichen Arbeitsrealität: Wer am nächsten Morgen früh aufstehen und Schnee räumen muss, kann sich einen Kater tatsächlich schlecht leisten.
@@ -432,7 +431,7 @@ Is it the money you earn, the car you drive and the things you can afford? Or is
 
 [Top](#Top)
 
-↪ [Sabugueiro](202205-202206_O-processo/20220518-20_Sabugueiro.md)
+↪ [Sabugueiro](../202205-202506_O-processo/20220518-20_Sabugueiro.md)
 
 ↪ [Index](../Index.md)
 

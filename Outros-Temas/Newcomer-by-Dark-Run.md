@@ -56,7 +56,7 @@
 
 **↪** [Acidente: Elevador da Gloria](20250903_Acidente_Elevador-da-Gloria.md)
 
-**↪** [Lima → Madrid](Lima-Madrid.md)
+**↪** [Lima → Madrid](../Before_2020/Lima-Madrid.md)
 
 **↪**  [Pure-stress-and-incredibly-demotivating](Pure-stress-and-incredibly-demotivating.md)
 

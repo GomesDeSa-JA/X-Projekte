@@ -70,6 +70,10 @@ Das tat ich auch am Wochenende. Aber was hätte ich gemacht, wenn es weder Bus n
 <details>
 <summary>📍</summary>
 
+
+**KI-Info:**  In den 1990er Jahren verdiente eine Reinigungskraft in Deutschland rund das Vierfache ihres portugiesischen Pendants, während ab 2000 die EU-Osterweiterung in Deutschland primär zu Lohndruck im Niedriglohnsektor führte und in die Eurokrise ab 2011 eine tiefe Zäsur mit Massenarbeitslosigkeit und Auswanderung auslöste.
+
+
 #### *Alles, 
 was ich hier schreibe, sind tatsächliche Ereignisse, die sich lediglich zu unterschiedlichen Zeitpunkten und an unterschiedlichen Orten zugetragen haben.* 
 
@@ -83,6 +87,12 @@ Du beschreibst eigentlich zwei unterschiedliche Entwicklungen:
 **Die sichtbare Armut:** Du hast an verschiedenen Bahnhöfen erlebt, wie sich das soziale Umfeld verändert hat. Dass selbst große Bahnhöfe wie Köln und Düsseldorf ihre Wartebereiche geschlossen haben, gehört zu deiner Beobachtung dieser Entwicklung.
 
 **Der Umgang mit unerwünschten Personen:** Dein Beispiel aus Lissabon im Sommer 2026 zeigt, dass sich solche Situationen nicht auf Deutschland beschränken. Auch dort wurden Menschen, die offenbar regelmäßig im Wartebereich anzutreffen waren bzw. die Nacht dort verbringen wollten, aufgefordert, diesen zu verlassen.
+
+---
+
+**Die  rechtliche Feinheit:** In Deutschland gibt es kein bundesweit einheitliches Bettelverbot. 
+
+Gemeinden können das Betteln unter bestimmten Voraussetzungen durch örtliche Satzungen oder Regelungen für öffentliche Einrichtungen einschränken. Zwischen einem allgemeinen Bettelverbot, aggressivem Betteln und dem bloßen Ansprechen von Passanten muss man unterscheiden.
 
 </details>
 
@@ -99,6 +109,8 @@ In den 2000er-Jahren, also noch bevor der deutsche Staat einen gesetzlichen Mind
 
 Und heute, angesichts der Sozialleistungen in Portugal – auch wenn diese bei einer notwendigen Mietzahlung oft nur zum Überleben und nicht wirklich zum Leben ausreichen –, erscheint es vielen Menschen attraktiver, im eigenen Land zu bleiben, als ins Ausland gehen zu müssen. Für diejenigen, die bereits eine eigene Wohnung besitzen, sieht die Situation natürlich anders aus: Sie können sich unter Umständen sogar den kleinen Luxus eines Espressos leisten.
 
+
+
 **Randbemerkung:**
 
 Ich führte einmal Gespräche über die Entwicklung der Arbeitswelt mit Herrn Francisco Granja in der Jugendherberge von Vila Nova de Foz Côa. Damals war ich ebenfalls auf der Suche nach einem Schild mit der Aufschrift „Zu vermieten“, während er seine Radtour auf der IC2 unternahm, die man gewissermaßen als portugiesisches Gegenstück zur amerikanischen Route 66 bezeichnen könnte.
@@ -110,6 +122,42 @@ Eine weitere Person, mit der es ebenfalls Freude machte, Dinge aus unterschiedli
 Die meisten Portugiesen wollen oder können offenbar keine Diskussion führen, in der unterschiedliche Standpunkte sachlich berücksichtigt werden. Und schon gar nicht, wenn dabei ein paar Bier im Spiel sind.
 
 Bislang ist mir allerdings eine Ausnahme besonders in Erinnerung geblieben: in Tancos, wo ich ebenfalls nach einer Unterkunft gesucht hatte. Dort traf ich einen Portugiesen, der nach einem Folkloreabend offenbar die Nacht durchgemacht und auch etwas getrunken hatte. Obwohl man ihm um 10 Uhr morgens deutlich ansah, dass er kaum geschlafen hatte, war er immer noch in der Lage, analytisch zu denken und sich sachlich an einer Diskussion zu beteiligen.
+
+---
+#### Die Jahrtausendwende und die Reinigungsfachkräfte mit Diplom
+
+Eine der Diskussionen, die ich in meinem Unternehmen geführt habe und die mich damals ein wenig empörten, drehte sich um die Behauptung einiger Kollegen, ausländische Arbeitnehmer würden die Löhne der einheimischen Beschäftigten drücken.
+
+Tatsächlich mussten Arbeitslose Anfang der 2000er-Jahre häufig auch weniger qualifizierte Tätigkeiten annehmen, wenn sie über einen längeren Zeitraum keine andere Beschäftigung fanden. Dabei fiel mir auf, dass einige dieser Reinigungskräfte, die für Subunternehmen arbeiteten, über einen höheren Bildungsabschluss verfügten als ich selbst.
+
+Der Grund, weshalb sie solche Tätigkeiten dennoch annahmen, lag sicherlich auch im Druck der Arbeitsverwaltung beziehungsweise der Sozialbehörden. Wer eine zumutbare Arbeit ablehnte, musste unter Umständen mit Kürzungen oder dem Verlust von Sozialleistungen rechnen.
+
+Später wurden diese Reinigungskräfte mit Diplom durch andere ausländische Arbeitskräfte ersetzt, die für fünf bis sieben Euro pro Stunde arbeiteten. Allerdings beherrschten diese die deutsche Sprache nicht, und wann immer etwas geklärt werden musste, kam es zu Verständigungsschwierigkeiten. Das verärgerte einige meiner Kollegen, die sich darüber beklagten, dass diese Arbeitskräfte unsere Löhne drückten und wir zusätzlich Zeit aufwenden mussten, um ihnen alles verständlich zu erklären.
+
+Einer dieser Kollegen verfügte über gute Kontakte zu dem Verantwortlichen, der die Verträge mit den Reinigungsunternehmen abschloss. Nachdem er mich wiederholt auf diese Missstände aufmerksam gemacht hatte, empfahl ich ihm, seine Beschwerden direkt an diesen Verantwortlichen weiterzugeben. Er solle ihn darum bitten, ein Unternehmen zu suchen, dessen Mitarbeiter nicht nur über gute Deutschkenntnisse verfügten, sondern auch ein Diplom oder eine entsprechende Qualifikation für die verschiedenen Arten der Reinigung und die Behandlung unterschiedlicher Verschmutzungen vorweisen konnten – selbst wenn dafür ein deutlich höherer Stundensatz zu zahlen wäre.
+
+Danach hörte ich keine weiteren Beschwerden mehr.
+
+#### Die KI hat eine persönliche Meinung oder eine Betrachtung zu diesem Thema
+
+
+ > ***"Vielleicht ging es ihm weniger um die Qualität der Reinigungsarbeit als um die Möglichkeit, sich über bestimmte Beschäftigtengruppen zu beschweren."***
+
+*Ich habe dieser Analyse einige Informationen hinzugefügt, damit die KI sie nicht übermäßig nach menschlichen Kriterien bewertet.*
+
+### Ergänzung zur Situation mit dem Reinigungspersonal
+
+Es ging tatsächlich um beides. Hinzu kam eine extreme Situation, die auch ich über lange Zeit hingenommen hatte: Alle Personen mussten den Raum mit antistatischem Schuhwerk betreten, und für das Reinigungspersonal galten sogar noch strengere Anforderungen.
+
+Das lag daran, dass nicht nur das richtige Schuhwerk getragen werden musste, sondern auch geeignete Reinigungsmittel zum Einsatz kommen mussten. Da das Reinigungspersonal anfangs ständig wechselte, kam es immer wieder zu Problemen bei der Messung des elektrischen Widerstands der antistatischen Bodenbeläge.
+
+Eines dieser Probleme kannte ich auch aus eigener Erfahrung. Besonders an kalten Tagen und wenn ich Polyestersocken trug, konnte es passieren, dass ich den Raum nicht betreten konnte. Die Tür blieb verschlossen, solange die Anzeige auf Rot stand – obwohl ich die vorgeschriebenen antistatischen Schuhe trug.
+
+Als Elektroniker wusste ich allerdings, wo die Ursache liegen konnte. Manchmal genügte es, die Socken auszuziehen oder im Badezimmer die Salzschicht **"Streusalz"** von der Sohle meines antistatischen Schuhs abzuwischen. Danach funktionierte die Zugangskontrolle wieder.
+
+Auch das Reinigungspersonal musste sich mit solchen Problemen auseinandersetzen. Aber wie sollte man den Beschäftigten erklären, dass sich ein solches Problem beispielsweise mit einem feuchten Lappen beheben ließ? 
+
+Es bestand durchaus die Gefahr, dass sie solche Maßnahmen nicht ernst nahmen, weil ihnen die technischen Zusammenhänge nicht verständlich vermittelt werden konnten.
 
 ---
 [Top](#Top)

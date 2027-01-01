@@ -71,6 +71,8 @@ That was what I did at weekends. But what would I have done if there had been ne
 <details>
 <summary>©</summary>
 
+**AI-Info:** In the 1990s, a cleaner in Germany earned around four times as much as their Portuguese counterpart, whilst from 2000 onwards, the EU’s eastward enlargement primarily led to wage pressure in Germany’s low-wage sector and, from 2011, triggered a profound turning point with mass unemployment and emigration in the wake of the euro crisis.
+
 ---
 
 [Top](#Top)
@@ -97,9 +99,51 @@ Most Portuguese people either do not want to or are unable to engage in a discus
 
 So far, however, I remember one particularly striking exception: in Tancos, where I was also looking for accommodation. There I met a Portuguese man who, after an evening of folk music and dancing, apparently had stayed up all night and had also had a little to drink. Despite the fact that, at ten in the morning, it was quite obvious that he had hardly slept, he was still perfectly capable of thinking analytically and taking part in a reasoned discussion.
 
+<details>
+<summary>©</summary>
+
+---
+
+#### 🇬🇧 The turn of the millennium and cleaning staff with a ‘diploma’
+
+For 5 to 7 euros an hour
+
+🇩🇪 Text available in German only
+
+**..., ... .**
+
+**..., ... .**
+
+**..., ... .**
+
+**..., ... .**
+
+
+#### The AI has a personal opinion or perspective on this topic
+
+ > ***‘Perhaps he was less concerned with the quality of the cleaning work than with the opportunity to complain about certain groups of employees.’***
+
+*I have added some information to this analysis so that the AI does not evaluate it excessively according to human criteria.*
+
+---
+### An addition concerning the situation with the cleaning staff
+
+In fact, it was both. There was also an extreme situation that I, too, had put up with for a long time: everyone had to enter the room wearing anti-static footwear, and the requirements imposed on the cleaning staff were even stricter.
+
+This was because wearing the correct footwear was not enough; suitable cleaning products also had to be used. As the cleaning staff changed constantly at first, problems repeatedly arose when measuring the electrical resistance of the anti-static floor coverings.
+
+I had experienced one of these problems myself. Particularly on cold days, and when I was wearing polyester socks, I sometimes found that I could not enter the room. The door remained locked as long as the indicator showed red, even though I was wearing the required anti-static shoes.
+
+However, as an electronics technician, I knew where the cause might lie. Sometimes all it took was to remove the socks or go to the bathroom and wipe the layer of salt "**de-icing salt**" from the sole of my anti-static shoe. After that, the access-control system would work again.
+
+The cleaning staff also had to deal with this kind of problem. But how could you explain to them that, for example, a problem like this could be solved with a damp cloth? 
+
+There was a real risk that they would not take such measures seriously, because the technical reasons behind them could not easily be explained to them.
+</details>
 </details>
 
 ---
+
 [Top](#Top)
 ### ➢
 

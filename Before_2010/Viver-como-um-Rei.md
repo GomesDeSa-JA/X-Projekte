@@ -36,9 +36,9 @@ Tenho ainda outro caso, que aconteceu cerca de dez anos mais tarde, em Colónia.
 
 Foi aproximadamente esse o tempo de que a Alemanha precisou para alcançar tais «conquistas» no domínio da pobreza. Naquela época, a pobreza ainda não era tão visível nas estações ferroviárias alemãs. Só a partir de cerca de 2010 se começaram a registar estes «progressos». Sobretudo depois da Pandemia, a Alemanha pareceu aproximar-se cada vez mais da França neste aspeto.
 
-As estações ferroviárias alemãs tornaram-se progressivamente palco de uma espécie de concorrência entre as pessoas que antigamente pediam ocasionalmente algumas moedas para comprar uma garrafa de cerveja ou uma currywurst no quiosque da esquina e aquelas que viviam de prestações sociais.
+As estações ferroviárias alemãs tornaram-se progressivamente palco de uma espécie de concorrência entre as pessoas que antigamente pediam ocasionalmente algumas moedas para comprar uma garrafa de cerveja ou uma currywurst no quiosque da esquina e aquelas que viviam de apoios sociais.
 
-As pessoas que recebiam apoios sociais não tinham necessariamente um nível de escolaridade superior ao dos outros. Entre aqueles que pediam esmola para sobreviver também havia muitos com formação académica. Do ponto de vista tecnológico, porém, os beneficiários das prestações sociais estavam claramente mais bem equipados.
+As pessoas que recebiam apoios sociais não tinham necessariamente um nível de escolaridade superior ao dos outros. Entre aqueles que pediam esmola para sobreviver também havia muitos com formação académica. Do ponto de vista tecnológico, porém, os beneficiários dos apoios sociais estavam claramente mais bem equipados.
 
 Alguns deles chegaram mesmo a possuir um computador e uma impressora. Graças às suas condições de vida um pouco melhores, tinham também algum talento artístico. Assim, não tardaram a elaborar uma autorização para a recolha de garrafas, supostamente emitida pela Câmara Municipal.
 
@@ -68,9 +68,12 @@ Quando trabalhei em Paris, sentia-me verdadeiramente grato por conseguir chegar 
 
 Era isso que fazia ao fim de semana. Mas o que teria feito se não houvesse autocarros nem comboios? Teria de passar o fim de semana como um mendigo errante numa cidade cheia de turistas, em vez de viver, nem que seja só por um momento, como um rei no seio da natureza.
 
----
 <details>
 <summary>©</summary>
+
+**IA-Info:** Na década de 1990, um trabalhador de limpeza na Alemanha ganhava cerca de quatro vezes mais do que o seu homólogo português, enquanto, a partir de 2000, o alargamento da UE a Leste provocou, na Alemanha, principalmente uma pressão salarial no setor dos baixos salários e, com a crise do euro a partir de 2011, desencadeou uma profunda ruptura, caracterizada pelo desemprego em massa e pela emigração.
+
+---
 
 [Top](#Top)
 
@@ -82,7 +85,7 @@ Na década de 1990, uma pessoa que trabalhava nas limpezas ganhava cerca de 10 m
 
 Na década de 2000, porém, antes de o Estado alemão introduzir um salário mínimo legal, os trabalhadores das limpezas recebiam apenas entre 5 e 7 euros brutos por hora. Quando comparamos estes valores com os 4 a 5 euros que se pagavam na altura em Portugal, percebemos que o incentivo financeiro para abandonar Portugal se tinha tornado cada vez menor.
 
-Hoje, tendo em conta as prestações sociais em Portugal– mesmo que, quando é necessário pagar renda, muitas vezes mal cheguem para sobreviver, em vez de permitirem viver verdadeiramente –, parece ser muito mais atrativo permanecer no próprio país do que ter de emigrar. Para quem já possui casa própria, a situação é naturalmente diferente: em determinadas circunstâncias, já pode dar-se ao luxo de tomar um simples café expresso.
+Hoje, tendo em conta os apoiossociais em Portugal– mesmo que, quando é necessário pagar renda, muitas vezes mal cheguem para sobreviver, em vez de permitirem viver verdadeiramente –, parece ser muito mais atrativo permanecer no próprio país do que ter de emigrar. Para quem já possui casa própria, a situação é naturalmente diferente: em determinadas circunstâncias, já pode dar-se ao luxo de tomar um simples café expresso.
 
 
 #### **Nota à margem:**
@@ -99,6 +102,49 @@ Até agora, porém, houve uma exceção que me ficou particularmente na memória
 
 Apesar de, às dez da manhã, ser evidente que praticamente não tinha dormido, continuava a ser capaz de pensar de forma analítica e participar numa conversa com argumentos e serenidade.
 
+<details>
+<summary>©</summary>
+
+---
+
+#### 🇵🇹 A viragem do milénio e os técnicos de limpeza com diploma
+
+Por 5 a 7 euros por hora
+
+🇩🇪 Texto disponível apenas em alemão
+
+**..., ... .**
+
+**..., ... .**
+
+**..., ... .**
+
+**..., ... .**
+
+---
+
+#### A IA tem uma opinião pessoal ou uma reflexão sobre este tema
+
+ > ***«Talvez o que lhe interessasse não fosse tanto a qualidade do trabalho de limpeza, mas sim a oportunidade de se queixar de determinados grupos de trabalhadores.»***
+
+*Acrescentei algumas informações a esta análise, para que a IA não a avalie excessivamente com base em critérios humanos.*
+
+
+#### Um complemento sobre a situação com o pessoal da limpeza
+
+Na realidade, tratava-se das duas coisas. A isto juntava-se uma situação extrema que eu próprio também tinha tolerado durante muito tempo: todas as pessoas tinham de entrar na sala com calçado antiestático, e os requisitos impostos ao pessoal da limpeza eram ainda mais rigorosos.
+
+Isto devia-se ao facto de não bastar usar o calçado adequado: também era necessário utilizar os produtos de limpeza apropriados. Como, inicialmente, o pessoal da limpeza mudava constantemente, surgiam repetidamente problemas na medição da resistência elétrica dos revestimentos antiestáticos do chão.
+
+Também conhecia um desses problemas por experiência própria. Sobretudo nos dias frios e quando usava meias de poliéster, podia acontecer que não conseguisse entrar na sala. A porta permanecia fechada enquanto o indicador estivesse vermelho, apesar de eu estar a usar o calçado antiestático exigido.
+
+No entanto, como eletrónico, sabia onde poderia estar a origem do problema. Por vezes, bastava tirar as meias ou ir à casa de banho e limpar a camada de sal acumulada **"Sal de degelo"** na sola do meu sapato antiestático. Depois disso, o sistema de controlo de acesso voltava a funcionar.
+
+O pessoal da limpeza também tinha de lidar com este tipo de problemas. 
+
+Mas como se poderia explicar aos trabalhadores que, por exemplo, um problema destes podia ser resolvido com um pano húmido? Existia o risco de não levarem essas medidas a sério, uma vez que não lhes era possível explicar de forma compreensível os fundamentos técnicos envolvidos.
+
+</details>
 </details>
 
 ---
