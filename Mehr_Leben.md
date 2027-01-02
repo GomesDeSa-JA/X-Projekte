@@ -10,7 +10,7 @@ Alles begann in den Jahren 1984 bis 1990 mit unzähligen Diskussionen am Küchen
 <summary>©</summary>
 
 #### Hätte er 
-jedoch in Münster nach einer Wohnung für sechs bis acht Personen gesucht, hätte ihm niemand eine vermietet – und selbst wenn ihm das gelungen wäre, hätte er eine Übersetzerin engagieren müssen, die ihm bei der Beantragung von Sozialhilfe geholfen hätte. [1](#1)
+jedoch in Münster nach einer Wohnung für sechs bis acht Personen gesucht, hätte ihm niemand eine vermietet – und selbst wenn ihm das gelungen wäre, hätte er eine Übersetzerin engagieren müssen, die ihm bei der Beantragung von Sozialhilfe geholfen hätte. [* 1](#1)
 
 Anfang der 1990er-Jahre war es dann endlich so weit – doch kaum hatten sie die Gelegenheit, kehrten sie wieder zurück oder lehnten die Angebote ab, weil sie andere Pläne hatten oder weil das gesellschaftliche Leben in der Fremde voller Dornen war. Das lag jedoch nicht an der Arbeit selbst, denn harte Arbeit war ihnen nicht fremd – auch Wochenendarbeit war für sie nichts Ungewöhnliches –, sondern an den Herausforderungen des gesellschaftlichen Alltags, da viele in der Fremde weder ein Familien- noch ein Sozialleben hatten. 
 
@@ -228,7 +228,7 @@ Tudo começou entre 1984 e 1990, com as muitas discussões à mesa da cozinha, e
 <summary>©</summary>
 
 #### Contudo, 
-se ele tivesse procurado em Münster uma casa para seis a oito pessoas, ninguém lha teria arrendado – e, mesmo que o tivesse conseguido, teria tido de contratar uma tradutora para o ajudar a pedir apoio social. [2](#2)
+se ele tivesse procurado em Münster uma casa para seis a oito pessoas, ninguém lha teria arrendado – e, mesmo que o tivesse conseguido, teria tido de contratar uma tradutora para o ajudar a pedir apoio social. [* 2](#2)
 
 No início dos anos 90 chegou finalmente a hora – mas mal tiveram a oportunidade, regressaram ou recusaram as ofertas, porque tinham outros planos ou porque a vida social no estrangeiro estava cheia de espinhos. Isso, porém, não se devia ao trabalho em si, pois o trabalho duro não lhes era estranho – trabalhar ao fim de semana também não era nada de extraordinário para eles –, mas sim aos desafios da vida social, já que muitos não tinham lá nem vida familiar nem vida social. Para muitos, a rotina diária era sempre a mesma: levantar, ir trabalhar, fazer depois mais umas horas extraordinárias ou um biscate e regressar a casa para dormir. 
 
@@ -345,7 +345,7 @@ Todo comenzó entre 1984 y 1990 con las numerosas discusiones en la mesa de la c
 <summary>©</summary>
 
 #### Sin embargo, 
-si él hubiera buscado en Münster un piso para seis u ocho personas, nadie se lo habría alquilado – y, aunque lo hubiera logrado, habría tenido que contratar a una traductora para que le ayudara a solicitar ayudas sociales. [3](#3)
+si él hubiera buscado en Münster un piso para seis u ocho personas, nadie se lo habría alquilado – y, aunque lo hubiera logrado, habría tenido que contratar a una traductora para que le ayudara a solicitar ayudas sociales. [* 3](#3)
 
 A principios de los años 90 llegó por fin el momento – pero en cuanto tuvieron la oportunidad, regresaron o rechazaron las ofertas, porque tenían otros planes o porque la vida social en el extranjero estaba llena de espinas. No obstante, eso no se debía al trabajo en sí, pues el trabajo duro no les resultaba ajeno – tampoco era nada raro para ellos trabajar los fines de semana –, sino a los retos de la vida cotidiana y social, ya que muchos no tenían allí ni vida familiar ni vida social. Para muchos, la rutina diaria era siempre la misma: levantarse, ir a trabajar, hacer después unas cuantas horas extra o algún trabajo adicional y volver a casa a dormir. 
 
@@ -462,7 +462,7 @@ It all began between 1984 and 1990 with countless discussions around the kitchen
 <summary>©</summary>
 
 #### Yet if he had 
-looked for an apartment in Münster for six to eight people, no one would have rented to him—and even if he had managed to find one, he would have had to hire a translator to help him apply for social welfare. [4](#4)
+looked for an apartment in Münster for six to eight people, no one would have rented to him—and even if he had managed to find one, he would have had to hire a translator to help him apply for social welfare. [* 4](#4)
 
 By the early 1990s, the time had finally come—only for them to return or turn down the offers, either because they had other plans or because social life abroad proved to be full of thorns. This had nothing to do with the work itself, as hard work was no stranger to them—working on weekends was nothing unusual for them either—but rather with the challenges of social life, since many had neither family nor a social circle there. For many, the daily routine was always the same: get up, go to work, put in a bit of overtime or a side job afterward, and go home to sleep. Adapting to the new way of life was not easy for them either. 
 
@@ -573,16 +573,16 @@ His joke about his German colleague’s ‘U-Eisen’ went like this: it wasn’
 
 
 [Top](#Top)
-###### 1
-🇩🇪 Als mir im Februar 2023 ein Termin bei Dr. Conceição Lopes (Dr. Graça Leão Moreira) gewährt wurde, schilderte ich ihr nach einem fünf- bis zehnminütigen Gespräch eine Situation, die verdeutlicht, warum es in Deutschland unter bestimmten Umständen schwierig ist, eine Wohnung zu finden. Als wir den Raum verließen, bemerkte Dr. Conceição Lopes beiläufig zwischen zwei Türen, dass die Brasilianer das auch wissen sollten. „Die Brasilianer sollten das wissen.“    
+###### * 1
+🇩🇪 Als mir im Februar 2023 ein Termin bei Dr. Conceição Lopes (Dr. Graça Leão Moreira) gewährt wurde, schilderte ich ihr nach einem fünf- bis zehnminütigen Gespräch eine Situation, die verdeutlicht, warum es in Deutschland unter bestimmten Umständen schwierig ist, eine Wohnung zu finden. Als wir den Raum verließen, bemerkte Dr. Conceição Lopes beiläufig zwischen zwei Türen, dass die Brasilianer das auch wissen sollten. «Os brasileiros deviam saber disso.» 
 
-###### 2
+###### * 2
 🇵🇹 Quando, em fevereiro de 2023, me foi concedida uma consulta com a Dra. Conceição Lopes (Dra. Graça Leão Moreira), expliquei-lhe, após uma conversa de cinco a dez minutos, uma situação que ilustra por que razão, na Alemanha, em determinadas circunstâncias, é difícil arranjar um apartamento. Em seguida, ao sair da sala, a Dra. Conceição Lopes comentou de passagem, entre duas portas, que os brasileiros também deviam saber disso. «Os brasileiros deviam saber disso.» 
 
-###### 3
+###### * 3
 🇪🇸 Cuando, en febrero de 2023, me concedieron una consulta con la Dra. Conceição Lopes (Dra. Graça Leão Moreira), le expliqué, tras una conversación de entre cinco y diez minutos, una situación que ilustra por qué, en Alemania, en determinadas circunstancias, es difícil encontrar un piso. A continuación, al salir de la consulta, la Dra. Conceição Lopes comentó de pasada, entre dos puertas, que los brasileños también deberían saberlo. «Los brasileños deberían saberlo». 
 
-###### 4
+###### * 4
 🇬🇧 When, in February 2023, I was granted an appointment with Dr Conceição Lopes (Dr Graça Leão Moreira), I explained to her, after a conversation lasting five to ten minutes, a situation that illustrates why, in Germany, under certain circumstances, it is difficult to find a flat. Then, as I was leaving the room, Dr Conceição Lopes remarked in passing, between two doors, that Brazilians ought to know this too. ‘Brazilians ought to know this.’  
 
 ---

@@ -22,9 +22,9 @@
 
 - #### 
 - 
-- #### [20220521-15h00-18h00_Moimenta-da-Beira](20220521-15h00-18h00_Moimenta-da-Beira.md)
+- #### [20220521_Moimenta-da-Beira_Fumadinha](20220521_Moimenta-da-Beira_Fumadinha.md)
 - 
-- #### [20220521-19h00_Fumadinha](20220521-19h00_Fumadinha.md)
+- #### [20220521_Moimenta-da-Beira_Fumadinha](20220521_Moimenta-da-Beira_Fumadinha.md)
 
 - #### 
 

@@ -1,11 +1,11 @@
  - [Index](../Index.md)
  #### Top
 ---
-### 
+### Löhne: Deutschland vs Portugal
 
-- Quanto ganhavam os trabalhadores da construção civil em Portugal, em maio de 1993?
+- **Quanto ganhavam os trabalhadores da construção civil em Portugal, em maio de 1993?**
 
-- Wie viel verdienten die Bauarbeiter in Portugal im Mai 1993?
+- **Wie viel verdienten die Bauarbeiter in Portugal im Mai 1993?**
 
 Der gesetzliche Mindestlohn in Portugal lag im Mai 1993 bei **47.400 Escudos (ca. 236,43 €) brutto pro Monat**, während tarifliche und tatsächliche Bauarbeiterlöhne je nach Qualifikation leicht darüber lagen
 
@@ -26,15 +26,13 @@ Dieses starke Gefälle zwischen dem Norden bzw. dem Landesinneren (_Interior_) u
 - **Strukturschwaches Landesinnere.** In Regionen wie Trás-os-Montes oder den Beiras gab es kaum Industrie oder große Bauprojekte. Viele kleinere Betriebe hielten sich in der Praxis nicht streng an die gesetzliche Untergrenze (44.500 Escudos im Jahr 1992 bzw. 47.400 im Jahr 1993), oder ein Teil der Arbeit wurde informell vergütet, sodass reale Monatsverdienste um die 40.000 Escudos völlig realistisch waren.
 - **Währungsumrechnung.** Dein Vergleich mit der D-Mark passt ebenfalls exakt: 1992/1993 entsprachen 1.000 Escudos grob 10 bis 11 DM, sodass 47.400 Escudos tatsächlich rund 470 bis 500 DM ausmachten.
 
-
 **Wie viel verdient 1993 ein qualifizierter Landarbeiter in Deutschland (Nordrhein-Westfalen/Münsterland)?** 
 
-**Wie viel verdiente ein Landarbeiter 1993 in Portugal?**
-
+#### **Wie viel verdiente ein Landarbeiter 1993 in Portugal?**
 
 Im Jahr **1993** verdiente ein qualifizierter Landarbeiter in **NRW / Münsterland  rund 2.400 bis 2.750 DM brutto pro Monat**== (etwa **14,00 bis 15,80 DM/Stunde**), während ein qualifizierter Landarbeiter in ** Portugal  bei etwa 55.000 bis 70.000 Escudos (ca. 550 bis 700 DM) brutto pro Monat** lag.
 
-1. Deutschland (NRW / Münsterland – 1993)
+#### 1. Deutschland (NRW / Münsterland – 1993)
 
 Im Tarifgebiet Westfalen-Lippe (zuständig für das Münsterland) gab es für die Land- und Forstwirtschaft im Jahr 1993 folgende Eckdaten:
 
@@ -42,7 +40,7 @@ Im Tarifgebiet Westfalen-Lippe (zuständig für das Münsterland) gab es für di
 - **Monatsverdienst (Brutto).** Bei der damals in der Landwirtschaft üblichen tariflichen Wochenarbeitszeit von 40 bis 42 Stunden ergab das ein monatliches Grundgehalt von rund **2.450 bis 2.750 DM brutto** (umgerechnet ca. 1.250 bis 1.405 €).
 - **Praxis im Münsterland.** Durch regelmäßige Überstunden in der Erntezeit, Tierpflege am Wochenende sowie gelegentliche Kost- und Logis-Regelungen lagen die tatsächlichen Bruttoverdienste auf größeren Höfen oft noch etwas darüber.
 
-2. Portugal (1993)
+#### 2. Portugal (1993)
 
 In Portugal waren die Löhne in der Landwirtschaft deutlich niedriger und stark von der Region abhängig:
 
@@ -51,7 +49,7 @@ In Portugal waren die Löhne in der Landwirtschaft deutlich niedriger und stark 
 - **Qualifizierte Landarbeiter.** Ausgebildete Traktorfahrer (_Tratoristas_), Maschinenführer oder Vorarbeiter (_Capatazes_) auf größeren Gütern (vor allem im Alentejo oder Ribatejo) verdienten 1993 je nach Betrieb und Tarifvertrag meist zwischen **55.000 und 70.000 Escudos brutto** (ca. **550 bis 700 DM**).
 - **Besonderheiten.** Wie auf dem Bau wurden in Portugal 14 Monatsgehälter (inklusive Urlaubs- und Weihnachtsgeld) gezahlt. Im kleinbäuerlichen Norden Portugals arbeiteten jedoch viele Landarbeiter als Tagelöhner (_Jornaleiros_), deren Verdienst oft nur bei 2.000 bis 2.500 Escudos pro Tag lag.
 
-Direkter Vergleich (Stand 1993)
+#### Direkter Vergleich (Stand 1993)
 
 |**Merkmal (1993)**|**Deutschland (NRW / Münsterland)**|**Portugal**|
 |---|---|---|
@@ -62,16 +60,18 @@ Direkter Vergleich (Stand 1993)
 
 Das war 1993 also ein etwa vierfacher Unterschied beim Bruttolohn – was auch erklärt, warum damals viele portugiesische Saisonarbeiter zur Ernte oder auf den Bau nach Deutschland kamen. Möchtest du dir als Nächstes ansehen, wie hoch die **Lebenshaltungskosten (Miete, Lebensmittel)** im Vergleich dazu waren, oder interessierst du dich für eine andere Berufsgruppe aus der Zeit?
 
+
+
 **Qual era o salário líquido para a classe fiscal 1, incluindo o imposto eclesiástico, na Renânia do Norte-Vestefália, na Alemanha, e em Viseu, em Portugal?**
 
-Wie hoch war das Nettogehalt für die Steuerklasse 1, einschließlich der Kirchensteuer, in Nordrhein-Westfalen, Deutschland, und in Viseu, Portugal?
+**Wie hoch war das Nettogehalt für die Steuerklasse 1, einschließlich der Kirchensteuer, in Nordrhein-Westfalen, Deutschland, und in Viseu, Portugal?**
 
 
 Im Jahr **1993** blieben einem ledigen, qualifizierten Landarbeiter (Steuerklasse I / alleinstehend) in **NRW / Münsterland rund 1.825 DM netto pro Monat** (bei ca. 2.600 DM brutto) und in **Viseu (Portugal ) rund 48.000 bis 53.400 Escudos netto** (ca. **485 bis 540 DM** bei 54.000–60.000 Escudos brutto.)
 
 ---
 
-1. Nordrhein-Westfalen / Münsterland 1993 – Steuerklasse I, mit Kirchensteuer)
+#### 1. Nordrhein-Westfalen / Münsterland 1993 – Steuerklasse I, mit Kirchensteuer)
 
 Bei einem typischen Facharbeiter-Bruttolohn von **2.600 DM** griffen im Jahr 1993 folgende gesetzliche Abzüge (die Pflegeversicherung existierte 1993 noch nicht; der Solidaritätszuschlag war 1993 ausgesetzt):
 
@@ -89,7 +89,7 @@ Bei einem typischen Facharbeiter-Bruttolohn von **2.600 DM** griffen im Jahr 199
 
 ---
 
-2. Viseu, Portugal  (1993 – Ledig, ohne Kinder)
+#### 2. Viseu, Portugal  (1993 – Ledig, ohne Kinder)
 
 Viseu gehört zum ländlichen Landesinneren (_Interior_), wo das Lohnniveau 1993 spürbar unter dem der Küstenstädte oder der Algarve lag. Ein qualifizierter Landarbeiter oder Traktorfahrer (_Tratorista_) verdiente dort etwa **54.000 bis 60.000 Escudos brutto** (knapp über dem Mindestlohn von 47.400 Escudos).
 
@@ -99,22 +99,21 @@ Viseu gehört zum ländlichen Landesinneren (_Interior_), wo das Lohnniveau 1993
 
 ---
 
-Netto-Vergleich im Überblick (1993)
+#### Netto-Vergleich im Überblick (1993)
 
-|**Position (Monatswerte 1993)**|**NRW / Münsterland (DE)**|**Viseu (Portugal)**|
-|---|---|---|
-|**Bruttolohn (Annahme qualifiziert)**|**2.600,00 DM**|**60.000 Escudos** _(ca. 606 DM)_|
-|**Sozialabgaben (AN-Anteil)**|- 486,20 DM _(ca. 18,7 %)_|- 6.600 Escudos _(11,0 %)_|
-|**Lohn-/Einkommensteuer**|- 265,00 DM|0 Escudos _(steuerfrei)_|
-|**Kirchensteuer**|- 23,85 DM _(9 % in NRW)_|_existiert nicht_|
-|**Nettolohn pro Monat**|**ca. 1.825 DM** _(~ 933 €)_|**53.400 Escudos** _(~ 539 DM / ~ 266 €)_|
-|**Jahresnetto (inkl. Sonderzahlungen)**|**ca. 21.900 – 22.500 DM** _(12–12,5 Gehälter)_|**747.600 Escudos** _(14 Gehälter ≈ 7.550 DM)_|
+| **Position (Monatswerte 1993)**         | **NRW / Münsterland (DE)**                      | **Viseu (Portugal)**                           |
+| --------------------------------------- | ----------------------------------------------- | ---------------------------------------------- |
+| **Bruttolohn (Annahme qualifiziert)**   | **2.600,00 DM**                                 | **60.000 Escudos** _(ca. 606 DM)_              |
+| **Sozialabgaben (AN-Anteil)**           | - 486,20 DM _(ca. 18,7 %)_                      | - 6.600 Escudos _(11,0 %)_                     |
+| **Lohn-/Einkommensteuer**               | - 265,00 DM                                     | 0 Escudos _(steuerfrei)_                       |
+| **Kirchensteuer**                       | - 23,85 DM _(9 % in NRW)_                       | _existiert nicht_                              |
+| **Nettolohn pro Monat**                 | **ca. 1.825 DM** _(~ 933 €)_                    | **53.400 Escudos** _(~ 539 DM / ~ 266 €)_      |
+| **Jahresnetto (inkl. Sonderzahlungen)** | **ca. 21.900 – 22.500 DM** _(12–12,5 Gehälter)_ | **747.600 Escudos** _(14 Gehälter ≈ 7.550 DM)_ |
 
 
 Bitte zuerst den Text in eckigen Klammern, korrigieren bzw  glätten  und auf Deutsch, Portugiesisch, Spanisch und Englisch ausgeben.
 Zweitens würde ich mir wünschen, dass eine soziale und persönliche Psychoanalyse ebenfalls in den vier Sprachen durchgeführt wird.
 
-[
 #### Bruttolohn-Eckdaten 
 
 Im Tarifgebiet Westfalen-Lippe (zuständig für das Münsterland) gab es für die Land- und Forstwirtschaft im Jahr 1993 folgende Eckdaten:
@@ -129,14 +128,13 @@ Im Tarifgebiet Westfalen-Lippe (zuständig für das Münsterland) gab es für di
 Das entsprach 1993 einem Nettogehalt von **1.825 DM in Nordrhein-Westfalen, was etwa 182.500 Escudos entspricht**, im Vergleich zu den **53.400 Escudos, die man in Viseu verdient – wenn man überhaupt etwas verdient**
 
 ---
----
 
 
 Quanto ganha um trabalhador agrícola qualificado na Alemanha (Renânia do Norte-Vestfália/região de Münster)?
 
 Ein qualifizierter Landarbeiter verdient heute in Nordrhein-Westfalen / Münsterland rund 2.800 € bis 3.050 € brutto pro Monat**== (Tarif-Ecklohn ca. 16,71 € pro Stunde), während ein Landarbeiter in ** Portugal heute meist zwischen 920 € und 1.150 € brutto pro Monat** liegt – und im Jahr **1993 bei etwa 47.400 Escudos (ca. 236 €)** startete. 
 
-1. Deutschland (NRW / Münsterland – aktuell)
+#### 1. Deutschland (NRW / Münsterland – aktuell)
 
 Für das Münsterland gilt der Tarifvertrag des Westfälisch-Lippischen Landwirtschaftsverbandes WLAV, dessen Werte eng an den Tarifbereich Nordrhein angelehnt sind: 
 
@@ -145,7 +143,7 @@ Für das Münsterland gilt der Tarifvertrag des Westfälisch-Lippischen Landwirt
 - liegt das mittlere Bruttoentgelt (Median) für Fachkräfte in der Landwirtschaft in NRW bei **3.050 €**.
 - **Besonderheiten im Münsterland.** Aufgrund der intensiven Veredelungswirtschaft (Schweine-/Geflügelhaltung) und des Fachkräftemangels zahlen viele Betriebe im Münsterland übertariflich sowie Zuschläge für Wochenend- und Feiertagsarbeit.
 
-2. Portugal (1993 vs. heute)
+#### 2. Portugal (1993 vs. heute)
 
 Da du nach der Vergangenheitsform (_„verdiente“_) gefragt hast, hier sowohl der historische Wert passend zu 1993 als auch der heutige Vergleichswert:
 
@@ -153,19 +151,13 @@ Da du nach der Vergangenheitsform (_„verdiente“_) gefragt hast, hier sowohl 
 
 - **Heute (2026).** Der gesetzliche Mindestlohn in Portugal liegt seit Januar 2026 bei **920 € brutto pro Monat** (ausgezahlt in 14 Monatsgehältern). Qualifizierte Landarbeiter und Maschinenführer bewegen sich in der Praxis meist zwischen **950 € und 1.200 € brutto** (inklusive Essenszuschuss).
 
-Direkter Vergleich im Überblick
+#### Direkter Vergleich im Überblick
 
 |Region & Zeitraum|Typischer Brutto-Monatsverdienst|Anmerkung|
 |---|---|---|
 |**NRW / Münsterland (heute)**|**ca. 2.890 € – 3.050 €**|12 Gehälter, oft zuzüglich Wochenendzuschlägen|
 |**Portugal (heute)**|**ca. 920 € – 1.200 €**|14 Gehälter (inkl. Urlaubs- & Weihnachtsgeld)|
 |**Portugal (Mai 1993)**|**ca. 236 € – 350 €** _(47.400 – 70.000 Esc.)_|14 Gehälter; im Norden oft darunter, im Alentejo darüber|
-
-Geht es dir bei dem Vergleich zwischen dem Münsterland und Portugal um eine **konkrete Jobsuche**, eine **Rentenberechnung (deutsch-portugiesisches Abkommen)** oder einfach um einen **historischen Kaufkraftvergleich**? Je nachdem kann ich dir die passenden Netto-Werte oder Abzugsregeln aufschlüsseln.
-
-
-
-
 
 ---
 [Top](#Top)

@@ -125,7 +125,7 @@
 	- The French and the foreigners 
 	- Os franceses e os estrangeiros 
 	- Los franceses y los extranjeros 
--  [Fumadinha](202205-202506_O-Processo/20220521-19h00_Fumadinha.md)
+-  [Fumadinha](20220521_Moimenta-da-Beira_Fumadinha.md)
 ---
 
 ### G – L
@@ -278,6 +278,12 @@
 	- [Acidente Elevador da Gloria](Outros-Temas/20250903_Acidente_Elevador-da-Gloria.md)
 	- [Dunkel Fahrt or Newcomer by Dark Run](Outros-Temas/Newcomer-by-Dark-Run.md)
 	- [Lima-Madrid](Before_2020/Lima-Madrid.md)
+
+- [Pinheiro](Before_2020/Pinheiro-PT.md)
+	- _«Memórias **espalhadas** no vento, que alguém vai encontrar.»_
+	- „_Im Wind verstreute Erinnerungen, die jemand finden wird._“
+	- _«Recuerdos **esparcidos** al viento, que alguien encontrará.»_
+	- _‘Memories **scattered** in the wind, which someone will find.’_
 
 ---
 #### Q
