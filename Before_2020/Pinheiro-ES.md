@@ -2,12 +2,13 @@
  ###### Top
  
 ---
+
 - [🇵🇹 Pinheiro](Pinheiro-PT.md)
 - [🇩🇪 Pinheiro ](Pinheiro-DE.md)
 - [🇬🇧 Pinheiro ](Pinheiro-GB.md)
 
 ---
-### Pinheiro
+### 🌲 Pinheiro
 > **Estampas de la vida de un pueblo**
 
 Así se llama aquella aldea en la que, en el año 2020, busqué cobijo por primera vez.
@@ -38,10 +39,9 @@ En los últimos meses de su vida irrumpió demasiado bullicio a su alrededor, pr
 
 Años después, su hija y su yerno, ya en edad de jubilación, regresaron a esta aldea solitaria. Pero la dicha fue breve: al poco tiempo falleció la hija y emprendió el mismo último viaje que su madre había hecho antes que ella. Cuando, en una caminata desde Vila Boa pasando por São Matias da Serra, Convento da Fraga, Pinheiro, Quintas das Lameiras y Senhor dos Caminhos, volví de regreso a Vila Boa, mis pasos me llevaron junto al cementerio. Entré para visitar las tumbas de mis abuelos, de mis tías y de mi tío, y busqué también la sepultura de la hija de mi tía abuela, pero no la hallé. Al preguntar, supe que había sido incinerada en el crematorio. Después de tantos años en tierras lejanas, todas las huellas de su vida se habían desvanecido en los vientos del olvido.
 
-Su marido, que había elegido aquel camino para ella, la siguió poco después. Y ni siquiera la casa que levantaron, donde soñaron vivir años apacibles en su vejez, volverá jamás a contar a quienes vengan detrás que ellos existieron.
+*Su marido, que había elegido aquel camino para ella, la siguió poco después. Y ni siquiera la casa que levantaron, donde soñaron vivir años apacibles en su vejez, volverá jamás a contar a quienes vengan detrás que ellos existieron.*
 
 **_«Son recuerdos esparcidos por el viento… con la esperanza de que alguien los encuentre y no deje que se borren.»_**
-
 
 ---
 [Top](#Top)

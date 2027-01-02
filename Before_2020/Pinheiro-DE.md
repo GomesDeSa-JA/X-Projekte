@@ -8,7 +8,7 @@
 - [🇬🇧 Pinheiro](Pinheiro-GB.md)
 
 ---
-### Pinheiro
+### 🌲Pinheiro
 > **Bilder aus dem Leben eines Dorfes**
 
 So heißt jenes Dorf, in dem ich im Jahr 2020 zum ersten Mal nach einer Bleibe Ausschau hielt.
@@ -37,10 +37,9 @@ In den letzten Monaten ihres Lebens brach noch einmal zu viel Unruhe über sie h
 
 Jahre später kehrten ihre Tochter und ihr Schwiegersohn im Rentenalter in dieses einsame Dorf zurück. Doch das Glück währte nur kurz: Schon bald darauf verstarb die Tochter und trat dieselbe letzte Reise an wie ihre Mutter vor ihr. Als ich auf einer Wanderung von Vila Boa über São Matias da Serra, Convento da Fraga, Pinheiro, Quintas das Lameiras und Senhor dos Caminhos wieder nach Vila Boa zurückkehrte, führte mich mein Weg am Friedhof vorbei. Ich trat ein, um die Gräber meiner Großeltern, meiner Tanten und meines Onkels zu besuchen, und suchte auch nach dem Grab der Tochter meiner Großtante – doch ich fand es nicht. Auf meine Nachfrage hin erfuhr ich, dass sie im Krematorium eingeäschert worden war. Nach so vielen Jahren in der Ferne hatten sich alle Spuren ihres Lebens in den Winden des Vergessens verweht.
 
-Ihr Ehemann, der diesen Weg für sie gewählt hatte, folgte ihr bald darauf. Und nicht einmal das Haus, das sie sich errichtet hatten, um dort einen friedlichen Lebensabend zu verbringen, wird der Nachwelt je davon erzählen, dass es sie gegeben hat.
+*Ihr Ehemann, der diesen Weg für sie gewählt hatte, folgte ihr bald darauf. Und nicht einmal das Haus, das sie sich errichtet hatten, um dort einen friedlichen Lebensabend zu verbringen, wird der Nachwelt je davon erzählen, dass es sie gegeben hat.*
 
  **_„Es sind im Wind verstreute Erinnerungen … in der Hoffnung, dass jemand sie findet und sie nicht verblassen lässt.“_**
-
 
 ---
 [Top](#Top)

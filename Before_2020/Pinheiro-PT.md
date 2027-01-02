@@ -8,7 +8,7 @@
 - [🇪🇸 Pinheiro ](Pinheiro-ES.md)
 
 ---
-### Pinheiro
+### 🌲Pinheiro
 > **Retratos da vida de uma aldeia**
 
 
@@ -40,10 +40,10 @@ Nos últimos meses da sua vida, abateu-se sobre ela demasiada agitação — pre
 
 Anos mais tarde, a filha e o genro, já na idade da reforma, regressaram a esta aldeia solitária. Mas a ventura durou pouco: pouco tempo depois, a filha faleceu e empreendeu a mesma última viagem que a mãe fizera antes dela. Quando, numa caminhada de Vila Boa passando por São Matias da Serra, Convento da Fraga, Pinheiro, Quintas das Lameiras e Senhor dos Caminhos, regressei a Vila Boa, o caminho levou-me junto ao cemitério. Entrei para visitar as campas dos meus avós, das minhas tias e do meu tio, e procurei também a sepultura da filha da minha tia-avó — mas não a encontrei. Ao perguntar, soube que fora reduzida a cinzas no crematório. Depois de tantos anos em terras distantes, todos os vestígios da sua vida tinham-se dissipado nos ventos do esquecimento.
 
-O marido, que escolhera esse caminho para ela, seguiu-a pouco depois. E nem sequer a casa que ergueram, onde sonharam viver anos serenos na velhice, voltará algum dia a contar aos vindouros que eles existiram.
+*O marido, que escolhera esse caminho para ela, seguiu-a pouco depois. E nem sequer a casa que ergueram, onde sonharam viver anos serenos na velhice, voltará algum dia a contar aos vindouros que eles existiram.*
 
 
-**«São memórias espalhadas no vento… na esperança de que alguém as encontre e não deixe que se apaguem.»**
+**_«São memórias espalhadas no vento… na esperança de que alguém as encontre e não deixe que se apaguem.»_**
 
 ---
 [Top](#Top)

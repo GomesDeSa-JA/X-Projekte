@@ -7,7 +7,7 @@
 - [🇪🇸 Pinheiro ](Pinheiro-ES.md)
 
 ---
-### Pinheiro
+### 🌲Pinheiro
 > **Scenes from the Life of a Village**
 
 
@@ -42,7 +42,7 @@ In the final months of her life, far too much commotion broke over her—at the 
 
 Years later, her daughter and son-in-law returned in retirement to this lonely village. Yet their happiness was brief: soon afterward, the daughter passed away and embarked upon the very same final journey her mother had taken before her. When I went on a hike from Vila Boa through São Matias da Serra, Convento da Fraga, Pinheiro, Quintas das Lameiras, and Senhor dos Caminhos, looping back to Vila Boa, my path led me past the cemetery. I stepped inside to visit the graves of my grandparents, my aunts, and my uncle, and I searched as well for the grave of my great-aunt’s daughter—but I could not find it. Upon asking, I learned that she had been cremated at the crematorium. After so many years in distant lands, every trace of her life had scattered into the winds of oblivion.
 
-Her husband, who had chosen that path for her, followed not long after. And not even the house they built, where they had dreamed of spending peaceful years in old age, will ever tell those who come after that they once existed.
+*Her husband, who had chosen that path for her, followed not long after. And not even the house they built, where they had dreamed of spending peaceful years in old age, will ever tell those who come after that they once existed.*
 
 **_‘They are memories scattered in the wind… in the hope that someone will find them and not let them fade away.’_**
 
