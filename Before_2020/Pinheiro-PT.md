@@ -49,6 +49,8 @@ Anos mais tarde, a filha e o genro, já na idade da reforma, regressaram a esta 
 [Top](#Top)
 ### ➢
 
+↪ [Makabre Momente / Fragmente des Lebens](../Before_2010/Makabre-Momente_Fragmente-des-Lebens.md)
+
 ↪ [Index](../Index.md)
 
  ...→

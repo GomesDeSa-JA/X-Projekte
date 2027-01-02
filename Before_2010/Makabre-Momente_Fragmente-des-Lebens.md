@@ -268,6 +268,8 @@ Die sprachlichen und kulturellen Nuancen, die nicht nur von Land zu Land, sonder
 ---
 ### ➢
 
+↪ [Pinheiro ](../Before_2020/Pinheiro-PT.md)
+
 ↪ [Index](../Index.md)
 
  ...→

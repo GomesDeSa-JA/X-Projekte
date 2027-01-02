@@ -23,7 +23,7 @@ Stellt euch einmal vor, ein Schneesturm zieht auf und ihr müsst bereits um vier
 
 Ich habe jedoch nur **12,60 Franken** bezahlt. Ohne den Mitarbeiterrabatt hätte die gesamte Rechnung also 16,80 Franken betragen.
 
-Das ist wirklich teuer! Ein Espresso kostet in der Schweiz 4,40 Franken. Allerdings habe ich, wie ich einer Dame in der Pousada da Juventude in Viana do Castelo am 14. und 15. Februar 2023 in Viana do Castelo erklärte, auch eine etwas andere Rechnung aufgestellt:
+Das ist wirklich teuer! Ein Espresso kostet in der Schweiz 4,40 Franken. Allerdings habe ich, wie ich einer Dame in der Pousada da Juventude in Viana do Castelo am 14. und 15. Februar 2023 erklärte, auch eine etwas andere Rechnung aufgestellt:
 
 In der Schweiz geht man vielleicht einmal pro Woche einen Espresso trinken und gibt dafür 4,40 Franken aus. In Portugal hingegen trinke ich ungefähr acht bis zehn Espressi pro Woche, die jeweils zwischen 80 Cent und einem Euro kosten. Das ergibt wöchentliche Ausgaben von etwa 6,40 bis 10 Euro.
 

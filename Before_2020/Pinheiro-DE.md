@@ -45,6 +45,9 @@ Jahre später kehrten ihre Tochter und ihr Schwiegersohn im Rentenalter in diese
 [Top](#Top)
 ### ➢
 
+↪ [Makabre Momente / Fragmente des Lebens](../Before_2010/Makabre-Momente_Fragmente-des-Lebens.md)
+
+
 ↪ [Index](../Index.md)
 
  ...→
